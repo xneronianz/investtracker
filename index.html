@@ -6436,6 +6436,19 @@
                 var funds = navDataFile.funds || {};
                 secLog('nav-data.json loaded: ' + Object.keys(funds).length + ' funds, updated ' + (navDataFile.updated_at || 'unknown'), 'ok');
 
+                // STALENESS CHECK: the file's updated_at can be fresh while every NAV
+                // inside it is old (this happened when SEC stopped publishing after
+                // 2026-11-26 — the workflow kept re-saving cached values). Judge
+                // freshness by the newest NAV date actually in the file instead.
+                var newestNavDate = Object.keys(funds).map(function(k){ return funds[k].nav_date || ''; }).sort().pop() || '';
+                if (newestNavDate) {
+                    var ageDays = Math.floor((Date.now() - new Date(newestNavDate + 'T00:00:00').getTime()) / 86400000);
+                    if (ageDays > 5) {
+                        secLog('⚠ STALE: newest NAV in nav-data.json is ' + newestNavDate + ' (' + ageDays + ' days old). The SEC API is likely not publishing new data — check the Update NAV workflow on GitHub.', 'error');
+                        if (showProgress) alert('⚠ NAV data looks stale.\n\nThe newest NAV for any fund is ' + newestNavDate + ' (' + ageDays + ' days ago).\n\nThe SEC API appears to have stopped publishing new NAVs. Nothing in the app is wrong — check the "Update NAV Data" workflow log on GitHub.');
+                    }
+                }
+
                 var updated = 0;
                 var skipped = 0;
                 allFunds.forEach(function(f) {
