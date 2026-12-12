@@ -1,16 +1,28 @@
 {
-  "checked_at": "2026-12-12T07:00:04.684Z",
-  "proj_id": "M0175_2563",
+  "checked_at": "2026-12-12T07:03:26.349Z",
+  "proj_id": "M0626_2547",
   "classes": [
     {
-      "name": "ASP-SME-SSF",
-      "latest_nav": 13.1324,
+      "name": "SCBLT2",
+      "latest_nav": 26.0598,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     },
     {
-      "name": "ASP-SME-SSFX",
-      "latest_nav": 13.2026,
+      "name": "SCBLT2-2020",
+      "latest_nav": 26.9097,
+      "latest_date": "2026-12-09",
+      "entries_seen": 7
+    },
+    {
+      "name": "SCBLT2-SSF",
+      "latest_nav": 21.6827,
+      "latest_date": "2026-12-09",
+      "entries_seen": 7
+    },
+    {
+      "name": "SCBLT2(SSFE)",
+      "latest_nav": 24.9315,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     }
