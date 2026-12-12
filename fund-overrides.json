@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:38:59.752Z",
+  "updated_at": "2026-12-12T07:00:58.783Z",
   "overrides": {
     "B-INNOTECHRMF": {
       "proj_id": "M0213_2561",
@@ -20,6 +20,10 @@
     "K-ESGSI-ThaiESG": {
       "proj_id": "M0095_2567",
       "fund_class": "K-ESGSI-ThaiESG"
+    },
+    "ASP-SME-SSF": {
+      "proj_id": "M0175_2563",
+      "fund_class": "ASP-SME-SSF"
     }
   }
 }
