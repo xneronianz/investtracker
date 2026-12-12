@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-09-04T04:49:38.445Z",
-  "proj_id": "M0022_2567",
+  "checked_at": "2026-12-12T06:31:07.505Z",
+  "proj_id": "M0092_2567",
   "classes": [
     {
-      "name": "KT-JAPANALL-A",
-      "latest_nav": 15.8262,
-      "latest_date": "2026-09-02",
-      "entries_seen": 9
+      "name": "main",
+      "latest_nav": 11.0253,
+      "latest_date": "2026-12-09",
+      "entries_seen": 7
     }
   ]
 }
