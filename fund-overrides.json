@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-04T06:14:38.813Z",
+  "updated_at": "2026-12-12T06:32:58.429Z",
   "overrides": {
     "B-INNOTECHRMF": {
       "proj_id": "M0213_2561",
@@ -7,6 +7,10 @@
     },
     "KT-JAPANALL-A": {
       "proj_id": "M0022_2567",
+      "fund_class": ""
+    },
+    "B-SI-THAIESG": {
+      "proj_id": "M0092_2567",
       "fund_class": ""
     }
   }
