@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-12T06:35:23.599Z",
-  "proj_id": "M0571_2567",
+  "checked_at": "2026-12-12T06:38:01.306Z",
+  "proj_id": "M0095_2567",
   "classes": [
     {
-      "name": "SCBTB(ThaiESGA)",
-      "latest_nav": 10.7246,
+      "name": "K-ESGSI-A",
+      "latest_nav": 10.9803,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     },
     {
-      "name": "SCBTB(ThaiESGE)",
-      "latest_nav": 10.7982,
+      "name": "K-ESGSI-ThaiESG",
+      "latest_nav": 10.9794,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     }
