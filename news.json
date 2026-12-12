@@ -1,69 +1,213 @@
 {
-  "updated": "2026-12-11T16:03:44.874Z",
+  "updated": "2026-12-12T15:20:45.639Z",
   "items": [
     {
-      "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
-      "body": "Over the past decade, the popular cruise ship company committed thousands of offenses.",
-      "link": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
-      "date": "2026-12-11T15:55:49.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
-      "body": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
-      "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-      "date": "2026-12-11T15:53:44.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-      "body": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
-      "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-      "date": "2026-12-11T15:27:07.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "Nasdaq rises as traders try to recover from massive sell-off spurred by AI funding fears: Live updates - CNBC",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeX...",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
-      "date": "2026-12-11T15:11:33.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Oil Prices Drop to Lowest Level in Months",
-      "body": "Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.",
-      "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-      "date": "2026-12-11T15:04:25.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "Stock Market Today: Nasdaq Flat After Market Sell-Off As Oil Prices Plunge; Anthropic Moves Up (Live Coverage) - Investor's Business Daily",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNRU9Xd1pmM3g5Sk5YemV5OEJIQTdzanpyVEh3T1UtbWw3YWw0UEdxMFMyU1daY1VhanZlaXVYQXAtaTBsVk9OaFUwTUdYQXphY1Q2WHJ6YWE5TlJuVzlJRTc4bDVfaEgzR0dCYU1QaU44N0RSZktneHRCRk4xNE...",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRU9Xd1pmM3g5Sk5YemV5OEJIQTdzanpyVEh3T1UtbWw3YWw0UEdxMFMyU1daY1VhanZlaXVYQXAtaTBsVk9OaFUwTUdYQXphY1Q2WHJ6YWE5TlJuVzlJRTc4bDVfaEgzR0dCYU1QaU44N0RSZktneHRCRk4xNEQ5bldKU3lkNnlhd05kd01RMldGWnlPemhpQTBjN2lPNmNBenRvc1E3ekVZM0g5akdOZEN5NmFIeVpwRzFkVENIM0VabWM2ZC1n?oc=5",
-      "date": "2026-12-11T14:51:00.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Stocks and oil slump on growing AI fears",
-      "body": "LONDON - Stock markets slumped across Europe and Asia on Friday following a huge slide on Wall Street as investors retreated over AI fears and hikes to US interest rates that could slow growth in the world&rsquo;s bigges...",
-      "link": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
-      "date": "2026-12-11T14:45:00.000Z",
+      "title": "Massive blast in Serbia injures 1,300",
+      "body": "BELGRADE - A series of blasts ripped through an explosives manufacturing plant in &zwnj;a suburb of Serbia&rsquo;s capital early on Saturday, killing at least seven people and injuring around 1,300 as nearby residential ...",
+      "link": "https://www.bangkokpost.com/world/3371230/massive-blast-in-serbia-injures-1300",
+      "date": "2026-12-12T13:30:00.000Z",
       "source": "Bangkok Post",
       "badge": "thai"
     },
     {
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "body": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-11T13:53:36.000Z",
+      "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
+      "body": "Larger and more expensive parties fit into a wider spending trend.",
+      "link": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
+      "date": "2026-12-12T13:00:06.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "body": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-12T11:14:55.000Z",
       "source": "BBC Business",
       "badge": "global"
+    },
+    {
+      "title": "VN-Index trades sideways at a 7-month low; experts outline four capital management principles before prompting advice to buy stocks at the bottom. - V",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTVkRy1QZ2pSU19nRDNJbUVTYnB2NE41Q2lpaUFNSDN5T2lEeWNWdTFsXzVURFNSSzRGZ0Jib3VCb21aRk5KbXNUTHg1TXN3YkV0bm5zTXJsck1YVzFjWlA4Z2pZRHlkeHdoN2VPcXNSN2hINEtrb0J6RXpROE...",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTVkRy1QZ2pSU19nRDNJbUVTYnB2NE41Q2lpaUFNSDN5T2lEeWNWdTFsXzVURFNSSzRGZ0Jib3VCb21aRk5KbXNUTHg1TXN3YkV0bm5zTXJsck1YVzFjWlA4Z2pZRHlkeHdoN2VPcXNSN2hINEtrb0J6RXpROEdSV3BSa25Pak9YUDZha19YWmhuekxXMHdscFozX2tJbDhzVVhJUGZPUVcxM29peXdPUVpVTVpCWnNIQnkxZWhRbFI5S2szaDlCYkt6VEFUcXM?oc=5",
+      "date": "2026-12-12T10:23:01.000Z",
+      "source": "Google News",
+      "badge": "vietnam"
+    },
+    {
+      "title": "Minister Suchart tops bad-faith lawsuit table",
+      "body": "A new database of bad-faith lawsuits in Thailand has revealed at least 120 cases filed in the past three years, with 93% of the plaintiffs being politicians, business groups and government officials, according to Interne...",
+      "link": "https://www.bangkokpost.com/thailand/general/3371261/minister-suchart-tops-badfaith-lawsuit-table",
+      "date": "2026-12-12T10:22:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "With so many offers to buy stocks at the bottom, what should investors do? - Vietnam.vn",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFZMZXZIblBJRElQcVd6YTlCVEtwWGZBZ0RMdnZSRWN6TFg2WXBSUW4xOEh1Q2lOZDJ1VnI1d1hLcGE3WkxRb20xMEJNY2NRYnFFM0xEZ01OUlJfXzNocnNTSnFWM1VSSGFsZGtsRmE0bXJhTmdxMkFqdU5aVG...",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFZMZXZIblBJRElQcVd6YTlCVEtwWGZBZ0RMdnZSRWN6TFg2WXBSUW4xOEh1Q2lOZDJ1VnI1d1hLcGE3WkxRb20xMEJNY2NRYnFFM0xEZ01OUlJfXzNocnNTSnFWM1VSSGFsZGtsRmE0bXJhTmdxMkFqdU5aVGpObVNuSHVXeE5lcWwybw?oc=5",
+      "date": "2026-12-12T10:10:06.000Z",
+      "source": "Google News",
+      "badge": "vietnam"
+    },
+    {
+      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+      "body": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
+      "link": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+      "date": "2026-12-12T10:01:52.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "The Electrical Grid That Couldn’t Stay Current",
+      "body": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
+      "link": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+      "date": "2026-12-12T10:01:52.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+      "body": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+      "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "date": "2026-12-12T10:01:37.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Princesses, ministers join rehearsal for royal cremation ceremony",
+      "body": "Her Royal Highness Princess Maha Chakri Sirindhorn and Her Royal Highness Princess Chulabhorn Krom Phra Srisavangavadhana joined a dress rehearsal for the royal cremation ceremony of Her Majesty Queen Sirikit The Queen M...",
+      "link": "https://www.bangkokpost.com/thailand/general/3371244/princesses-ministers-join-rehearsal-for-royal-cremation-ceremony",
+      "date": "2026-12-12T09:21:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Activist ‘Tee Phayao’ ends prison hunger strike",
+      "body": "Detained democracy activist Wanwalee &ldquo;Tee Phayao&rdquo; Thammasatya has ended her hunger strike after 40 days, out of concern for her family and at the request of friends, and is recovering in the intensive care un...",
+      "link": "https://www.bangkokpost.com/thailand/general/3371259/activist-tee-phayao-ends-prison-hunger-strike",
+      "date": "2026-12-12T08:56:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "YSEALI Summit tackles regional security - thephilbiznews",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnk2V25PamF6RkQtWW1hMnNFLVoxMjd6by1tV19pUzZhbFpoT2ZWVmlWQXRjcjlNaDQxWXJtQnN3THJwTU9xLU5EaC1HdXExVWNBUGhiczlOdjRxSTR3VTRPcWxIamJUWmNhQUQ5R2pJZENVNW1vZ3FPVW9FeD...",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnk2V25PamF6RkQtWW1hMnNFLVoxMjd6by1tV19pUzZhbFpoT2ZWVmlWQXRjcjlNaDQxWXJtQnN3THJwTU9xLU5EaC1HdXExVWNBUGhiczlOdjRxSTR3VTRPcWxIamJUWmNhQUQ5R2pJZENVNW1vZ3FPVW9FeDFGNGhhS2w?oc=5",
+      "date": "2026-12-12T08:00:42.000Z",
+      "source": "Google News",
+      "badge": "em"
+    },
+    {
+      "title": "Tinder goes analogue with more dating events",
+      "body": "Tinder, a dating app owned by US-based Match Group, plans to expand its real-life events to Chiang Mai, Chon Buri and Phuket in 2027 after lonely singles helped make Bangkok the city with the highest number of Tinder eve...",
+      "link": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
+      "date": "2026-12-12T01:16:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros - Barron's",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNemhoMFd0VkRMMDBCQV9iUk5KZXotQ0piLXVWcUE2b1R1VldpOENKeDlaMUJDN1dUMlg1MDR0U28xT3FlSHJ4T1JDRFFnVEl0RDc0UVBHcjlRdmJZZnc5NnlzSHEzWmQ3Q1gzUkNRRzc1SVZWOVpObFpWTmtHNG...",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemhoMFd0VkRMMDBCQV9iUk5KZXotQ0piLXVWcUE2b1R1VldpOENKeDlaMUJDN1dUMlg1MDR0U28xT3FlSHJ4T1JDRFFnVEl0RDc0UVBHcjlRdmJZZnc5NnlzSHEzWmQ3Q1gzUkNRRzc1SVZWOVpObFpWTmtHNGZvZ25hN09qSUtrcjhxV2ZZVzhXV0xDZjBtLVhRNlZnUWVvUlFEb3pnMlRLVl9m?oc=5",
+      "date": "2026-12-12T00:05:00.000Z",
+      "source": "Google News",
+      "badge": "commodity"
+    },
+    {
+      "title": "KTB targets regional trade for growth",
+      "body": "International markets are emerging as the next growth frontier for Krungthai Bank (KTB) as the lender seeks to capitalise on rising trade and investment flows across Asean+5 economies.",
+      "link": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
+      "date": "2026-12-11T23:54:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Thailand seen as emerging hub for foreign investment",
+      "body": "The Organisation for Economic Co-operation and Development (OECD) has ranked Thailand among the top 10 non-member economies with the fastest-growing foreign investment pledges across six strategic industries, underscorin...",
+      "link": "https://www.bangkokpost.com/business/investment/3370970/thailand-seen-as-emerging-hub-for-foreign-investment",
+      "date": "2026-12-11T23:48:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Baht likely faces volatile 2027",
+      "body": "As the year draws to a close, businesses and investors are looking for clues about the baht's direction in 2027, with the widening interest rate differential between Thailand and the US expected to put pressure on the cu...",
+      "link": "https://www.bangkokpost.com/business/general/3371110/baht-likely-faces-volatile-2027",
+      "date": "2026-12-11T23:47:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Inflation is so persistent that it’s “borderline disturbing,” says Chicago Fed President Austan Goolsbee - Marketplace.org",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEtOVEdyaEFzbmFrb0piek5iS09lRVBocG5VZy1WZ0hadEVnR2pqN0owQ19SZDNYZF9wU2lNYk1RZmJaMTdjUFFWZmVJWGc5UVQ1TjA5bENqT05wblAzUjNaVE9UTnY2UmIxaVcwVGtmaUZmeFpHd0o1dWhuMH...",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEtOVEdyaEFzbmFrb0piek5iS09lRVBocG5VZy1WZ0hadEVnR2pqN0owQ19SZDNYZF9wU2lNYk1RZmJaMTdjUFFWZmVJWGc5UVQ1TjA5bENqT05wblAzUjNaVE9UTnY2UmIxaVcwVGtmaUZmeFpHd0o1dWhuMHlvVHF5TmNoempmZUh2YW1kWVlYVlRGZHdnOE11MV8xeVBSYWE4VFVhVDBjeEl2YUx5VDVR?oc=5",
+      "date": "2026-12-11T22:52:35.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "YSEALI Summit 2026: Young ASEAN leaders tackle maritime security - Daily Guardian",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXJMdnNOcldNQlpDV25DUUVwRTFJOUhGdHZXLVhnRlEzUlNtWTMzOUh6R0NQY1cwdENPNC1sclFrN3V6OS1nQ3ctcTB4MGVucEhpUXRPU2FoQW1Ed2Y4TDlZa1laYlROSGdNd05lNVVuN21uMVkySUh3eHNUak...",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXJMdnNOcldNQlpDV25DUUVwRTFJOUhGdHZXLVhnRlEzUlNtWTMzOUh6R0NQY1cwdENPNC1sclFrN3V6OS1nQ3ctcTB4MGVucEhpUXRPU2FoQW1Ed2Y4TDlZa1laYlROSGdNd05lNVVuN21uMVkySUh3eHNUakdNX1ZrMzVnOUJQRzVubVg2eHBmNXRxbkxWaHA5UVRZbGtkMWpZ?oc=5",
+      "date": "2026-12-11T22:52:21.000Z",
+      "source": "Google News",
+      "badge": "em"
+    },
+    {
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "body": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-11T21:49:15.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week - CNBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeX...",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
+      "date": "2026-12-11T21:20:00.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Fed&apos;s Goolsbee worries that inflation is &apos;getting worse&apos;; Waller presses case for more hikes",
+      "body": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "date": "2026-12-11T19:52:02.000Z",
+      "source": "CNBC Markets",
+      "badge": "global"
+    },
+    {
+      "title": "What Has Driven the Recent Rise in Long-Term U.S. Bond Yields? - Econofact",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNczF1bUU1Q1pWTjN4dFBjdG16RzRHazNIU2VDR1JLWHozb3pQRUFHVmE5c3FyTjFNeHJqekh2bUNET21VYjNvM3IyTW1GM2I0SjVzbGFEMmFmeDRNT0xnaDlnTHdtLUp5OFg2anNkV0Q0V2E0dGxuczRvTkdMdl...",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczF1bUU1Q1pWTjN4dFBjdG16RzRHazNIU2VDR1JLWHozb3pQRUFHVmE5c3FyTjFNeHJqekh2bUNET21VYjNvM3IyTW1GM2I0SjVzbGFEMmFmeDRNT0xnaDlnTHdtLUp5OFg2anNkV0Q0V2E0dGxuczRvTkdMdlNOemxUVjRRalFHa0E?oc=5",
+      "date": "2026-12-11T19:09:52.000Z",
+      "source": "Google News",
+      "badge": "bond"
+    },
+    {
+      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVl...",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
+      "date": "2026-12-11T18:17:28.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes - CNBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWG1xWnlZeS1jYmtBc0NHLTNhRW1MWDZkUDU4TF9YdllHQ2xMWGNobHpqOHR1amEyN1lqaUEzTDZiMHZuV2lDVy1zYm9GeXRLakoxbFVwUnh2M0tQY2dEVDdzTWtzR1JsQW95YVplMllqZ3ROdC04TTZPZ0g5Zm...",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWG1xWnlZeS1jYmtBc0NHLTNhRW1MWDZkUDU4TF9YdllHQ2xMWGNobHpqOHR1amEyN1lqaUEzTDZiMHZuV2lDVy1zYm9GeXRLakoxbFVwUnh2M0tQY2dEVDdzTWtzR1JsQW95YVplMllqZ3ROdC04TTZPZ0g5ZmxwX1FJamphcExmVF9IRXFWbkVDck1fbnFPaXhldm44RGdMR3ZzcmRsNll4b0HSAbABQVVfeXFMTzAzMnlFTTNGbm9RS29jb1NTTHJTLTdDSUlHS1diU1pfaVppRTN3SGE5UzRNWVpybUo4UlNQcmtVS3l2bWVURmZhS1ZJSVhfaTRRMVc5RnZpYk92dXZpMWtLaTRvLVctdUdONG03Q3Y5aGx6TmRTaTMyRnltbDE4VnJaQWlVbHJsSHBmRWxnaTRzYmhLRmJERkZaTVl3eVJ4SWlOR1E2QmE5MkFST0prcks?oc=5",
+      "date": "2026-12-11T16:11:23.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Thai Stock Market Outlook on 12 November 2026 - kaohoon international",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNTM5SGNxanhsb0xSanNFejBzTGpkRjdnMy1kc3JQcXp3LVJROXFRQlU5b2dTaHQwbEU4NTB0WTVlTlZISmZyNmxETHkyUE9Ia1FTel9odDhtSUZmTFNEaA?oc=5\" target=\"_blank\">Thai Stock Market...",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNTM5SGNxanhsb0xSanNFejBzTGpkRjdnMy1kc3JQcXp3LVJROXFRQlU5b2dTaHQwbEU4NTB0WTVlTlZISmZyNmxETHkyUE9Ia1FTel9odDhtSUZmTFNEaA?oc=5",
+      "date": "2026-12-11T13:59:05.000Z",
+      "source": "Google News",
+      "badge": "thai"
     },
     {
       "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
@@ -72,30 +216,6 @@
       "date": "2026-12-11T13:47:05.000Z",
       "source": "BBC Business",
       "badge": "global"
-    },
-    {
-      "title": "Foreign funds are expected to invest up to 180 billion VND in Vietnamese brick and solar panel manufacturers. - Vietnam.vn",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNclJQY3N4R3ppXzV5SjlnNmc2T0N4eVdJRDhPMTgwc1Vld2dFRjdBcklFN09WaFFqVmdxc0wwV0JkMmpxVGhCbmRMdWlmOV9RZ0w4NWJiR1l1LVVBYnUyYWlpX2hTZHpsd3VCdWdSWG1hY04weHE1d2Q1Yll1RH...",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclJQY3N4R3ppXzV5SjlnNmc2T0N4eVdJRDhPMTgwc1Vld2dFRjdBcklFN09WaFFqVmdxc0wwV0JkMmpxVGhCbmRMdWlmOV9RZ0w4NWJiR1l1LVVBYnUyYWlpX2hTZHpsd3VCdWdSWG1hY04weHE1d2Q1Yll1RHV0Y2hvTFV5Wk5yWUUzR3diR0ZTTTNMT0Nha3NxcHMyUQ?oc=5",
-      "date": "2026-12-11T13:45:18.000Z",
-      "source": "Google News",
-      "badge": "vietnam"
-    },
-    {
-      "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll - Bloomberg.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0k3Qjk5TFVzY0ZhS2tGMzBPX0tYLUNZV3RuYnJ3VjNHUUpkRzhHd25FXzU4TzBEc1pOanpBM3JKT09relEyNmhWdjJPdW05R1ZfX21kVU55Z3Y1N2NJZ1MxSDJSNlV3bnF1MThSNzhjRGdhZG9IRzJrQWlBRU...",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0k3Qjk5TFVzY0ZhS2tGMzBPX0tYLUNZV3RuYnJ3VjNHUUpkRzhHd25FXzU4TzBEc1pOanpBM3JKT09relEyNmhWdjJPdW05R1ZfX21kVU55Z3Y1N2NJZ1MxSDJSNlV3bnF1MThSNzhjRGdhZG9IRzJrQWlBRUwzV1dFa1dpb1hLbVNaZmNPNThrOUZucENyeEZ0MkJHdEtQMXFVdDUtX1hCbHl5UFFkdFBnOG8?oc=5",
-      "date": "2026-12-11T13:31:07.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Trump wanted a disruptor at the Fed — instead, he got Jay Powell 2.0. - The Hill",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE92RDI4T2lTQ1pMYkE0OUs0Tl9WeTk5OXZIOERMMkpNeThKRENNZTIyNFFFRHFfVzExLXJuM3AzRGdESUtXLVhmZEtCRGVfZFNpaF9fVjI2OW9VcGI0OW4xN3podDRwVXBOb2Nzc3FyRFZ5MUHSAXhBVV95cUxPRU...",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92RDI4T2lTQ1pMYkE0OUs0Tl9WeTk5OXZIOERMMkpNeThKRENNZTIyNFFFRHFfVzExLXJuM3AzRGdESUtXLVhmZEtCRGVfZFNpaF9fVjI2OW9VcGI0OW4xN3podDRwVXBOb2Nzc3FyRFZ5MUHSAXhBVV95cUxPRUZyV3Y5VmNBZmVSczhHOHo4NFhmTXVEemNncm1RQU9tYmdPTTlHRnBuOEM5eDNJNjVGeEFrZXNCZzdEa2p2YlUxMkdaSGEyaF96ZzZGeWxKRE0ybGNYUnU5aEgxUl90QVFpV2xURHhZdU4waWRlbEw?oc=5",
-      "date": "2026-12-11T13:00:00.000Z",
-      "source": "Google News",
-      "badge": "us"
     },
     {
       "title": "Global economy struggles against shocks in 2026 - VOV World",
@@ -114,20 +234,12 @@
       "badge": "commodity"
     },
     {
-      "title": "Line Man Wongnai expanding into telemedicine",
-      "body": "Line Man Wongnai has acquired Health at Work, a telemedicine business under Health at Home and one of Thailand&rsquo;s pioneering healthtech startups, as it expands into digital healthcare services.",
-      "link": "https://www.bangkokpost.com/business/general/3370696/line-man-wongnai-expanding-into-telemedicine",
-      "date": "2026-12-11T12:05:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "body": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-11T11:15:53.000Z",
-      "source": "BBC Business",
-      "badge": "global"
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+      "body": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdG...",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+      "date": "2026-12-11T10:46:00.000Z",
+      "source": "Google News",
+      "badge": "us"
     },
     {
       "title": "Treasury yields slide as investors seek shelter from stock sell-off - CNBC",
@@ -144,78 +256,6 @@
       "date": "2026-12-11T10:07:51.000Z",
       "source": "BBC Business",
       "badge": "global"
-    },
-    {
-      "title": "Your weekly horoscope for Dec 11–17",
-      "body": "Your spot-on weekly horoscope for work, money and relationships from Guru by Bangkok Post's famously accurate fortune teller. Let's see how you will fare this week and beyond.",
-      "link": "https://www.bangkokpost.com/life/social-and-lifestyle/3370685/your-weekly-horoscope-for-dec-1117",
-      "date": "2026-12-11T10:05:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "AWR sets new benchmark with Thailand’s largest-ever freehold REIT IPO",
-      "body": "Thailand's largest-ever real estate investment trust (REIT) initial public offering (IPO) offers investors exposure to premium freehold hotels and lifestyle commercial properties, creating the potential for total returns...",
-      "link": "https://www.bangkokpost.com/business/general/3370554/awr-sets-new-benchmark-with-thailands-largestever-freehold-reit-ipo",
-      "date": "2026-12-11T10:00:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Myanmar tourism at rock bottom as foreign visitors shun Bagan",
-      "body": "Once bustling with foreign tourists, the ancient city of Bagan in central Myanmar has fallen eerily quiet as civil war compounds the damage wrought by the coronavirus pandemic on the country's tourism industry.",
-      "link": "https://www.bangkokpost.com/business/general/3370659/myanmar-tourism-at-rock-bottom-as-foreign-visitors-shun-bagan",
-      "date": "2026-12-11T09:00:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "US, ASEAN bring together 98 young leaders in Manila for regional security summit - Manila Bulletin",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOdHNWN3BEUHRhdTNvU2tqVUprRTNpRkxJbzhmdFVKMThLa0xsYncyb2FveWlpcHA5cHVMVlBzdERkVWh2LTd6WnJ4NWVQdEtaX1Rud2dFNDlUQlp3d1FvSDhFbVFXLVdDQmViYlhwWjhtSm1rREJhQ1F4N0s3V3...",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdHNWN3BEUHRhdTNvU2tqVUprRTNpRkxJbzhmdFVKMThLa0xsYncyb2FveWlpcHA5cHVMVlBzdERkVWh2LTd6WnJ4NWVQdEtaX1Rud2dFNDlUQlp3d1FvSDhFbVFXLVdDQmViYlhwWjhtSm1rREJhQ1F4N0s3V3d5YXVVbFQ1bzFxb3NNYmdYLWV2d0ljbXJWSGtRWnFNdF9tb2ZPTHVWMlFrZ0tW?oc=5",
-      "date": "2026-12-11T08:44:51.000Z",
-      "source": "Google News",
-      "badge": "em"
-    },
-    {
-      "title": "Foreign minister expresses concern over Thais deceived into mercenary service in Russia",
-      "body": "Foreign Affairs Minister Sihasak Phuangketkeow has expressed concern over reports that Thai workers were deceived into serving as mercenaries in Russia and sent to fight in Ukraine. He confirmed that one Thai national ha...",
-      "link": "https://www.bangkokpost.com/thailand/general/3370601/foreign-minister-expresses-concern-over-thais-deceived-into-mercenary-service-in-russia",
-      "date": "2026-12-11T06:47:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "SET Index Tracks Losses on Global Markets Amid AI Sector Concerns and Fed's Hawkish Stance - kaohoon international",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MkNaa3Ffcnd1eHgxYlMwRk16dVJSV1ZmWjkyQm80dnF3QWUzZkFmb1hSTVZWRk84UEEtVkpLeG5ON0pQSlJZdWpOVDdFUWRkMEFWaGtETk54bm1mVndwTg?oc=5\" target=\"_blank\">SET Index Tracks ...",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MkNaa3Ffcnd1eHgxYlMwRk16dVJSV1ZmWjkyQm80dnF3QWUzZkFmb1hSTVZWRk84UEEtVkpLeG5ON0pQSlJZdWpOVDdFUWRkMEFWaGtETk54bm1mVndwTg?oc=5",
-      "date": "2026-12-11T06:09:34.000Z",
-      "source": "Google News",
-      "badge": "thai"
-    },
-    {
-      "title": "Anutin, 17 other ministers cruise past censure vote",
-      "body": "Prime Minister Anutin Charnvirakul and other cabinet members comfortably won the censure debate following additional support from his former ally, the Klatham Party, in a move that paves the way for expanding the coaliti...",
-      "link": "https://www.bangkokpost.com/thailand/politics/3370570/anutin-17-other-ministers-cruise-past-censure-vote",
-      "date": "2026-12-11T06:06:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Unsafe levels of smog in Bangkok and 40 provinces",
-      "body": "Unsafe levels of ultrafine dust covered 40 provinces and Bangkok on Friday morning with 19 provinces facing a red level of harmful smog.",
-      "link": "https://www.bangkokpost.com/thailand/general/3370541/unsafe-levels-of-smog-in-bangkok-and-40-provinces",
-      "date": "2026-12-11T03:47:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Thai Stock Market Outlook on 11 December 2026 - kaohoon international",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SMk9zMDk4TVNGUnlUbnVaVVRLOEVqYkpRWjBjNUNXOHFVbmhpVXRWQXQzcWNhenN2OEpmeHQ1NEF1Z0hGNFBwMWFwNnZJcURyM0R1eUZjb3R5VEduX3I2cg?oc=5\" target=\"_blank\">Thai Stock Market...",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SMk9zMDk4TVNGUnlUbnVaVVRLOEVqYkpRWjBjNUNXOHFVbmhpVXRWQXQzcWNhenN2OEpmeHQ1NEF1Z0hGNFBwMWFwNnZJcURyM0R1eUZjb3R5VEduX3I2cg?oc=5",
-      "date": "2026-12-11T02:15:48.000Z",
-      "source": "Google News",
-      "badge": "thai"
     },
     {
       "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -242,22 +282,6 @@
       "badge": "us"
     },
     {
-      "title": "Capital flows are cautious on the VN-Index, prioritizing holding 30% in stocks. - Vietnam.vn",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFY0VFR1U21lRTU4c1lYX3ZPV0RubzVXc1lMRENReGJUemRHejZxa0NoU0IzcVJIb2haY0lnMFJiUnV5RmVXV285a0dhNHZmbDF3QXVOQ2pLbWc1Rkx1M1ZjeG9PZzN2VF8zdE5sdEk3TjVUOXRlV2xIN3p6S2...",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFY0VFR1U21lRTU4c1lYX3ZPV0RubzVXc1lMRENReGJUemRHejZxa0NoU0IzcVJIb2haY0lnMFJiUnV5RmVXV285a0dhNHZmbDF3QXVOQ2pLbWc1Rkx1M1ZjeG9PZzN2VF8zdE5sdEk3TjVUOXRlV2xIN3p6S2RmTEFlSnZpNGotOGxMb2VPNC1LQQ?oc=5",
-      "date": "2026-12-11T00:35:42.000Z",
-      "source": "Google News",
-      "badge": "vietnam"
-    },
-    {
-      "title": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates - Bloomberg.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreH...",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5",
-      "date": "2026-12-10T22:00:03.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
       "title": "Santander's 2027 oil and copper price forecasts - CEO Magazyn",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1IaUNUQkdJUkgzanllUWo2NmNZcUowc0xFSXY3STYxRTNhOXk0VC1TakY2ZEtEb0pvc0xBc09Sa3ZzdXFHYm9zM3BIQ1RqUTV4UVFnMm5zTjRTcG4yWlF6VFZiN1kyN2R0dDdHUkhIdXZTUllha3plYUVLZTE?oc...",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IaUNUQkdJUkgzanllUWo2NmNZcUowc0xFSXY3STYxRTNhOXk0VC1TakY2ZEtEb0pvc0xBc09Sa3ZzdXFHYm9zM3BIQ1RqUTV4UVFnMm5zTjRTcG4yWlF6VFZiN1kyN2R0dDdHUkhIdXZTUllha3plYUVLZTE?oc=5",
@@ -274,36 +298,20 @@
       "badge": "global"
     },
     {
+      "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns - Yahoo Finance",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeVcwaXZETUI0WVFXY19BT0IwUEhhMUZtMjh4ZzVlUWppMjQzNVBEVnV1a2p5Rm9nS016eUZwVXNQS2E3VGVibWxLQnpyUmNRZTBNMnFCUmF1d25IakR0LWxRMmhGZnl5ZHZFQ0lPY3FSY2ZtV3ZUVFdCRURaME...",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeVcwaXZETUI0WVFXY19BT0IwUEhhMUZtMjh4ZzVlUWppMjQzNVBEVnV1a2p5Rm9nS016eUZwVXNQS2E3VGVibWxLQnpyUmNRZTBNMnFCUmF1d25IakR0LWxRMmhGZnl5ZHZFQ0lPY3FSY2ZtV3ZUVFdCRURaMEd5aG9XN2FjWkFrMHA0emU4Y3VSTThOUW5ZZ1VqdmJPeTZKenBJcFg0bmRHMXdqNURxWUpnbXhpcVVFRXA2NjV6cW11RFBzYm02Q192RGt5ek1kQ1RmYjJ3a01uem5MOTVFRlp3SzBib0dDZXhGRkRRam56dw?oc=5",
+      "date": "2026-12-10T21:03:00.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
       "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike - WSJ",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0...",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
       "date": "2026-12-10T20:56:00.000Z",
       "source": "Google News",
       "badge": "bond"
-    },
-    {
-      "title": "Macro will drive gold prices in 2027, but central banks, China and India will play their part – World Gold Council - Kitco",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkVCVFJDV2xJNU04VU5TU1lkVktDaFRsT1E1dlVSc2ZWbWN1Z3gtREFBZFVmdGVyUjBFM2lxQUxyUktDcGZROS02QlpLY0pZV21oR0xsSTJCSHliOXpHa3hpOHI3bG1ucURuVnhCbWlsRjI5TlVvUTA5Q2s5dk...",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkVCVFJDV2xJNU04VU5TU1lkVktDaFRsT1E1dlVSc2ZWbWN1Z3gtREFBZFVmdGVyUjBFM2lxQUxyUktDcGZROS02QlpLY0pZV21oR0xsSTJCSHliOXpHa3hpOHI3bG1ucURuVnhCbWlsRjI5TlVvUTA5Q2s5dkJVa2xOVV93Mk5VU3JTQTkxclcyck1sS0U4Yk9xaERyTGEtb0t2VS13NUdSa1V0eFl3VldtSFZRSnhrWHRR?oc=5",
-      "date": "2026-12-10T18:48:28.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "Stock market today: CPI report weighs on Dow, Nasdaq sinks with Jensen Huang's congressional hearing in focus - Yahoo Finance",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeVcwaXZETUI0WVFXY19BT0IwUEhhMUZtMjh4ZzVlUWppMjQzNVBEVnV1a2p5Rm9nS016eUZwVXNQS2E3VGVibWxLQnpyUmNRZTBNMnFCUmF1d25IakR0LWxRMmhGZnl5ZHZFQ0lPY3FSY2ZtV3ZUVFdCRURaME...",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeVcwaXZETUI0WVFXY19BT0IwUEhhMUZtMjh4ZzVlUWppMjQzNVBEVnV1a2p5Rm9nS016eUZwVXNQS2E3VGVibWxLQnpyUmNRZTBNMnFCUmF1d25IakR0LWxRMmhGZnl5ZHZFQ0lPY3FSY2ZtV3ZUVFdCRURaMEd5aG9XN2FjWkFrMHA0emU4Y3VSTThOUW5ZZ1VqdmJPeTZKenBJcFg0bmRHMXdqNURxWUpnbXhpcVVFRXA2NjV6cW11RFBzYm02Q192RGt5ek1kQ1RmYjJ3a01uem5MOTVFRlp3SzBib0dDZXhGRkRRam56dw?oc=5",
-      "date": "2026-12-10T16:18:19.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Inflation stays elevated in November, Dow plunges 1,500 points - ABC News - Breaking News, Latest News and Videos",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2...",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2dkbW44MWhTR2dqYlZBdGJWVXdKa1Roc0IwR096Z9IBoAFBVV95cUxNS0R3QVR1Zk9VY0xEUjVsLXZUVDcyTGprNDM1dk5icERMb1plWHVXcHVPVHNvTV9XRDRMbjBQSUgtR0xFdnJWejNhM0xueGNTcmFOTzktTDRNeUxEMUktYUxZX1NiRmpXMDYxRjJCNmQtbU5LamduU2tneXNrTlc4NUlrWWJZSUwtc24xOU4zR2huQjJwaXVRTldGQU41Ny02?oc=5",
-      "date": "2026-12-10T14:22:58.000Z",
-      "source": "Google News",
-      "badge": "us"
     },
     {
       "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says - WSJ",
@@ -338,14 +346,6 @@
       "badge": "us"
     },
     {
-      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "body": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-      "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "date": "2026-12-09T22:31:06.000Z",
-      "source": "CNBC Markets",
-      "badge": "global"
-    },
-    {
       "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE...",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
@@ -362,28 +362,12 @@
       "badge": "global"
     },
     {
-      "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2...",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
-      "date": "2026-12-09T21:53:33.000Z",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+      "body": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5\" target=\"_blank\">Federal Reserve ...",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+      "date": "2026-12-09T21:02:37.000Z",
       "source": "Google News",
       "badge": "us"
-    },
-    {
-      "title": "Fed unanimously raises rates; Treasury yields pull back - Yahoo Finance",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE...",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
-      "date": "2026-12-09T21:07:41.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
-      "title": "VN-Index surges nearly 30 points, with real estate stocks leading the market. - Vietnam.vn",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNTkVDN25zQmNyc2drVEFmT0dBWjNVV1FsU3B0RXVQNWdmMmJhV0haUXJEbUFCdWxIeTdUVWpuS3ExQlZhVlZNek1aMDFnNGlnUDZlWGJ6ekJXNDhIaklQeVUydTRMY1RTZG9RVjlOTG1BU0JDOWF6X1FjZUYtMn...",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTkVDN25zQmNyc2drVEFmT0dBWjNVV1FsU3B0RXVQNWdmMmJhV0haUXJEbUFCdWxIeTdUVWpuS3ExQlZhVlZNek1aMDFnNGlnUDZlWGJ6ekJXNDhIaklQeVUydTRMY1RTZG9RVjlOTG1BU0JDOWF6X1FjZUYtMnE3Z1FKdWZabHhjWGtybl81azhWTnZCc3Vj?oc=5",
-      "date": "2026-12-09T12:59:29.000Z",
-      "source": "Google News",
-      "badge": "vietnam"
     },
     {
       "title": "Lululemon says it will exit footwear category, reports declining sales",
@@ -394,12 +378,28 @@
       "badge": "us"
     },
     {
-      "title": "[The ASEAN Inc. Portfolio] Performance Update as of November 30, 2026 - The International Investor | Eric Jurado",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzJEMDRaRUFqUTRwU3paTEFoWjVpWjNzSjQ4QzhzY1R5UmF6T2EzaXZxY3BhZmJOM1NIZ1VidEJ5Rm1NOXZrdDROSkU5ZFVlY1ExQnRzU01DdkxPM0JSa2VVRTNyZV9QNUFNRUktUk9tVG9IVkVwNTRDVExJNT...",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzJEMDRaRUFqUTRwU3paTEFoWjVpWjNzSjQ4QzhzY1R5UmF6T2EzaXZxY3BhZmJOM1NIZ1VidEJ5Rm1NOXZrdDROSkU5ZFVlY1ExQnRzU01DdkxPM0JSa2VVRTNyZV9QNUFNRUktUk9tVG9IVkVwNTRDVExJNThBbE1VUVdEejJ5dndj?oc=5",
-      "date": "2026-12-09T08:03:15.000Z",
+      "title": "The long-term capital problem: Lack of fundraising channels and investors. - Vietnam.vn",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1QzRGNsYlpkX21aZE9TZkJnN0FZOXRFRG1FOVhtNlVpUEFnVko4UkRkeEQzS2tLXzY3Z3cxSklScHE2b21oelcyYkNvSV9tXzVzMEY4SjFjOWtsNTNnd2Ixbl9ESTktU0s3ck5mSlJVbTRrajlvR1NOTmxnME...",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1QzRGNsYlpkX21aZE9TZkJnN0FZOXRFRG1FOVhtNlVpUEFnVko4UkRkeEQzS2tLXzY3Z3cxSklScHE2b21oelcyYkNvSV9tXzVzMEY4SjFjOWtsNTNnd2Ixbl9ESTktU0s3ck5mSlJVbTRrajlvR1NOTmxnMEtLV0pqRVlaWTg?oc=5",
+      "date": "2026-12-09T05:41:47.000Z",
       "source": "Google News",
-      "badge": "em"
+      "badge": "vietnam"
+    },
+    {
+      "title": "Thai Stock Market Outlook on 8 December 2026 - kaohoon international",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BUDhueVIxc1dKUU5zdVFHY2x3MzNSTlp6VjNwNGpfR0pPaTRWU3BOaFRVbWo4S21MZHNvd2ZBN0RjclU0QndxTlAtMm4yU1UtZG1icTNBaFdCQTBaSUdNZQ?oc=5\" target=\"_blank\">Thai Stock Market...",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BUDhueVIxc1dKUU5zdVFHY2x3MzNSTlp6VjNwNGpfR0pPaTRWU3BOaFRVbWo4S21MZHNvd2ZBN0RjclU0QndxTlAtMm4yU1UtZG1icTNBaFdCQTBaSUdNZQ?oc=5",
+      "date": "2026-12-08T02:46:27.000Z",
+      "source": "Google News",
+      "badge": "thai"
+    },
+    {
+      "title": "Thai borrowing costs could rise even if key rate stays at 1% - Nation Thailand",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcXdPTWxQZUt5VFQtcE1NaFRUZ1IzTk9uQzVzMXpaQkxiZm5ucjV5Q0dBX3hsMVE1RDNldU5rWGhiOElpWFYyWk9FTWhlYXk3aDFQU3ZHVjZHdDhtMzQ3MEY3Zll4TGc?oc=5\" target=\"_blank\">Thai bor...",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcXdPTWxQZUt5VFQtcE1NaFRUZ1IzTk9uQzVzMXpaQkxiZm5ucjV5Q0dBX3hsMVE1RDNldU5rWGhiOElpWFYyWk9FTWhlYXk3aDFQU3ZHVjZHdDhtMzQ3MEY3Zll4TGc?oc=5",
+      "date": "2026-12-08T00:51:00.000Z",
+      "source": "Google News",
+      "badge": "bond"
     }
   ]
 }
