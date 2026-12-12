@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-12T06:38:01.306Z",
-  "proj_id": "M0095_2567",
+  "checked_at": "2026-12-12T07:00:04.684Z",
+  "proj_id": "M0175_2563",
   "classes": [
     {
-      "name": "K-ESGSI-A",
-      "latest_nav": 10.9803,
+      "name": "ASP-SME-SSF",
+      "latest_nav": 13.1324,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     },
     {
-      "name": "K-ESGSI-ThaiESG",
-      "latest_nav": 10.9794,
+      "name": "ASP-SME-SSFX",
+      "latest_nav": 13.2026,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     }
