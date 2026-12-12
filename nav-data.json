@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T02:13:01.686Z",
+  "updated_at": "2026-12-12T06:55:29.368Z",
   "date": "2026-12-12",
-  "count": 55,
+  "count": 58,
   "latest_nav_date": "2026-12-09",
   "funds": {
     "ABGDD-SSF": {
@@ -223,6 +223,18 @@
     "KT-JAPANALL-A": {
       "nav": 13.9886,
       "nav_date": "2026-12-08"
+    },
+    "B-SI-THAIESG": {
+      "nav": 11.0253,
+      "nav_date": "2026-12-09"
+    },
+    "SCBTB(THAIESGA)": {
+      "nav": 10.7246,
+      "nav_date": "2026-12-09"
+    },
+    "K-ESGSI-THAIESG": {
+      "nav": 10.9794,
+      "nav_date": "2026-12-09"
     }
   }
 }
