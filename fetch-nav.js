@@ -1,4 +1,7 @@
 /**
+ * fetch-nav.js v27 — workflow now FAILS (red run + email) when zero funds return a
+ * fresh NAV, instead of silently re-saving cached values. Added latest_nav_date.
+ *
  * fetch-nav.js v26 — fixed a real bug in fetchNAV(): it made exactly ONE
  * request (page_size=50) and never followed next_cursor, unlike
  * fetch-historical-nav.js which always paginated correctly. For proj_ids
@@ -325,10 +328,22 @@ async function main() {
   console.log(`\nDone: ${updated} updated, ${failed} failed`);
   console.log('End:', new Date().toISOString());
 
+  // FAIL LOUDLY: previously a run where EVERY fund returned nothing still wrote
+  // nav-data.json (keeping last cached values) and exited successfully — so when
+  // the SEC API stopped serving anything newer than 2026-11-26, the workflow
+  // stayed green and the app said "already current" for two weeks. Now a run
+  // with zero fresh NAVs leaves the file untouched and fails the job, so GitHub
+  // marks it red and emails the repo owner.
+  if (updated === 0) {
+    console.error('\n✗ ZERO funds returned a NAV within the last 10 days. The SEC API is likely not publishing new data (or the key/endpoint changed). nav-data.json left unchanged.');
+    process.exit(1);
+  }
+
   const output = {
     updated_at: new Date().toISOString(),
     date: dateStr(0),
     count: updated,
+    latest_nav_date: Object.values(navData).map(r => r.nav_date).sort().pop() || null,
     funds: { ...existing, ...navData }
   };
 
