@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:36:33.852Z",
+  "updated_at": "2026-12-12T06:38:59.752Z",
   "overrides": {
     "B-INNOTECHRMF": {
       "proj_id": "M0213_2561",
@@ -16,6 +16,10 @@
     "SCBTB(THAIESGA)": {
       "proj_id": "M0571_2567",
       "fund_class": "SCBTB(ThaiESGA)"
+    },
+    "K-ESGSI-ThaiESG": {
+      "proj_id": "M0095_2567",
+      "fund_class": "K-ESGSI-ThaiESG"
     }
   }
 }
