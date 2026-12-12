@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:06:25.365Z",
+  "updated_at": "2026-12-12T07:09:57.864Z",
   "overrides": {
     "B-INNOTECHRMF": {
       "proj_id": "M0213_2561",
@@ -24,6 +24,10 @@
     "ASP-SME-SSF": {
       "proj_id": "M0175_2563",
       "fund_class": "ASP-SME-SSF"
+    },
+    "SCBLT2-SSF": {
+      "proj_id": "M0626_2547",
+      "fund_class": "SCBLT2-SSF"
     }
   }
 }
