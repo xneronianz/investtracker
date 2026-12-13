@@ -1,12 +1,48 @@
 {
-  "checked_at": "2026-12-13T12:31:15.019Z",
-  "proj_id": "M0219_2563",
+  "checked_at": "2026-12-13T19:05:30.983Z",
+  "proj_id": "M0643_2555",
   "classes": [
     {
-      "name": "main",
-      "latest_nav": 10.3255,
-      "latest_date": "2026-12-09",
-      "entries_seen": 7
+      "name": "SCBS&P500",
+      "latest_nav": 27.244,
+      "latest_date": "2026-12-08",
+      "entries_seen": 6
+    },
+    {
+      "name": "SCBS&P500-SSF",
+      "latest_nav": 32.695,
+      "latest_date": "2026-12-08",
+      "entries_seen": 6
+    },
+    {
+      "name": "SCBS&P500(SSFA)",
+      "latest_nav": 35.6016,
+      "latest_date": "2026-12-08",
+      "entries_seen": 6
+    },
+    {
+      "name": "SCBS&P500(SSFE)",
+      "latest_nav": 32.6361,
+      "latest_date": "2026-12-08",
+      "entries_seen": 6
+    },
+    {
+      "name": "SCBS&P500A",
+      "latest_nav": 36.2759,
+      "latest_date": "2026-12-08",
+      "entries_seen": 6
+    },
+    {
+      "name": "SCBS&P500E",
+      "latest_nav": 41.7503,
+      "latest_date": "2026-12-08",
+      "entries_seen": 6
+    },
+    {
+      "name": "SCBS&P500P",
+      "latest_nav": 41.9758,
+      "latest_date": "2026-12-08",
+      "entries_seen": 6
     }
   ]
 }
