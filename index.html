@@ -5918,20 +5918,43 @@
         // Reuses the same repo credentials already configured for GitHub Pages,
         // since this writes to the same repository.
         // ============================================================
+        // Overrides are keyed by FUND NAME (the fetch scripts look funds up by
+        // name), so several holdings can map to one entry. Previously holdings
+        // were dropped or merged silently (a conflict only went to console.warn),
+        // so the pushed count could be lower than the number of holdings with a
+        // Project ID, with no explanation. Every skip/merge is now recorded in
+        // `notes` and shown in the push confirmation.
         function buildFundOverridesPayload() {
             const overrides = {};
-            const seen = {}; // detect conflicting secProjId/secFundClass across portfolios for the same fund name
+            const owners = {};   // fund name -> portfolios that contributed it
+            const notes = [];
             allFunds.forEach(function(f) {
-                if (!f.name || !f.secProjId) return; // blank secProjId = no override for this fund
-                const entry = { proj_id: f.secProjId, fund_class: f.secFundClass || "" };
-                if (seen[f.name] && (seen[f.name].proj_id !== entry.proj_id || seen[f.name].fund_class !== entry.fund_class)) {
-                    console.warn('Conflicting SEC overrides for "' + f.name + '" across portfolios — using the first one found.');
+                const name = (f.name || '').trim();
+                const projId = (f.secProjId || '').trim();
+                const fundClass = (f.secFundClass || '').trim();
+                const where = name + ' [' + (f.portfolio || 'no portfolio') + ']';
+                if (!name) return;
+                if (!projId) {
+                    if (fundClass) notes.push('SKIPPED ' + where + ': Fund Class "' + fundClass + '" is set but Project ID is blank.');
                     return;
                 }
-                seen[f.name] = entry;
-                overrides[f.name] = entry;
+                const entry = { proj_id: projId, fund_class: fundClass };
+                const existing = overrides[name];
+                if (existing) {
+                    if (existing.proj_id !== entry.proj_id || existing.fund_class !== entry.fund_class) {
+                        notes.push('CONFLICT ' + where + ': ' + projId + (fundClass ? ' / ' + fundClass : '') +
+                            ' differs from ' + existing.proj_id + (existing.fund_class ? ' / ' + existing.fund_class : '') +
+                            ' already set in [' + owners[name].join(', ') + '] — first one kept. Make them match.');
+                    } else {
+                        notes.push('MERGED ' + where + ': same fund already included from [' + owners[name].join(', ') + '] — pushed once (normal).');
+                    }
+                    owners[name].push(f.portfolio || 'no portfolio');
+                    return;
+                }
+                overrides[name] = entry;
+                owners[name] = [f.portfolio || 'no portfolio'];
             });
-            return { updated_at: new Date().toISOString(), overrides: overrides };
+            return { updated_at: new Date().toISOString(), overrides: overrides, notes: notes };
         }
 
         function syncFundOverridesToGitHub() {
@@ -5961,6 +5984,10 @@
 
             const payload = buildFundOverridesPayload();
             const fundCount = Object.keys(payload.overrides).length;
+            const notesText = payload.notes.length
+                ? '\n\n⚠ ' + payload.notes.length + ' holding(s) not pushed as separate entries:\n' + payload.notes.map(function(n){ return '• ' + n; }).join('\n')
+                : '';
+            delete payload.notes; // explanation only — never written to fund-overrides.json
 
             // SAFEGUARD: show exactly what's about to be pushed before sending
             // anything. This exists because a real, hard-to-diagnose bug happened
@@ -5974,7 +6001,8 @@
                 const proceedEmpty = confirm(
                     '⚠️ WARNING: this will push ZERO fund overrides.\n\n' +
                     'If you expected at least one override to be included (e.g. you just set a Project ID for a fund), this means it was never actually saved — go back, open that fund, and make sure you clicked "Save Changes" before pushing.\n\n' +
-                    'Proceeding now will erase ALL existing overrides in fund-overrides.json on GitHub, if any exist. Only continue if you genuinely intend to clear every override.\n\n' +
+                    'Proceeding now will erase ALL existing overrides in fund-overrides.json on GitHub, if any exist. Only continue if you genuinely intend to clear every override.' +
+                    notesText + '\n\n' +
                     'Push zero overrides anyway?'
                 );
                 if (!proceedEmpty) return;
@@ -5988,6 +6016,7 @@
                 const proceed = confirm(
                     'About to push ' + fundCount + ' fund override' + (fundCount === 1 ? '' : 's') + ':\n\n' +
                     fundList +
+                    notesText +
                     '\n\nDouble-check this list matches what you intended — especially the Project ID and whether Fund Class should be blank or filled in. Proceed?'
                 );
                 if (!proceed) return;
@@ -6463,13 +6492,25 @@
                     if (isFundManual(f)) { skipped++; return; }
                     if (src === 'manual' || cls === 'insurance' || cls === 'provident' || cls === 'cash') return;
 
-                    var r = funds[f.name.toUpperCase()] || funds[f.name];
+                    var r = funds[f.name.trim().toUpperCase()] || funds[f.name.trim()];
                     if (!r) { skipped++; return; }
 
                     var navVal  = parseFloat(r.nav || 0);
                     var navDate = (r.nav_date || '').substring(0, 10);
                     if (!navVal || !navDate) return;
-                    if (f.navDate && navDate < f.navDate) return;
+                    // "Never go backwards" guard — but only against a REAL market NAV.
+                    // BUG FIX: adding a fund stamps f.navDate = the day it was added,
+                    // with the PURCHASE NAV and an "Initial Entry" history row. The
+                    // guard treated that cost price as a newer market NAV, so a fund
+                    // added after SEC's latest date (e.g. a 2nd B-FUTURESSF holding
+                    // added after 4 Dec) refused every SEC update until SEC published
+                    // a later date. Now the guard only applies when f.navDate is backed
+                    // by a non-"Initial Entry" history row.
+                    if (f.navDate && navDate < f.navDate) {
+                        var guardRow = (f.history || []).find(function(h) { return h.date === f.navDate; });
+                        var isRealNav = guardRow && guardRow.source !== 'Initial Entry';
+                        if (isRealNav) return;
+                    }
                     if (f.nav === navVal && f.navDate === navDate) return;
                     // Allow same-date update if value changed (intraday revision)
 
@@ -6511,7 +6552,7 @@
                     var s = (f.source||'').toLowerCase(), c = (f.assetClass||'').toLowerCase();
                     if (isFundManual(f)) return;
                     if (s==='manual'||c==='insurance'||c==='provident'||c==='cash') return;
-                    var r = funds[f.name.toUpperCase()] || funds[f.name];
+                    var r = funds[f.name.trim().toUpperCase()] || funds[f.name.trim()];
                     if (!r) return;
                     var navVal = parseFloat(r.nav||0);
                     var navDate = (r.nav_date||'').substring(0,10);
