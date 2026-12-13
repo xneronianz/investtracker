@@ -1,36 +1,30 @@
 {
-  "checked_at": "2026-12-13T11:59:25.269Z",
-  "proj_id": "M0749_2558",
+  "checked_at": "2026-12-13T12:03:49.179Z",
+  "proj_id": "M0626_2547",
   "classes": [
     {
-      "name": "SCBLEQ",
-      "latest_nav": 11.2123,
-      "latest_date": "2026-12-08",
-      "entries_seen": 6
+      "name": "SCBLT2",
+      "latest_nav": 26.0598,
+      "latest_date": "2026-12-09",
+      "entries_seen": 7
     },
     {
-      "name": "SCBLEQ-SSF",
-      "latest_nav": 15.8657,
-      "latest_date": "2026-12-08",
-      "entries_seen": 6
+      "name": "SCBLT2-2020",
+      "latest_nav": 26.9097,
+      "latest_date": "2026-12-09",
+      "entries_seen": 7
     },
     {
-      "name": "SCBLEQ(SSFE)",
-      "latest_nav": 16.7433,
-      "latest_date": "2026-12-08",
-      "entries_seen": 6
+      "name": "SCBLT2-SSF",
+      "latest_nav": 21.6827,
+      "latest_date": "2026-12-09",
+      "entries_seen": 7
     },
     {
-      "name": "SCBLEQA",
-      "latest_nav": 17.9952,
-      "latest_date": "2026-12-08",
-      "entries_seen": 6
-    },
-    {
-      "name": "SCBLEQP",
-      "latest_nav": 15.6148,
-      "latest_date": "2026-12-08",
-      "entries_seen": 6
+      "name": "SCBLT2(SSFE)",
+      "latest_nav": 24.9315,
+      "latest_date": "2026-12-09",
+      "entries_seen": 7
     }
   ]
 }
