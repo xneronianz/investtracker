@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:34:54.630Z",
+  "updated_at": "2026-12-13T19:09:57.291Z",
   "overrides": {
     "B-INNOTECHRMF": {
       "proj_id": "M0213_2561",
@@ -56,6 +56,10 @@
     "SCBLTT(SSFE)": {
       "proj_id": "M0263_2550",
       "fund_class": "SCBLTT(SSFE)"
+    },
+    "SCBS&P500-SSF": {
+      "proj_id": "M0643_2555",
+      "fund_class": "SCBS&P500-SSF"
     },
     "SCBSFFPLUS-SSF": {
       "proj_id": "M0732_2556",
