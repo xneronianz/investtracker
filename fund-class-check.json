@@ -1,34 +1,34 @@
 {
-  "checked_at": "2026-12-13T10:27:30.185Z",
-  "proj_id": "M0623_2547",
+  "checked_at": "2026-12-13T10:58:56.808Z",
+  "proj_id": "M0489_2553",
   "classes": [
     {
-      "name": "SCBLT1",
-      "latest_nav": 13.8648,
+      "name": "SCBFP",
+      "latest_nav": 13.9449,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     },
     {
-      "name": "SCBLT1-2020",
-      "latest_nav": 13.6002,
+      "name": "SCBFP-SSF",
+      "latest_nav": 14.0627,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     },
     {
-      "name": "SCBLT1-SSF",
-      "latest_nav": 15.2297,
+      "name": "SCBFP(SSFE)",
+      "latest_nav": 14.2955,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     },
     {
-      "name": "SCBLT1(SSFA)",
-      "latest_nav": 16.5936,
+      "name": "SCBFPP",
+      "latest_nav": 14.0577,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     },
     {
-      "name": "SCBLT1(SSFE)",
-      "latest_nav": 16.1878,
+      "name": "SCBFPR",
+      "latest_nav": 13.9537,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     }
