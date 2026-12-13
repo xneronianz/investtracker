@@ -1,28 +1,10 @@
 {
-  "checked_at": "2026-12-13T12:24:51.634Z",
-  "proj_id": "M0311_2555",
+  "checked_at": "2026-12-13T12:31:15.019Z",
+  "proj_id": "M0219_2563",
   "classes": [
     {
-      "name": "SCBSMART2",
-      "latest_nav": 10.073,
-      "latest_date": "2026-12-09",
-      "entries_seen": 7
-    },
-    {
-      "name": "SCBSMART2-SSF",
-      "latest_nav": 10.6432,
-      "latest_date": "2026-12-09",
-      "entries_seen": 7
-    },
-    {
-      "name": "SCBSMART2(SSFE)",
-      "latest_nav": 10.8548,
-      "latest_date": "2026-12-09",
-      "entries_seen": 7
-    },
-    {
-      "name": "SCBSMART2A",
-      "latest_nav": 10.8971,
+      "name": "main",
+      "latest_nav": 10.3255,
       "latest_date": "2026-12-09",
       "entries_seen": 7
     }
