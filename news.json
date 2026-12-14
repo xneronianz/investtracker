@@ -1,125 +1,245 @@
 {
-  "updated": "2026-12-13T14:07:53.760Z",
+  "updated": "2026-12-14T15:15:19.295Z",
   "items": [
     {
-      "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
-      "body": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
-      "link": "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html",
-      "date": "2026-12-13T10:00:39.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
-      "body": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben ...",
-      "link": "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html",
-      "date": "2026-12-13T10:00:34.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
-      "body": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
-      "link": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
-      "date": "2026-12-13T10:00:29.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "VN-Index continues to consolidate, with investors waiting for new signals. - Vietnam.vn",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWpfcWpUNTFReGVodkVmSlFlMkxObkdSVU1Td1c2TFplbks0WFNLSGd6N053N3hxM1NDWkFFaFp6VDRkOW40c19XQm95dWpQQnViZE1JSnJkc2xwWkh5LXV3d3lqbXJTTlBoNW5HUk45ZXNHMVRPaHl6aDNlV3...",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWpfcWpUNTFReGVodkVmSlFlMkxObkdSVU1Td1c2TFplbks0WFNLSGd6N053N3hxM1NDWkFFaFp6VDRkOW40c19XQm95dWpQQnViZE1JSnJkc2xwWkh5LXV3d3lqbXJTTlBoNW5HUk45ZXNHMVRPaHl6aDNlV3dLVjVQaFUtZw?oc=5",
-      "date": "2026-12-13T09:08:43.000Z",
-      "source": "Google News",
-      "badge": "vietnam"
-    },
-    {
-      "title": "Anutin to withdraw defamation suit against iLaw chief",
-      "body": "Prime Minister Anutin Charnvirakul will withdraw his defamation lawsuit against iLaw director Yingcheep Atchanont, who was sued over his public comments about alleged irregularities in the Senate selection process, a leg...",
-      "link": "https://www.bangkokpost.com/thailand/general/3371710/anutin-to-withdraw-defamation-suit-against-ilaw-chief",
-      "date": "2026-12-13T08:21:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Anwar says Israeli presence in Thailand potential threat to Malaysia",
-      "body": "Malaysian Prime Minister Anwar Ibrahim has called the growing number of Israeli citizens in southern Thailand \"a cause for concern\" and potential threat to Malaysia.",
-      "link": "https://www.bangkokpost.com/thailand/general/3371704/anwar-says-israeli-presence-in-thailand-potential-threat-to-malaysia",
-      "date": "2026-12-13T07:37:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Gold prices fell sharply in 2026. Will they recover in 2027? - Euronews",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXRueS1WejduVU9Xcy0zWFRKaG9RNUZaSzBzRnUwMU5Cc195eVZQXzBzSEVCUGlpOHluMW9tSzAxM243UkNweEdjeDdWVnRpUnBLZW9MRWc5ZU5MbFRRb1ZhbTl6THJEd2ZSVnlQNjVNUHRmLWNNUnFWQ0dkTT...",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXRueS1WejduVU9Xcy0zWFRKaG9RNUZaSzBzRnUwMU5Cc195eVZQXzBzSEVCUGlpOHluMW9tSzAxM243UkNweEdjeDdWVnRpUnBLZW9MRWc5ZU5MbFRRb1ZhbTl6THJEd2ZSVnlQNjVNUHRmLWNNUnFWQ0dkTTYwSnpqSmxIU1YxVk1Fd2N6TGE5VVh5MmkyRXRIQllZbFVMUUVPVnQ0c1l5cUZxekUybTE4SzBjM0R1eXhpckRR?oc=5",
-      "date": "2026-12-13T06:16:56.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "body": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-13T06:01:25.000Z",
-      "source": "BBC Business",
-      "badge": "global"
-    },
-    {
-      "title": "ANA suspends member services after cyberattack attempt, flights unaffected",
-      "body": "All Nippon Airways said on Sunday it suspended its member services including online reservations after detecting an attempt to gain unauthorised access to its computer system, but its flight operations were unaffected.",
-      "link": "https://www.bangkokpost.com/business/general/3371670/ana-suspends-member-services-after-cyberattack-attempt-flights-unaffected",
-      "date": "2026-12-13T05:11:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Princess Sirivannavari’s Chud Thai portraits light up Times Square",
-      "body": "Portraits of Her Royal Highness Princess Sirivannavari Nariratana Rajakanya wearing Thailand&rsquo;s traditional national dress have been showcased on giant digital billboards in New York&rsquo;s Times Square, following ...",
-      "link": "https://www.bangkokpost.com/thailand/general/3371664/princess-sirivannavaris-chud-thai-portraits-light-up-times-square",
-      "date": "2026-12-13T04:25:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "PM2.5 exceeds safe limits in eight Bangkok districts",
-      "body": "Fine particulate matter (PM2.5) levels exceeded the national safety standard in eight Bangkok districts on Sunday morning, with Thawi Watthana recording the worst air quality.",
-      "link": "https://www.bangkokpost.com/thailand/general/3371654/pm25-exceeds-safe-limits-in-eight-bangkok-districts",
-      "date": "2026-12-13T02:05:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "body": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-13T01:30:35.000Z",
-      "source": "BBC Business",
-      "badge": "global"
-    },
-    {
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "body": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-13T00:27:57.000Z",
-      "source": "BBC Business",
-      "badge": "global"
-    },
-    {
-      "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdT...",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
-      "date": "2026-12-12T21:35:00.000Z",
+      "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates - CNBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeX...",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5",
+      "date": "2026-12-14T14:56:09.000Z",
       "source": "Google News",
       "badge": "us"
     },
     {
-      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-      "body": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
-      "link": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-      "date": "2026-12-12T20:09:35.000Z",
+      "title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1...",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5",
+      "date": "2026-12-14T14:40:43.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "body": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+      "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "date": "2026-12-14T14:35:08.000Z",
+      "source": "CNBC Markets",
+      "badge": "global"
+    },
+    {
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "body": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "date": "2026-12-14T14:32:19.000Z",
       "source": "NY Times",
       "badge": "global"
+    },
+    {
+      "title": "St. Louis Fed President Musalem sees &apos;a few more&apos; rate hikes to control inflation",
+      "body": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "date": "2026-12-14T14:31:33.000Z",
+      "source": "CNBC Markets",
+      "badge": "global"
+    },
+    {
+      "title": "Gold Price Today on December 14, 2026 - USA Today",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi...",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
+      "date": "2026-12-14T14:14:00.000Z",
+      "source": "Google News",
+      "badge": "commodity"
+    },
+    {
+      "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes - WSJ",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUH...",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
+      "date": "2026-12-14T14:06:00.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "body": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-14T13:31:30.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "What to Expect From Trump and Xi’s Next Meeting",
+      "body": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
+      "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "date": "2026-12-14T13:29:57.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. - MarketWatch",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNDMzem9VcTQtY2JjY0ZvbjBQSEdCcnhHVmhWUjFab1VnV1draVFFOUR1bGo0QUMzX0dPSFlKU3BYUzBwTlViTDRXc0JGNTAyRmpRelVaY1ROSlVKZkt1MFhpaVVaZFZuajZLem43dGdwOVRQdVZRb0FxZGVZTF...",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNDMzem9VcTQtY2JjY0ZvbjBQSEdCcnhHVmhWUjFab1VnV1draVFFOUR1bGo0QUMzX0dPSFlKU3BYUzBwTlViTDRXc0JGNTAyRmpRelVaY1ROSlVKZkt1MFhpaVVaZFZuajZLem43dGdwOVRQdVZRb0FxZGVZTFVBdFpPSWJiS2hmRUJoQWpqLTdydnBOb3VYRHpBOU5UNEpDODFZa0prYlJfTmtpTF96WnhGelh2enJMMVRWWGczRTN5REhLOUJoUFJDR1h3SHIzRDY2bzBxWUo5djJEOGdjbjRVc1lzcHJLQktwVFhrQ1lXWHpKTVhoNQ?oc=5",
+      "date": "2026-12-14T13:11:00.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "body": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-14T12:53:07.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "body": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-14T12:31:22.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "body": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "date": "2026-12-14T11:40:20.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Bangkok ranks 40th among 48 global charming cities",
+      "body": "Bangkok has been ranked 40th out of 48 cities around the world for its ability to woo people to stay, according a Japanese city index released on Monday.",
+      "link": "https://www.bangkokpost.com/business/general/3372279/bangkok-ranks-40th-among-48-global-charming-cities",
+      "date": "2026-12-14T11:16:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "How a Tiny Chip Became America’s Biggest Weapon",
+      "body": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
+      "link": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+      "date": "2026-12-14T11:00:13.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Market Roundup 14 December 2026 - kaohoon international",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GU3J3ZUdjOFU0RzVxWjlsLVFyNGFCVkVfODNCeWNYbWZCZGJwLVdGYWE3ZS1PRm10S3RYY2FQcnRHZ2w0VXRtNEJwQzlrek52aUl1MUt1djFXQUlOb2FhWQ?oc=5\" target=\"_blank\">Market Roundup 14...",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GU3J3ZUdjOFU0RzVxWjlsLVFyNGFCVkVfODNCeWNYbWZCZGJwLVdGYWE3ZS1PRm10S3RYY2FQcnRHZ2w0VXRtNEJwQzlrek52aUl1MUt1djFXQUlOb2FhWQ?oc=5",
+      "date": "2026-12-14T10:47:36.000Z",
+      "source": "Google News",
+      "badge": "thai"
+    },
+    {
+      "title": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
+      "body": "Chon Buri&rsquo;s tourism industry has hailed the inaugural Tomorrowland Thailand 2026 as a success, with hotel occupancy rates exceeding 90% during the music festival and demand spilling over from Pattaya to Si Racha, B...",
+      "link": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
+      "date": "2026-12-14T10:14:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Stock market on December 14th: VN-Index struggles to maintain positive momentum, foreign investors heavily net sell. - Vietnam.vn",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDlVZ1dEMC1odmkzaDAxWk4zV0ZaUTVUbzcwaUFRdmcySGctOFFsY21tSHZhdTg2YXBGenliSGJYZ09mZm9SSnE3MkJTYjB5VTMzRVZySmJENnVyNHlPYXVzWWhDTWlPZ0k4T0p3a0p2TF9UTEs5aVVodE9xRW...",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDlVZ1dEMC1odmkzaDAxWk4zV0ZaUTVUbzcwaUFRdmcySGctOFFsY21tSHZhdTg2YXBGenliSGJYZ09mZm9SSnE3MkJTYjB5VTMzRVZySmJENnVyNHlPYXVzWWhDTWlPZ0k4T0p3a0p2TF9UTEs5aVVodE9xRWwzbHZiLV8tRDJ2RUVOU3RuNVFVWklPWUJiUXpKTDNrVk1MT0FSOEY0aw?oc=5",
+      "date": "2026-12-14T10:01:05.000Z",
+      "source": "Google News",
+      "badge": "vietnam"
+    },
+    {
+      "title": "THAI to name Varangkana Luerojvong as first female CEO",
+      "body": "Thai Airways International (THAI) is set to appoint its first female chief executive after a selection committee selected Varangkana Luerojvong for the position.",
+      "link": "https://www.bangkokpost.com/business/general/3372254/thai-to-name-varangkana-luerojvong-as-first-female-ceo",
+      "date": "2026-12-14T09:30:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "The Yield Curve Is Almost Inverted: So What? - Real Investment Advice",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDN3MU1lMnZwMDFVVW1mT2FldFVSQTRrd1pxdzJTQnVYSTRGWUM5XzlCNk5mUmNxRVJndVI4LXgzMHJXTUpJT0p3Rk92Rldhd04yTUZpNTdTbzVxR3RmbGJTTHk2UGN3b3pCbFFDWjFZR044QXJhWXJzaFczNk...",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDN3MU1lMnZwMDFVVW1mT2FldFVSQTRrd1pxdzJTQnVYSTRGWUM5XzlCNk5mUmNxRVJndVI4LXgzMHJXTUpJT0p3Rk92Rldhd04yTUZpNTdTbzVxR3RmbGJTTHk2UGN3b3pCbFFDWjFZR044QXJhWXJzaFczNkYtdkVINDJRdEdTR2hPZGdzZnRLSU1pZnc?oc=5",
+      "date": "2026-12-14T09:13:13.000Z",
+      "source": "Google News",
+      "badge": "bond"
+    },
+    {
+      "title": "Gold, silver fall up to 1.7% on MCX: Why silver is losing more and what’s next - TradingView",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fSzhySXBabmpEbzZzMEJ2VlhueXVCMFZzd1hrQm9SRk44U01QVlE3NFBIQU9RV3V6Mi0wTUdtVlp5UkFLeDFkeXU1WDQtSk5tYzdsNk1IQ2JrN2NaZGpreGdrREh6cG8?oc=5\" target=\"_blank\">Gold, si...",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fSzhySXBabmpEbzZzMEJ2VlhueXVCMFZzd1hrQm9SRk44U01QVlE3NFBIQU9RV3V6Mi0wTUdtVlp5UkFLeDFkeXU1WDQtSk5tYzdsNk1IQ2JrN2NaZGpreGdrREh6cG8?oc=5",
+      "date": "2026-12-14T09:04:46.000Z",
+      "source": "Google News",
+      "badge": "commodity"
+    },
+    {
+      "title": "Can you guess how oil, gold and the dollar moved in 2026? - Al Jazeera",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPQUp5RWJsMnl6NFpVbzJ1WU5YTHJyc0JBbDlRQlk1bGFjTTFwRmRVZUVXSGZiRXk2U3l6ajRnc2tCemtOYjV1TmNpSkZrcWlGNl9VaWNjaHd6X2RyT1gxQ3hJRFl3VXp2SGU3dnBKMUdiSUhBSVIwX1F2b3loRl...",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUp5RWJsMnl6NFpVbzJ1WU5YTHJyc0JBbDlRQlk1bGFjTTFwRmRVZUVXSGZiRXk2U3l6ajRnc2tCemtOYjV1TmNpSkZrcWlGNl9VaWNjaHd6X2RyT1gxQ3hJRFl3VXp2SGU3dnBKMUdiSUhBSVIwX1F2b3loRlJtR3pJU2FIckFacVMyVndKZTNnVHkyaG8ycFRFTm9qQdIBowFBVV95cUxPOGtlMVlhNnh2RzhCaGVGNk1jUk4tbERFbHkxUkJvM2tzdFVUbGtDNndGWHVUTHJSY3dYazNVZ3lnM3hGVjZQSkFvNmk4Z3dScllCcF95bXljN3hYZjQteGtKUE5ONGxKa2I5NWVwVEVtYnF2SURTSkdOcXk4N0hyZERDMlhhTWJZdmtVNUstN2ItMHVpTlhRMm9pcEVzaDZCMDNj?oc=5",
+      "date": "2026-12-14T08:46:09.000Z",
+      "source": "Google News",
+      "badge": "commodity"
+    },
+    {
+      "title": "Pattaya hails B6bn Tomorrowland boost, seeks motorbike taxi checks",
+      "body": "CHON BURI &mdash; Tomorrowland Thailand 2026 generated at least 6 billion baht in economic activity, says Pattaya Mayor Poramet Ngampichet, who is calling for motorcycle taxi drivers to be registered ahead of next year's...",
+      "link": "https://www.bangkokpost.com/business/general/3372236/pattaya-hails-b6bn-tomorrowland-boost-seeks-motorbike-taxi-checks",
+      "date": "2026-12-14T08:27:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Markets Brief: The Bond Market and the Ticking Time Bomb of Government Debt - Morningstar",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjZidVBtMjVwbVViaTZqaHR0R1VJOHVwZGNfTFNjdEZ2TEdJMEtWOUwyUXJkLWdha1ZYbi01bVpqaFJVaTF3cWhUbHBrbEk4LTY0OTFGdWt6M2M2Y0lnUmtNVVRadmU4d3Z3MVZ5U0w4MTJ2TEJPcnU2TU1NV1...",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjZidVBtMjVwbVViaTZqaHR0R1VJOHVwZGNfTFNjdEZ2TEdJMEtWOUwyUXJkLWdha1ZYbi01bVpqaFJVaTF3cWhUbHBrbEk4LTY0OTFGdWt6M2M2Y0lnUmtNVVRadmU4d3Z3MVZ5U0w4MTJ2TEJPcnU2TU1NV1FGM0V2eXBGekwyYVBFN0w4dERLMVFOWjNlYjBXSQ?oc=5",
+      "date": "2026-12-14T07:00:00.000Z",
+      "source": "Google News",
+      "badge": "bond"
+    },
+    {
+      "title": "China earthquake kills 61, injures 121",
+      "body": "BEIJING &mdash; An earthquake struck a mountainous area of northwestern China on Monday, killing at least 61 people and injuring 121, and triggering a rescue operation in snowy, subzero conditions.",
+      "link": "https://www.bangkokpost.com/world/3372205/china-earthquake-kills-61-injures-121",
+      "date": "2026-12-14T06:45:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "SET Index Rebounds Amid Support From Global Tech Recovery and Domestic Tourism - kaohoon international",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xXzBNZ0dKa1ZFMTlSUzdrR0VyZWZXYllwM3FFelo0UE9YVlBNdmpITlc2dkRmbjMteW5jeU9NUEdlQWZvb2tFVFF3N2F4X1hGZzZaLVpQSF82a1JwRzZPYg?oc=5\" target=\"_blank\">SET Index Rebound...",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xXzBNZ0dKa1ZFMTlSUzdrR0VyZWZXYllwM3FFelo0UE9YVlBNdmpITlc2dkRmbjMteW5jeU9NUEdlQWZvb2tFVFF3N2F4X1hGZzZaLVpQSF82a1JwRzZPYg?oc=5",
+      "date": "2026-12-14T06:20:19.000Z",
+      "source": "Google News",
+      "badge": "thai"
+    },
+    {
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "body": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-14T04:45:19.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "Stock market this week: VN-Index awaits capital inflow, hoping to return to the 1,700 point mark. - Vietnam.vn",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVRRMmdxcWg4dnFXbHo5dHlqaDlraUdPZmtycWx1dXV6b25Ya2JxcUkwUEV4TlZWd01qM09hNUNpQUN5SkwxZ3pDWXE1NTNzVjlYMGgxTmVyeFlZazBwSjZ0SEM0ZGNSTHN6Vnh1aFJBNVYwcVVwRkhGSWl1eF...",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVRRMmdxcWg4dnFXbHo5dHlqaDlraUdPZmtycWx1dXV6b25Ya2JxcUkwUEV4TlZWd01qM09hNUNpQUN5SkwxZ3pDWXE1NTNzVjlYMGgxTmVyeFlZazBwSjZ0SEM0ZGNSTHN6Vnh1aFJBNVYwcVVwRkhGSWl1eFZqaEFuTlp1SS1DR2FaRmJzV2dXSzd0R1o0U2ZGOEx1V25OVzZjVklwQ3ROamloQUE?oc=5",
+      "date": "2026-12-14T02:19:01.000Z",
+      "source": "Google News",
+      "badge": "vietnam"
+    },
+    {
+      "title": "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026 - CBS News",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NoWkVHakVlVHZBTlUzS1Q5WkhOMUlhV25sNHBpb3VHUVBkTVJibkgyMTBfbksxQmNYbHRXMWVWa3N1Ty1fa0tXakV5UHFITWwtYXcxQmkyY2dVSzhaZ0UwUk9yZVVjLXVhX2tIOGdySnpWc2NJSjNFUXltQT...",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NoWkVHakVlVHZBTlUzS1Q5WkhOMUlhV25sNHBpb3VHUVBkTVJibkgyMTBfbksxQmNYbHRXMWVWa3N1Ty1fa0tXakV5UHFITWwtYXcxQmkyY2dVSzhaZ0UwUk9yZVVjLXVhX2tIOGdySnpWc2NJSjNFUXltQThGX3BSbDJHS19VeVNLTGhMd1hOeDQ5T0R3QTVod19kQQ?oc=5",
+      "date": "2026-12-13T17:28:00.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power - Fox Business",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm...",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
+      "date": "2026-12-13T14:00:00.000Z",
+      "source": "Google News",
+      "badge": "us"
     },
     {
       "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
@@ -138,70 +258,6 @@
       "badge": "global"
     },
     {
-      "title": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day - Yahoo Finance",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPak1Fa3ZSM0h2V0N1V0l4cWF3MUctcC1qTUs2MV9DYlFwWGFqZ0Y4c2h3aDFNbjNmLUNrXzFGVm5kc0w0cjBnRFJpbEJHa0xabXZnbjNsVE9rRGlZUzRtV0RrQnVsWU5FSF96X3A1ZzZMWkpZLUsxOGJhVGNaLW...",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPak1Fa3ZSM0h2V0N1V0l4cWF3MUctcC1qTUs2MV9DYlFwWGFqZ0Y4c2h3aDFNbjNmLUNrXzFGVm5kc0w0cjBnRFJpbEJHa0xabXZnbjNsVE9rRGlZUzRtV0RrQnVsWU5FSF96X3A1ZzZMWkpZLUsxOGJhVGNaLWh2NnNVUUEtV3lwMGRTWHZWZTRpQmRlNm94RjVHU1Zhb1RHYkZqTEhkRkJEMzRST2I0cV9zUXRvQ0M4WkxKaUNQUnB5MThOaGl5REthTGNocVk?oc=5",
-      "date": "2026-12-12T14:00:00.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "body": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-12T11:14:55.000Z",
-      "source": "BBC Business",
-      "badge": "global"
-    },
-    {
-      "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1...",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
-      "date": "2026-12-12T10:00:00.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Tinder goes analogue with more dating events",
-      "body": "Tinder, a dating app owned by US-based Match Group, plans to expand its real-life events to Chiang Mai, Chon Buri and Phuket in 2027 after lonely singles helped make Bangkok the city with the highest number of Tinder eve...",
-      "link": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
-      "date": "2026-12-12T01:16:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros - Barron's",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNemhoMFd0VkRMMDBCQV9iUk5KZXotQ0piLXVWcUE2b1R1VldpOENKeDlaMUJDN1dUMlg1MDR0U28xT3FlSHJ4T1JDRFFnVEl0RDc0UVBHcjlRdmJZZnc5NnlzSHEzWmQ3Q1gzUkNRRzc1SVZWOVpObFpWTmtHNG...",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemhoMFd0VkRMMDBCQV9iUk5KZXotQ0piLXVWcUE2b1R1VldpOENKeDlaMUJDN1dUMlg1MDR0U28xT3FlSHJ4T1JDRFFnVEl0RDc0UVBHcjlRdmJZZnc5NnlzSHEzWmQ3Q1gzUkNRRzc1SVZWOVpObFpWTmtHNGZvZ25hN09qSUtrcjhxV2ZZVzhXV0xDZjBtLVhRNlZnUWVvUlFEb3pnMlRLVl9m?oc=5",
-      "date": "2026-12-12T00:05:00.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "KTB targets regional trade for growth",
-      "body": "International markets are emerging as the next growth frontier for Krungthai Bank (KTB) as the lender seeks to capitalise on rising trade and investment flows across Asean+5 economies.",
-      "link": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
-      "date": "2026-12-11T23:54:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Thailand seen as emerging hub for foreign investment",
-      "body": "The Organisation for Economic Co-operation and Development (OECD) has ranked Thailand among the top 10 non-member economies with the fastest-growing foreign investment pledges across six strategic industries, underscorin...",
-      "link": "https://www.bangkokpost.com/business/investment/3370970/thailand-seen-as-emerging-hub-for-foreign-investment",
-      "date": "2026-12-11T23:48:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off - Yahoo Finance",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU9PUjV3dUNIYlQtUTQxc1poYmtTTnY5Rl85V0d6MG16X2o1S0dzRTNFSVdHZ3pQM3BMaDQyV09sS2tfMy1QaTUzU2xaQVVQWUNLQlNuWF92QldfVzlBRkZhUXJ0TU03WUd2S0Z4M0NJTi1GTWZXeWlfMVdVWG...",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU9PUjV3dUNIYlQtUTQxc1poYmtTTnY5Rl85V0d6MG16X2o1S0dzRTNFSVdHZ3pQM3BMaDQyV09sS2tfMy1QaTUzU2xaQVVQWUNLQlNuWF92QldfVzlBRkZhUXJ0TU03WUd2S0Z4M0NJTi1GTWZXeWlfMVdVWGlQclhMTDcxbnA0T3NjVTh5QUVRN0dySlBHSFBNMXdVVzhYUzhkaUtLdkFESWNwcFlXd3JKbnZFaElydEY4U2JrUkRmQmNjU1R4b2hfaGJFbFl3?oc=5",
-      "date": "2026-12-11T21:13:35.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
       "title": "Fed policymakers express concerns about inflation path - Reuters",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWl...",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
@@ -218,56 +274,8 @@
       "badge": "commodity"
     },
     {
-      "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids - Bloomberg.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdhMUNTaUZxTEF1V0ZDSzZLa1M3YTM5RnBjbnRoVDFqNmRPYlVtVWxCVjNjWFphOWZVcGRvRTNWQlBBYjcxMk5KQldubHBXY2JBX2hNa1JCQUx6ZzkyRFluYUZ0ckRZUUNlS0ctWUZYZWZfSzZXRklieklNTD...",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdhMUNTaUZxTEF1V0ZDSzZLa1M3YTM5RnBjbnRoVDFqNmRPYlVtVWxCVjNjWFphOWZVcGRvRTNWQlBBYjcxMk5KQldubHBXY2JBX2hNa1JCQUx6ZzkyRFluYUZ0ckRZUUNlS0ctWUZYZWZfSzZXRklieklNTDgzYmtsXzFDY0ZqeDJnOEhGUS1CVG1DMVpteDJGcHc0QXFSbXZLUk5JSlFmVlBlemFERA?oc=5",
-      "date": "2026-12-11T20:23:42.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
-      "title": "Fed&apos;s Goolsbee worries that inflation is &apos;getting worse&apos;; Waller presses case for more hikes",
-      "body": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "date": "2026-12-11T19:52:02.000Z",
-      "source": "CNBC Markets",
-      "badge": "global"
-    },
-    {
-      "title": "What Has Driven the Recent Rise in Long-Term U.S. Bond Yields? - Econofact",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNczF1bUU1Q1pWTjN4dFBjdG16RzRHazNIU2VDR1JLWHozb3pQRUFHVmE5c3FyTjFNeHJqekh2bUNET21VYjNvM3IyTW1GM2I0SjVzbGFEMmFmeDRNT0xnaDlnTHdtLUp5OFg2anNkV0Q0V2E0dGxuczRvTkdMdl...",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczF1bUU1Q1pWTjN4dFBjdG16RzRHazNIU2VDR1JLWHozb3pQRUFHVmE5c3FyTjFNeHJqekh2bUNET21VYjNvM3IyTW1GM2I0SjVzbGFEMmFmeDRNT0xnaDlnTHdtLUp5OFg2anNkV0Q0V2E0dGxuczRvTkdMdlNOemxUVjRRalFHa0E?oc=5",
-      "date": "2026-12-11T19:09:52.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
-      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVl...",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-      "date": "2026-12-11T18:17:28.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Thai Stock Market Outlook on 12 November 2026 - kaohoon international",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNTM5SGNxanhsb0xSanNFejBzTGpkRjdnMy1kc3JQcXp3LVJROXFRQlU5b2dTaHQwbEU4NTB0WTVlTlZISmZyNmxETHkyUE9Ia1FTel9odDhtSUZmTFNEaA?oc=5\" target=\"_blank\">Thai Stock Market...",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNTM5SGNxanhsb0xSanNFejBzTGpkRjdnMy1kc3JQcXp3LVJROXFRQlU5b2dTaHQwbEU4NTB0WTVlTlZISmZyNmxETHkyUE9Ia1FTel9odDhtSUZmTFNEaA?oc=5",
-      "date": "2026-12-11T13:59:05.000Z",
-      "source": "Google News",
-      "badge": "thai"
-    },
-    {
-      "title": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5\" targ...",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
-      "date": "2026-12-11T11:22:26.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWn...",
+      "body": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdG...",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
       "date": "2026-12-11T10:46:00.000Z",
       "source": "Google News",
@@ -280,6 +288,14 @@
       "date": "2026-12-11T10:40:30.000Z",
       "source": "Google News",
       "badge": "bond"
+    },
+    {
+      "title": "U.S. Dollar to Thai Baht - USD/THB Exchange Rate Chart - FOREX.com",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yTG5SODhoS1R5OU5WV043bnpTalJnaUhnSXFNQzNjMkU2SjFialp1NjZnWThlb1Rtam51T0RQTXNUdlpjXy1VV1hCTWNHTFRGN1BTb0FnS1E2WU1Za0Jr?oc=5\" target=\"_blank\">U.S. Dollar to Thai...",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yTG5SODhoS1R5OU5WV043bnpTalJnaUhnSXFNQzNjMkU2SjFialp1NjZnWThlb1Rtam51T0RQTXNUdlpjXy1VV1hCTWNHTFRGN1BTb0FnS1E2WU1Za0Jr?oc=5",
+      "date": "2026-12-11T08:00:00.000Z",
+      "source": "Google News",
+      "badge": "thai"
     },
     {
       "title": "Over 11.4 million billion VND in household deposits and the challenge of unlocking long-term capital sources. - Vietnam.vn",
@@ -298,44 +314,12 @@
       "badge": "us"
     },
     {
-      "title": "Santander's 2027 oil and copper price forecasts - CEO Magazyn",
+      "title": "Santander's 2027 oil and copper price forecasts | CEO Magazine Poland - CEO Magazyn",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1IaUNUQkdJUkgzanllUWo2NmNZcUowc0xFSXY3STYxRTNhOXk0VC1TakY2ZEtEb0pvc0xBc09Sa3ZzdXFHYm9zM3BIQ1RqUTV4UVFnMm5zTjRTcG4yWlF6VFZiN1kyN2R0dDdHUkhIdXZTUllha3plYUVLZTE?oc...",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IaUNUQkdJUkgzanllUWo2NmNZcUowc0xFSXY3STYxRTNhOXk0VC1TakY2ZEtEb0pvc0xBc09Sa3ZzdXFHYm9zM3BIQ1RqUTV4UVFnMm5zTjRTcG4yWlF6VFZiN1kyN2R0dDdHUkhIdXZTUllha3plYUVLZTE?oc=5",
       "date": "2026-12-10T21:36:11.000Z",
       "source": "Google News",
       "badge": "commodity"
-    },
-    {
-      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "body": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-      "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "date": "2026-12-10T21:12:47.000Z",
-      "source": "CNBC Markets",
-      "badge": "global"
-    },
-    {
-      "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike - WSJ",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0...",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
-      "date": "2026-12-10T20:56:00.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
-      "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says - WSJ",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnZuazFoX2t2dVNjUmEzNjlxME81YTlmdXRldDBQUWVfeWNhN1JNLVhVRHRhbDJFQzNXcGhQMnlCcmFvREFiMnJUbmQxbkxNMHlrVkhiaGFBRlNHem55OWRZWmhkbjJXcnB2elRRZWplczFWUjNSdFFtTUN4MH...",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnZuazFoX2t2dVNjUmEzNjlxME81YTlmdXRldDBQUWVfeWNhN1JNLVhVRHRhbDJFQzNXcGhQMnlCcmFvREFiMnJUbmQxbkxNMHlrVkhiaGFBRlNHem55OWRZWmhkbjJXcnB2elRRZWplczFWUjNSdFFtTUN4MHRXeExhemxMTEdWYjltTFlxd1ZIYzhORFVKWUROM1VSbnZ4UzU4YmZ6d1V3WGlvdUVr?oc=5",
-      "date": "2026-12-10T08:16:00.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "Vingroup stocks lead market rally as Pham Nhat Vuong gains nearly $1 billion - Báo VietNamNet",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0ltTUVsanZXZmxoV1ZVUElQLWJHTTZGV0FqYVlvdkpIMENLOXRYUHF0Z1gwcy1NaEpsOElwaDJGd2NCMjN1VldYSTJaeTF5VGJZSHE0ajJnUW9qZFBvZ1JPZkN1bjR4cWt3RUVOMk11eFFvbGQtRFdFVnBMUD...",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0ltTUVsanZXZmxoV1ZVUElQLWJHTTZGV0FqYVlvdkpIMENLOXRYUHF0Z1gwcy1NaEpsOElwaDJGd2NCMjN1VldYSTJaeTF5VGJZSHE0ajJnUW9qZFBvZ1JPZkN1bjR4cWt3RUVOMk11eFFvbGQtRFdFVnBMUDhLSE45bkd3bXQzVC0zenhtUDVrMUR3V0x1UW4xMzZUcUNxbS0ycjh6QUtOZ1FJa0F3WW5Kdw?oc=5",
-      "date": "2026-12-10T07:03:00.000Z",
-      "source": "Google News",
-      "badge": "vietnam"
     },
     {
       "title": "TSMC’s November sales jump as AI chip demand stays strong",
@@ -362,22 +346,6 @@
       "badge": "us"
     },
     {
-      "title": "Thai Stock Market Outlook on 9 December 2026 - kaohoon international",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jMGIxbkp1T0hHUENxeHc0MVNMMWRoM0NMSkZyOU9ZZ0syVjdqM0hkMWJHRDYtR0pTblJqTUx2SGx4MGp1Y1hkb0h2aTlHdzVmMkNOc2Z5a0cwYzBzSHJaQg?oc=5\" target=\"_blank\">Thai Stock Market...",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jMGIxbkp1T0hHUENxeHc0MVNMMWRoM0NMSkZyOU9ZZ0syVjdqM0hkMWJHRDYtR0pTblJqTUx2SGx4MGp1Y1hkb0h2aTlHdzVmMkNOc2Z5a0cwYzBzSHJaQg?oc=5",
-      "date": "2026-12-09T02:47:43.000Z",
-      "source": "Google News",
-      "badge": "thai"
-    },
-    {
-      "title": "Thai borrowing costs could rise even if key rate stays at 1% - Nation Thailand",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcXdPTWxQZUt5VFQtcE1NaFRUZ1IzTk9uQzVzMXpaQkxiZm5ucjV5Q0dBX3hsMVE1RDNldU5rWGhiOElpWFYyWk9FTWhlYXk3aDFQU3ZHVjZHdDhtMzQ3MEY3Zll4TGc?oc=5\" target=\"_blank\">Thai bor...",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcXdPTWxQZUt5VFQtcE1NaFRUZ1IzTk9uQzVzMXpaQkxiZm5ucjV5Q0dBX3hsMVE1RDNldU5rWGhiOElpWFYyWk9FTWhlYXk3aDFQU3ZHVjZHdDhtMzQ3MEY3Zll4TGc?oc=5",
-      "date": "2026-12-08T00:51:00.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
       "title": "How Does the iShares MSCI Emerging Markets Asia ETF Cover the Asian Growth Story? - Kalkine",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxONHpZSEZXLWpBYmdGaUJmS01CUE1mY2syTk1JdEJJeC14WHFqUUJ0QjRfWDBjMmg2eE4tM3FoMlJRNVRvYWhtOEpkUXFSQ1IzeUN5d2dZZldRSF9rbkJFVjJ5UkRvcUJnS3pVcXItalRfR01uR1BvMG1RREk1WH...",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONHpZSEZXLWpBYmdGaUJmS01CUE1mY2syTk1JdEJJeC14WHFqUUJ0QjRfWDBjMmg2eE4tM3FoMlJRNVRvYWhtOEpkUXFSQ1IzeUN5d2dZZldRSF9rbkJFVjJ5UkRvcUJnS3pVcXItalRfR01uR1BvMG1RREk1WHB6UWZCTTJZOFh1NGhuMk1Tc2VmZjZnNERyZ2xPNll4eTBiYlJ4MHQ1dE1fU0pkUDMzbTRHamdkM3hzWUtZTlNObGVkdlJv?oc=5",
@@ -386,20 +354,52 @@
       "badge": "em"
     },
     {
-      "title": "Emerging Asia (Ex China) Government Bonds Monthly - December 2026 - Seeking Alpha",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hyXzFCb2k2YTZVbWE0Z2ozWVhmdVZNelJpMEh4OGdUTHlUbDZRSzVFeHAtYWR2blBuX0psZ0NjTlFTSFBpblhsOGU0eXZGTUJMa24tb0dtaG93OFJoUm13WFNQLUVLZFZJLXRwblJaRERFU09VM0l6VkFhZE...",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hyXzFCb2k2YTZVbWE0Z2ozWVhmdVZNelJpMEh4OGdUTHlUbDZRSzVFeHAtYWR2blBuX0psZ0NjTlFTSFBpblhsOGU0eXZGTUJMa24tb0dtaG93OFJoUm13WFNQLUVLZFZJLXRwblJaRERFU09VM0l6VkFhZENubjA1OTB0TmtOM2RYME14dUFST1ZmaDlJa0tYcTFKVmtoandNOQ?oc=5",
-      "date": "2026-12-03T12:05:00.000Z",
+      "title": "ETFs to Watch as Emerging Markets Are Set to Beat Developed Nations by 2034 - TradingView",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQcDJZanBxa05qWjFHMDRJdHlkSklwWHIyLXNLamRFWHlyYU5feW05TzBOU0k3cm1ueXlUOC1JZFJOV0o4bzZYZ2l5OVpXUDFSeWEtbTd5VC13bElla0t2TE9VNGJueno3OHh2TXhGWWxaMW9RaUtoaDNLZHlyVj...",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcDJZanBxa05qWjFHMDRJdHlkSklwWHIyLXNLamRFWHlyYU5feW05TzBOU0k3cm1ueXlUOC1JZFJOV0o4bzZYZ2l5OVpXUDFSeWEtbTd5VC13bElla0t2TE9VNGJueno3OHh2TXhGWWxaMW9RaUtoaDNLZHlyVjVrVEpuZGZvWWY3VXg2V1JueTB5c2djT1dwaXAzMk1MTGU1VFg3V3BwT1N6NXRJSmw5Q0QwRGI2eXVxTEMzcDBMMEhkYlVqc0JMd2RDUQ?oc=5",
+      "date": "2026-12-01T12:45:00.000Z",
       "source": "Google News",
-      "badge": "bond"
+      "badge": "em"
     },
     {
-      "title": "Goldman Sachs Research Warns of \"Deglobalization Trap\": Oil and Copper Price Gains Now Drive Only Half the Investment Response, Commodity Volatility M",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9XTmp3LWxQQmVHekxJQ245VlFlNndFRmRqWVhxSkpoVHZRV29NSXFIYm4tb0t3cDhnbUZfTUZuRENSNXRXQU1Qcm51SFhxRDhzek1pS2laYUxxOE9YSk1zR04xS0NqdEtwazh6QmN5Vms4QnFfWlE?oc=5\" targ...",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XTmp3LWxQQmVHekxJQ245VlFlNndFRmRqWVhxSkpoVHZRV29NSXFIYm4tb0t3cDhnbUZfTUZuRENSNXRXQU1Qcm51SFhxRDhzek1pS2laYUxxOE9YSk1zR04xS0NqdEtwazh6QmN5Vms4QnFfWlE?oc=5",
-      "date": "2026-12-02T08:00:00.000Z",
+      "title": "Thailand tightens short-selling rules as Asia moves to calm AI-driven selloff - Reuters",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTJYTHhGMW1HMThlTWgyRzNxNUlsdWZLaEFKVEh0dkFHbnZYbXQ0dmQ0M1FYXzg5Z3lMaVlIOGNZeHR1TTV4YUlsWTV5eVp4Mkp6cDNxd3ZjbkZ3VXhZTnVxU2pzbkVZSGo1TUl5c1lBaksya2FFNjBzQ3JBU3...",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTJYTHhGMW1HMThlTWgyRzNxNUlsdWZLaEFKVEh0dkFHbnZYbXQ0dmQ0M1FYXzg5Z3lMaVlIOGNZeHR1TTV4YUlsWTV5eVp4Mkp6cDNxd3ZjbkZ3VXhZTnVxU2pzbkVZSGo1TUl5c1lBaksya2FFNjBzQ3JBU3I5eE5kVkFUOElfYWdfbkVxSHBGdVkwTzk0cmxTdDNjUUdWU09lRFM1VHZZWUN0bWMxSWI1T0dyM1piSmFrcnl0Yw?oc=5",
+      "date": "2026-11-30T08:00:00.000Z",
+      "source": "Google News",
+      "badge": "thai"
+    },
+    {
+      "title": "China's chip stocks post record 17.6% one-day gain on state support pledge - MLQ.ai",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTVkUkdrQ3VtWVN4cXBLU09QNmwtZzJmMnhVRnA2THZLMC1sTms1ZmZDRjBfZy1hUlNWSXZvdmRieXQ0ZS1seHJxWXc2UEhTVk5yZmY4NTJUMHA5QjVtWHJVR2FIX002aWJVYjk3cFliOGtSeXdzc1NEX1RicD...",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTVkUkdrQ3VtWVN4cXBLU09QNmwtZzJmMnhVRnA2THZLMC1sTms1ZmZDRjBfZy1hUlNWSXZvdmRieXQ0ZS1seHJxWXc2UEhTVk5yZmY4NTJUMHA5QjVtWHJVR2FIX002aWJVYjk3cFliOGtSeXdzc1NEX1RicDZ2S2ktamxnUVRhWDYtUUNvclhGUXlZUzZN?oc=5",
+      "date": "2026-11-27T08:00:00.000Z",
+      "source": "Google News",
+      "badge": "china"
+    },
+    {
+      "title": "ASEAN Investment Report 2026 | Foreign direct investment and intangible development - UN Trade and Development (UNCTAD)",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5RaGI3eDlFSVoxNmRNNFNmUUxyTGpsWFBmcnFxM2pFSjN5R3JtQXVOV19NY1FGZ0FkbnVXVTBsSTl3QUoyTHlFMUhYZF9PR2liRkVvNWY2VGFkNWxNNWVvbHNSTEhPN2RjWS1z?oc=5\" target=\"_blank\">ASE...",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RaGI3eDlFSVoxNmRNNFNmUUxyTGpsWFBmcnFxM2pFSjN5R3JtQXVOV19NY1FGZ0FkbnVXVTBsSTl3QUoyTHlFMUhYZF9PR2liRkVvNWY2VGFkNWxNNWVvbHNSTEhPN2RjWS1z?oc=5",
+      "date": "2026-11-27T08:00:00.000Z",
+      "source": "Google News",
+      "badge": "em"
+    },
+    {
+      "title": "The Commodities Feed: Copper and gold rebound while oil extends gains - ING Think",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1FFamxHWGxzaW1Gc05wWnhRdTVuRWt5NlRWbldTZXdaalQwOGJVRzdvbGhVSy1waW5ONW5pWG84UlhKVXljVUJscjdGZGR5RV9GSVBQMGJXWTZYTERRS3BsNTZ4elkxa3l3OUZ6LVVQTG13bno5NDgyY0JRcT...",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1FFamxHWGxzaW1Gc05wWnhRdTVuRWt5NlRWbldTZXdaalQwOGJVRzdvbGhVSy1waW5ONW5pWG84UlhKVXljVUJscjdGZGR5RV9GSVBQMGJXWTZYTERRS3BsNTZ4elkxa3l3OUZ6LVVQTG13bno5NDgyY0JRcTZjamxZcTltN25nOF9yS29GclRlOWNuY1hSamR3TDduZ1hkTVE?oc=5",
+      "date": "2026-11-26T08:00:00.000Z",
       "source": "Google News",
       "badge": "commodity"
+    },
+    {
+      "title": "3 Surprising Emerging Market ETFs That Starred This Year - ETF Database",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUFWbWR3QUxuTVh6WE1QMGVVbmUtY3ZxbGdxZHdhNHk1OUZ4enhsaWxaYnYyLV90X3VBalVBSF9TVmVnQnkyUm10R0JFZGMxQmVSZUF0R0l4dExHZFl1T1FLc2laWFZ6cTV3M1NibWZLWmdicTJzQlo3RWMzVV...",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUFWbWR3QUxuTVh6WE1QMGVVbmUtY3ZxbGdxZHdhNHk1OUZ4enhsaWxaYnYyLV90X3VBalVBSF9TVmVnQnkyUm10R0JFZGMxQmVSZUF0R0l4dExHZFl1T1FLc2laWFZ6cTV3M1NibWZLWmdicTJzQlo3RWMzVVg4czBueHd1QXlfZ3g5aGx3?oc=5",
+      "date": "2026-11-19T08:00:00.000Z",
+      "source": "Google News",
+      "badge": "em"
     }
   ]
 }
