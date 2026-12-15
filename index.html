@@ -6609,12 +6609,11 @@
             if (!input) return;
             const name = input.value.trim() || `Fav ${currentFavPreset}`;
             favNames[currentFavPreset] = name;
-            // Update main buttons
-            const btn = document.getElementById(`favBtn${currentFavPreset}`);
-            if (btn) btn.textContent = '⭐ ' + name;
-            // Update modal tab
-            const tab = document.getElementById(`favTab${currentFavPreset}`);
-            if (tab) tab.textContent = '⭐ ' + name;
+            // Refresh EVERY copy of this favorite's label — Dashboard buttons,
+            // Fund Data tab buttons and the settings-modal tab. Previously only
+            // the Dashboard button and modal tab were updated here, so a rename
+            // didn't show on the Fund Data tab until the page was reloaded.
+            applyFavNames();
             saveToLocalStorage();
         }
 
