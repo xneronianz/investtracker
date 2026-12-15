@@ -421,11 +421,12 @@
                     <button onclick="applyFavoriteFilter(3)" id="favBtn3" class="btn-action text-white py-3 font-bold shadow-md transition-all text-xs flex-1 text-center" style="background:linear-gradient(135deg,#5b21b6,#4c1d95);">⭐ Fav 3</button>
                     <button onclick="openFavoritesModal(0)" class="btn-action text-white px-3 py-3 rounded-r-xl font-bold shadow-md transition-all text-xs" style="background:#4c1d95;" title="Configure Favorites">⚙️</button>
                 </div>
-                <!-- Row 2: Fav 4 | Fav 5 | Fav 6 -->
+                <!-- Row 2: Fav 4 | Fav 5 | Fav 6 | Fav 7 -->
                 <div class="flex gap-[2px]">
                     <button onclick="applyFavoriteFilter(4)" id="favBtn4" class="btn-action text-white py-3 rounded-l-xl font-bold shadow-md transition-all text-xs flex-1 text-center" style="background:linear-gradient(135deg,#0369a1,#0284c7);">⭐ Fav 4</button>
                     <button onclick="applyFavoriteFilter(5)" id="favBtn5" class="btn-action text-white py-3 font-bold shadow-md transition-all text-xs flex-1 text-center" style="background:linear-gradient(135deg,#0284c7,#0ea5e9);">⭐ Fav 5</button>
-                    <button onclick="applyFavoriteFilter(6)" id="favBtn6" class="btn-action text-white py-3 rounded-r-xl font-bold shadow-md transition-all text-xs flex-1 text-center" style="background:linear-gradient(135deg,#0ea5e9,#06b6d4);">⭐ Fav 6</button>
+                    <button onclick="applyFavoriteFilter(6)" id="favBtn6" class="btn-action text-white py-3 font-bold shadow-md transition-all text-xs flex-1 text-center" style="background:linear-gradient(135deg,#0ea5e9,#06b6d4);">⭐ Fav 6</button>
+                    <button onclick="applyFavoriteFilter(7)" id="favBtn7" class="btn-action text-white py-3 rounded-r-xl font-bold shadow-md transition-all text-xs flex-1 text-center" style="background:linear-gradient(135deg,#06b6d4,#0d9488);">⭐ Fav 7</button>
                 </div>
                 <!-- Row 3: Auto NAV | Clear Filters | Simulator -->
                 <div class="grid grid-cols-3 gap-2">
@@ -849,11 +850,12 @@
                         <button onclick="applyFavoriteFilter(3)" id="fundTabFavBtn3" class="btn-action text-white py-2.5 font-bold shadow-md text-xs flex-1 text-center" style="background:linear-gradient(135deg,#5b21b6,#4c1d95);">⭐ Fav 3</button>
                         <button onclick="openFavoritesModal(0)" class="btn-action text-white px-2 py-2.5 rounded-r-xl font-bold shadow-md text-xs" style="background:#4c1d95;" title="Configure Favorites">⚙️</button>
                     </div>
-                    <!-- Row 3: Fav 4-6 + Clear Filters -->
+                    <!-- Row 3: Fav 4-7 + Clear Filters -->
                     <div class="flex gap-[2px]">
                         <button onclick="applyFavoriteFilter(4)" id="fundTabFavBtn4" class="btn-action text-white py-2.5 rounded-l-xl font-bold shadow-md text-xs flex-1 text-center" style="background:linear-gradient(135deg,#0369a1,#0284c7);">⭐ Fav 4</button>
                         <button onclick="applyFavoriteFilter(5)" id="fundTabFavBtn5" class="btn-action text-white py-2.5 font-bold shadow-md text-xs flex-1 text-center" style="background:linear-gradient(135deg,#0284c7,#0ea5e9);">⭐ Fav 5</button>
                         <button onclick="applyFavoriteFilter(6)" id="fundTabFavBtn6" class="btn-action text-white py-2.5 font-bold shadow-md text-xs flex-1 text-center" style="background:linear-gradient(135deg,#0ea5e9,#06b6d4);">⭐ Fav 6</button>
+                        <button onclick="applyFavoriteFilter(7)" id="fundTabFavBtn7" class="btn-action text-white py-2.5 font-bold shadow-md text-xs flex-1 text-center" style="background:linear-gradient(135deg,#06b6d4,#0d9488);">⭐ Fav 7</button>
                         <button onclick="clearAllFilters()" class="btn-action py-2.5 rounded-r-xl font-bold text-xs text-center px-2" style="background:linear-gradient(135deg,#e0f2fe,#ede9fe);color:#4f46e5;border:2px solid #a5b4fc;">✕ Clear</button>
                     </div>
                 </div>
@@ -1193,6 +1195,7 @@
                 <button id="favTab4" onclick="switchFavTab(4)" class="flex-1 py-1.5 rounded-lg text-[11px] font-black transition-all text-slate-400">⭐ Fav 4</button>
                 <button id="favTab5" onclick="switchFavTab(5)" class="flex-1 py-1.5 rounded-lg text-[11px] font-black transition-all text-slate-400">⭐ Fav 5</button>
                 <button id="favTab6" onclick="switchFavTab(6)" class="flex-1 py-1.5 rounded-lg text-[11px] font-black transition-all text-slate-400">⭐ Fav 6</button>
+                <button id="favTab7" onclick="switchFavTab(7)" class="flex-1 py-1.5 rounded-lg text-[11px] font-black transition-all text-slate-400">⭐ Fav 7</button>
             </div>
             <!-- Editable name field -->
             <div class="flex items-center gap-2 mb-4">
@@ -1804,7 +1807,9 @@
         let favorite5ExcludedPortfolios = [];
         let favorite6ExcludedAssets = [];
         let favorite6ExcludedPortfolios = [];
-        let favNames = { 1: 'Fav 1', 2: 'Fav 2', 3: 'Fav 3', 4: 'Fav 4', 5: 'Fav 5', 6: 'Fav 6' };
+        let favorite7ExcludedAssets = [];
+        let favorite7ExcludedPortfolios = [];
+        let favNames = { 1: 'Fav 1', 2: 'Fav 2', 3: 'Fav 3', 4: 'Fav 4', 5: 'Fav 5', 6: 'Fav 6', 7: 'Fav 7' };
         let portfolioTargetPercentages = {};
         let allFunds = [];
         let targetPercentages = {};
@@ -2212,6 +2217,8 @@
                         if (parsed.favorite5ExcludedPortfolios) favorite5ExcludedPortfolios = parsed.favorite5ExcludedPortfolios;
                         if (parsed.favorite6ExcludedAssets)  favorite6ExcludedAssets  = parsed.favorite6ExcludedAssets;
                         if (parsed.favorite6ExcludedPortfolios) favorite6ExcludedPortfolios = parsed.favorite6ExcludedPortfolios;
+                        if (parsed.favorite7ExcludedAssets)  favorite7ExcludedAssets  = parsed.favorite7ExcludedAssets;
+                        if (parsed.favorite7ExcludedPortfolios) favorite7ExcludedPortfolios = parsed.favorite7ExcludedPortfolios;
                         if (parsed.favNames) favNames = parsed.favNames;
                         if (parsed.chartExcludedAssets)     chartExcludedAssets     = new Set(parsed.chartExcludedAssets);
                         if (parsed.simulatorSettings)       simulatorSettings       = parsed.simulatorSettings;
@@ -2238,6 +2245,7 @@
                     favorite4ExcludedAssets, favorite4ExcludedPortfolios,
                     favorite5ExcludedAssets, favorite5ExcludedPortfolios,
                     favorite6ExcludedAssets, favorite6ExcludedPortfolios,
+                    favorite7ExcludedAssets, favorite7ExcludedPortfolios,
                     favNames,
                     chartExcludedAssets: [...chartExcludedAssets],
                     simulatorSettings: simulatorSettings
@@ -5505,6 +5513,8 @@
                 favorite5ExcludedPortfolios: favorite5ExcludedPortfolios,
                 favorite6ExcludedAssets: favorite6ExcludedAssets,
                 favorite6ExcludedPortfolios: favorite6ExcludedPortfolios,
+                favorite7ExcludedAssets: favorite7ExcludedAssets,
+                favorite7ExcludedPortfolios: favorite7ExcludedPortfolios,
                 favNames: favNames,
                 chartExcludedAssets: [...chartExcludedAssets],
                 simulatorSettings: simulatorSettings,
@@ -5530,6 +5540,8 @@
             if (parsed.favorite5ExcludedPortfolios) favorite5ExcludedPortfolios = parsed.favorite5ExcludedPortfolios;
             if (parsed.favorite6ExcludedAssets) favorite6ExcludedAssets = parsed.favorite6ExcludedAssets;
             if (parsed.favorite6ExcludedPortfolios) favorite6ExcludedPortfolios = parsed.favorite6ExcludedPortfolios;
+            if (parsed.favorite7ExcludedAssets) favorite7ExcludedAssets = parsed.favorite7ExcludedAssets;
+            if (parsed.favorite7ExcludedPortfolios) favorite7ExcludedPortfolios = parsed.favorite7ExcludedPortfolios;
             if (parsed.favNames) favNames = parsed.favNames;
             if (parsed.chartExcludedAssets)    chartExcludedAssets    = new Set(parsed.chartExcludedAssets);
             if (parsed.simulatorSettings)      simulatorSettings      = parsed.simulatorSettings;
@@ -6607,7 +6619,7 @@
         }
 
         function applyFavNames() {
-            [1,2,3,4,5,6].forEach(i => {
+            [1,2,3,4,5,6,7].forEach(i => {
                 const name = favNames[i] || `Fav ${i}`;
                 const btn = document.getElementById(`favBtn${i}`);
                 if (btn) btn.textContent = '⭐ ' + name;
@@ -6620,12 +6632,12 @@
 
         function switchFavTab(preset) {
             currentFavPreset = preset;
-            [1,2,3,4,5,6].forEach(i => {
+            [1,2,3,4,5,6,7].forEach(i => {
                 const tab = document.getElementById(`favTab${i}`);
                 if (!tab) return;
                 const name = favNames[i] || `Fav ${i}`;
                 tab.textContent = '⭐ ' + name;
-                const colors = ['','text-purple-600','text-purple-700','text-indigo-600','text-sky-600','text-cyan-600','text-teal-600'];
+                const colors = ['','text-purple-600','text-purple-700','text-indigo-600','text-sky-600','text-cyan-600','text-teal-600','text-teal-700'];
                 tab.className = `flex-1 py-1.5 rounded-lg text-[11px] font-black transition-all ${i===preset ? 'bg-white shadow-sm '+colors[i] : 'text-slate-400'}`;
             });
             const nameInput = document.getElementById('favNameInput');
@@ -6634,6 +6646,7 @@
         }
 
         function getFavExcluded(preset) {
+            if (preset === 7) return { assets: favorite7ExcludedAssets, ports: favorite7ExcludedPortfolios };
             if (preset === 6) return { assets: favorite6ExcludedAssets, ports: favorite6ExcludedPortfolios };
             if (preset === 5) return { assets: favorite5ExcludedAssets, ports: favorite5ExcludedPortfolios };
             if (preset === 4) return { assets: favorite4ExcludedAssets, ports: favorite4ExcludedPortfolios };
@@ -6643,7 +6656,8 @@
         }
 
         function setFavExcluded(preset, assets, ports) {
-            if (preset === 6) { favorite6ExcludedAssets = assets; favorite6ExcludedPortfolios = ports; }
+            if (preset === 7) { favorite7ExcludedAssets = assets; favorite7ExcludedPortfolios = ports; }
+            else if (preset === 6) { favorite6ExcludedAssets = assets; favorite6ExcludedPortfolios = ports; }
             else if (preset === 5) { favorite5ExcludedAssets = assets; favorite5ExcludedPortfolios = ports; }
             else if (preset === 4) { favorite4ExcludedAssets = assets; favorite4ExcludedPortfolios = ports; }
             else if (preset === 3) { favorite3ExcludedAssets = assets; favorite3ExcludedPortfolios = ports; }
