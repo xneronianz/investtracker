@@ -1,20 +1,140 @@
 {
-  "updated": "2026-12-16T12:04:26.700Z",
+  "updated": "2026-12-16T21:30:34.576Z",
   "items": [
     {
-      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "body": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-16T12:01:59.000Z",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "body": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-16T21:27:42.000Z",
       "source": "BBC Business",
       "badge": "global"
     },
     {
-      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
-      "body": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
-      "link": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-      "date": "2026-12-16T11:42:17.000Z",
+      "title": "Charles Schwab&apos;s thinkorswim trading platform experiencing outage",
+      "body": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
+      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "date": "2026-12-16T21:06:02.000Z",
+      "source": "CNBC Markets",
+      "badge": "global"
+    },
+    {
+      "title": "Nasdaq rises +1.5% as U.S. stocks rebounds on renewed tech trade (SP500) - Seeking Alpha",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPMnBzZVBwYTZlMDdFRGdfYlFjeDltdloyTUF0aFU2M182LXhSSzJZSE9YeVpyU05PRFlOOXU5VTMzc2l0OU40Y29rSjNpN2lraS11V0lJaW9zU2l4X21rS1Z0cmxlS1Y1SzlKYXVMWkV6cmVRTVBSYzNtZ2F5U1...",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnBzZVBwYTZlMDdFRGdfYlFjeDltdloyTUF0aFU2M182LXhSSzJZSE9YeVpyU05PRFlOOXU5VTMzc2l0OU40Y29rSjNpN2lraS11V0lJaW9zU2l4X21rS1Z0cmxlS1Y1SzlKYXVMWkV6cmVRTVBSYzNtZ2F5U1hKSXZsd3FJU2JDWEtNWjBRdi1KekFvQTFfWFYwbHpsUQ?oc=5",
+      "date": "2026-12-16T21:02:51.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "body": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "date": "2026-12-16T20:56:02.000Z",
       "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
+      "body": "The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.",
+      "link": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+      "date": "2026-12-16T20:13:49.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "body": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "date": "2026-12-16T20:13:36.000Z",
+      "source": "CNBC Markets",
+      "badge": "global"
+    },
+    {
+      "title": "Stocks rise toward their biggest gain since the day after U.S. Thanksgiving as tech leads the way - BNN Bloomberg",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmpDUVZaS0RTVlQ3XzJySkpTUWM2OFhKNGVWb3ZmWVg5cWJtQzU2ZE9uZEdySWdobi1KenhETjVKanRRbzdvTkZ5Tktoa3pjb29zWmpISWd3RnJqTVd0QXBGUGJZZy1RRXlNQ0FiRFhkWGpieG4tcUIzMHV2cH...",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmpDUVZaS0RTVlQ3XzJySkpTUWM2OFhKNGVWb3ZmWVg5cWJtQzU2ZE9uZEdySWdobi1KenhETjVKanRRbzdvTkZ5Tktoa3pjb29zWmpISWd3RnJqTVd0QXBGUGJZZy1RRXlNQ0FiRFhkWGpieG4tcUIzMHV2cHpnZW0xMkFlV0JtUzJDWWlaNnk0RkNGNWxVN0gtamxtOVpWSC1mMUduWlpaVE5EbGZ0WWRSVjBDUnhnd1Raa1hMWUJyWVpQNkE?oc=5",
+      "date": "2026-12-16T20:03:33.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "US stocks jump, powered by tech shares - Reuters",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dG...",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "date": "2026-12-16T19:58:18.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Micron&apos;s big Apple memory deal is the latest in a string of wins. Now comes the big test",
+      "body": "A lot is going right for Micron and its stock lately. Thursday night's earnings will determine whether the streak can continue.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+      "date": "2026-12-16T19:42:05.000Z",
+      "source": "CNBC US",
+      "badge": "us"
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "body": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "date": "2026-12-16T19:37:50.000Z",
+      "source": "CNBC Markets",
+      "badge": "global"
+    },
+    {
+      "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
+      "body": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.",
+      "link": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
+      "date": "2026-12-16T18:43:00.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "body": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "date": "2026-12-16T17:32:12.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead - MarketWatch",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qal...",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qalhqMTBHd0VaakJncVVhbU90TjRDN0ozUmlzX08wYWwzUUZ0Y3JFV2hrczgzQV9qeDdXcWMwN3huR2dGcDdHcjlERGdNRFNucWw0YWExYw?oc=5",
+      "date": "2026-12-16T16:42:00.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTk...",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+      "date": "2026-12-16T15:10:45.000Z",
+      "source": "Google News",
+      "badge": "bond"
+    },
+    {
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "body": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-16T14:12:01.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "body": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "date": "2026-12-16T13:52:39.000Z",
+      "source": "CNBC US",
+      "badge": "us"
+    },
+    {
+      "title": "What is happening to UK prices?",
+      "body": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-16T12:28:25.000Z",
+      "source": "BBC Business",
       "badge": "global"
     },
     {
@@ -26,20 +146,12 @@
       "badge": "thai"
     },
     {
-      "title": "Gold Price Today on December 16, 2026 - USA Today",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxORzU2QTdqY1VfaVpGWjlhVk5ZSHFFRnNTZUhsTVF5LXZpaHNCbkk0QzhVc2dUa0kyc0xrTVdYWUFlZW93bWJIX0xSY3d2cmFvVnQwcVBBcVlNSmVobVNkRHRwd3ItS0hzRUJIaEFaRjhDX01kTkk3RVJoNVUtQj...",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzU2QTdqY1VfaVpGWjlhVk5ZSHFFRnNTZUhsTVF5LXZpaHNCbkk0QzhVc2dUa0kyc0xrTVdYWUFlZW93bWJIX0xSY3d2cmFvVnQwcVBBcVlNSmVobVNkRHRwd3ItS0hzRUJIaEFaRjhDX01kTkk3RVJoNVUtQjFldHExNmotbGNZUE5rOXFvUkpCZHNSZi05clJPdHNXdG9mdVY4?oc=5",
-      "date": "2026-12-16T11:10:09.000Z",
+      "title": "US 10-year Treasury yield holds at 4.84% as investors seek safety amid stock market sell-off | Hindustan Times - Hindustan Times",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRF9kcE9jcHR3VlhoeTBIU1ZLUlUyLTAtUlVZMG5BT202eEJhX1FvUmg3REZ6WGxrQXcwWjBYTTd5X3ZCNFdJcFlhdmJoNHhNSEltT19HY2RHbnBLNVZIMm5CWlpDRFFvQ080OUFEbzd4Wl9Cb0dLUUVOaTRuZG...",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRF9kcE9jcHR3VlhoeTBIU1ZLUlUyLTAtUlVZMG5BT202eEJhX1FvUmg3REZ6WGxrQXcwWjBYTTd5X3ZCNFdJcFlhdmJoNHhNSEltT19HY2RHbnBLNVZIMm5CWlpDRFFvQ080OUFEbzd4Wl9Cb0dLUUVOaTRuZGpfTmxVMXJZRFlGRmxoRGhLdjU0VFdDX013N01UNXduWWkyVTRqOWxsRHFoQTBqVU1vT3lzMWFiYlZ3encxOUNfQjB6SFlFQXRzQUZDVERHY0R6YlRoVXV4Nm5TdExYVkhCUHBUeUV4dHA2RGpZREVoNk5sYWvSAfgBQVVfeXFMTUJqdjhzVmJDN2RVWm14Vk5fdXdLWk8zOGxWYWJ1M1o3VW8yb0RaNmtaYnBMWTVSbzhyOVRiR25YVUdoSlVVZF83b1ZPUDZWSlFOYnh3Y1dzeERySkNaVkt1OTJBTkFBUjlndjFWUk1PUkV6dEtwQWNrNTNIX0JnbWhUbnRZRV9abTJiQ2FMMEw5WWtycGhxdHRSMlRGY1k2bVgtT0NfMWR6Y3ZHNXB0YVFJdFl5RzVkQXZ4U2FlVUZ3UnAxbEJZM1VmWjdqVUFyd2pmd082N0F5dkhSczdfcVR5NU5nSHZGRXE2TzQ1Z3BaZEhkOFJMcjA?oc=5",
+      "date": "2026-12-16T10:26:37.000Z",
       "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It. - Barron's",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0J4R2U5SW1IRjVsaGx5RVJNZWgtek1ESTU1b3YxNGhoRXl6cExBY2V4cXkyN2dHQ1YyUDd1T2gxTDkxRUZsdUpJaEdFZVljMm5USzRSNEgwTFNJUGVpQnloLS1fUzFmaVhfSXVhdTVuV3JRVVN1QXdaZ0dPb1...",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0J4R2U5SW1IRjVsaGx5RVJNZWgtek1ESTU1b3YxNGhoRXl6cExBY2V4cXkyN2dHQ1YyUDd1T2gxTDkxRUZsdUpJaEdFZVljMm5USzRSNEgwTFNJUGVpQnloLS1fUzFmaVhfSXVhdTVuV3JRVVN1QXdaZ0dPb1F2a0ZQQVZzbE5vQkVfTWVWVnpSdjM3c3NZVldDTG9fQWxlSWc?oc=5",
-      "date": "2026-12-16T10:45:00.000Z",
-      "source": "Google News",
-      "badge": "us"
+      "badge": "bond"
     },
     {
       "title": "The internet is going bananas over a bucket",
@@ -58,54 +170,6 @@
       "badge": "vietnam"
     },
     {
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead - CNBC",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVV...",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5",
-      "date": "2026-12-16T10:12:03.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data - WSJ",
-      "body": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk...",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
-      "date": "2026-12-16T10:07:00.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
-      "title": "How Nvidia’s Chips Transformed A.I. Technology",
-      "body": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
-      "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
-      "date": "2026-12-16T10:06:29.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "How to Protect Your Private Information From Hackers",
-      "body": "You can’t prevent data breaches, but you can try to limit your exposure.",
-      "link": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
-      "date": "2026-12-16T10:04:28.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "How Hackers Are Stealing Your Deepest Secrets",
-      "body": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
-      "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-      "date": "2026-12-16T10:02:31.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "Will inflation ever ease, and other key economic questions for 2027 - CBS News",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQS18wTzhEeWY3M1RqQzl0MWlJTkFtZHdwUjdHcEI3Y0JxU0s3MFdOVUZ0U3B6V2lBTmo3dFdqMzRESVg3YlZ0ZFd5RWl6WDBQd2UwVDRrZzZWX2hRWWtlbnh3c2M3c0JMU2Y5MXhDZTYxbDNRX3RhUWY4bEdoQn...",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS18wTzhEeWY3M1RqQzl0MWlJTkFtZHdwUjdHcEI3Y0JxU0s3MFdOVUZ0U3B6V2lBTmo3dFdqMzRESVg3YlZ0ZFd5RWl6WDBQd2UwVDRrZzZWX2hRWWtlbnh3c2M3c0JMU2Y5MXhDZTYxbDNRX3RhUWY4bEdoQnBXVVRn?oc=5",
-      "date": "2026-12-16T10:00:00.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
       "title": "Tesco to trial grocery delivery by drone in UK",
       "body": "LONDON - ⁠Tesco, ⁠Britain&rsquo;s biggest food retailer, ​plans to trial drone deliveries of groceries to ​customers&rsquo; homes in northwest &zwnj;England, it said on Wednesday.",
       "link": "https://www.bangkokpost.com/business/general/3373544/tesco-to-trial-grocery-delivery-by-drone-in-uk",
@@ -114,42 +178,26 @@
       "badge": "thai"
     },
     {
-      "title": "The Stock Market Just Flashed a Rare Signal, and History Says It's Clear What Comes Next in 2027 - The Motley Fool",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlFQZlEzOFhVTlR2YTdzellhdl8zNGpuZjlZU0FwdzFidFdwMkFVVHBhd0xHdEViNno2MlU0Z29SVWdZUjhlV2g1dDZON0FUdkZwUDRpVjk4aWJtZWgyNmVSVkVPdUgtMS01a081em8tRzB5YWdWV2d4Z21oYU...",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlFQZlEzOFhVTlR2YTdzellhdl8zNGpuZjlZU0FwdzFidFdwMkFVVHBhd0xHdEViNno2MlU0Z29SVWdZUjhlV2g1dDZON0FUdkZwUDRpVjk4aWJtZWgyNmVSVkVPdUgtMS01a081em8tRzB5YWdWV2d4Z21oYUdLMG84Wk9rRFFFRnY3ZjRKbjRjNHluNUE?oc=5",
-      "date": "2026-12-16T09:48:02.000Z",
+      "title": "Gold, silver, copper prices forecast 2027: Why metals fell in 2026? Likely to remain volatile? Experts' views - Livemint",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeGstbDBGdDdORHNpR01aaF9fZzBSNmJMbnFUUnQtWFYtdWNIM3JBX3BVeENJMkZSeXplU3U0czBUcDROM3NLUGpGNHN5UmUwcTBZc0Q4eUQ1V2tmWlNXWHYyTzBEX2tMWDFkTG9CSGNldVJpMTljX1BHTTk2Sn...",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeGstbDBGdDdORHNpR01aaF9fZzBSNmJMbnFUUnQtWFYtdWNIM3JBX3BVeENJMkZSeXplU3U0czBUcDROM3NLUGpGNHN5UmUwcTBZc0Q4eUQ1V2tmWlNXWHYyTzBEX2tMWDFkTG9CSGNldVJpMTljX1BHTTk2SnI0OGdRdmxEVjZVN0tfN09NMW5nLVB5SzdTVHVrRElBdGczU3BaOHlIejNzMlk4NGI2NExyQmg1RWVGVkViM3BSRVkzaDF5Y05LVWt3TTdxaHlSeDNPempMLVc5V0ExTlpYalFEckVvUVluQkc5eHJkaUMtUmI3N0I2b3dmQdIBgAJBVV95cUxOcEVsYXgzclRsYU1mSklyRjlZRERHd25ZT2Q1MzlXZ0o0eUxQazVFMW5RQ3k1M21xOXBkTWlKeUFyQ3dzdTRrcUV4U1NLaDdra09KNnNFVVpWTnRPdktEWGRnbS14dnlmWDFXSmZtd1Z1R2FnWnN0WjNOMlBQTFNfOUx6akR3RTlGeUJrTlB2YXpaWGF0Z3BNYUVQcTJsSFFRTVItU2owVFNDbWtLSl90TXdxMXVnaTEyN1JURzQ3S3BSaUx1RXpfeVNyUnhOTmxYWGxJZ2hhcEFKdW5JVWxjQTlqQVFtT3VyOVd4VlJiXzFxT01wekk4SGYzQlVTUHpL?oc=5",
+      "date": "2026-12-16T09:27:09.000Z",
+      "source": "Google News",
+      "badge": "commodity"
+    },
+    {
+      "title": "The Nasdaq Is in Correction Territory, While the S&P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bot",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUTBxSm5QaXgtWnVsY2hDOU9zUERVdmNnclFGNGFiSG5mLVVVNWVJNlJkS2tQY0RsRDF6WUthaHZRWHpWc1BpZ2JYNEhXZGk2OWh5emd3TWFNbnZJc2J3Z2pJMjV1SkRpZXZfLVRDWnNocEdtN0MzMVJBdG5kbj...",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUTBxSm5QaXgtWnVsY2hDOU9zUERVdmNnclFGNGFiSG5mLVVVNWVJNlJkS2tQY0RsRDF6WUthaHZRWHpWc1BpZ2JYNEhXZGk2OWh5emd3TWFNbnZJc2J3Z2pJMjV1SkRpZXZfLVRDWnNocEdtN0MzMVJBdG5kbjRFc0RsWHBkOEFBeUNsWlRtMjNaODIxTnBIOVdMbWFrYlBfdzUwMnpCTm1xXzJ5RUhyUi1WMHpJVlNMRWp3?oc=5",
+      "date": "2026-12-16T09:25:00.000Z",
       "source": "Google News",
       "badge": "us"
     },
     {
-      "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - Reuters",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTF...",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
-      "date": "2026-12-16T09:37:05.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises - Yahoo Finance",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWZDbDJRc2oyb3VLNlN4YzB3R05lYUNFN0VuZ0d1aldVN19WT3N0S2czOUpyVks1RDJKN2dPODNNZ05xc21ndEZfc0xkaDRXcm9tNW1OWkpidllrQmpfMDVOQVdQamYzeHJyakhsZVkybGxEbHdZQ0FQQ1B1Nk...",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWZDbDJRc2oyb3VLNlN4YzB3R05lYUNFN0VuZ0d1aldVN19WT3N0S2czOUpyVks1RDJKN2dPODNNZ05xc21ndEZfc0xkaDRXcm9tNW1OWkpidllrQmpfMDVOQVdQamYzeHJyakhsZVkybGxEbHdZQ0FQQ1B1NkJMcG1hN3pHOGRMa3NVZndXdFFGUE5lNWJiTm4wS1drRUFVOUdrUlpod1R1Y21HdWZjV3Nn?oc=5",
-      "date": "2026-12-16T09:36:40.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "body": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
       "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&amp;at_campaign=rss",
       "date": "2026-12-16T09:11:30.000Z",
-      "source": "BBC Business",
-      "badge": "global"
-    },
-    {
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "body": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-16T09:09:25.000Z",
       "source": "BBC Business",
       "badge": "global"
     },
@@ -178,12 +226,20 @@
       "badge": "thai"
     },
     {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "body": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-16T05:55:59.000Z",
-      "source": "BBC Business",
-      "badge": "global"
+      "title": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves - CNBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLU...",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
+      "date": "2026-12-16T07:34:44.000Z",
+      "source": "Google News",
+      "badge": "bond"
+    },
+    {
+      "title": "Gold and silver prices decline on commodity markets - Apa.az",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxORDBjZTQ4eVc5cmc2WTBFZnF3LWJJSXR1WHBwY0NDUlhyQVhJcjd1Q0o1SU04aEtxQ21aSnlPNnloR29RVVNoYUNJcjd2SVBpbmsydEREX0NrUGtZcjBsTlU4NWFyZEhNV3ltUWcyVEJ1SzhzQ1JkekhxSDFiRU...",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDBjZTQ4eVc5cmc2WTBFZnF3LWJJSXR1WHBwY0NDUlhyQVhJcjd1Q0o1SU04aEtxQ21aSnlPNnloR29RVVNoYUNJcjd2SVBpbmsydEREX0NrUGtZcjBsTlU4NWFyZEhNV3ltUWcyVEJ1SzhzQ1JkekhxSDFiRU5LUUF1ODJUR2NlLTFfN2YxZnYtTWpkSk9xVFFjaF8?oc=5",
+      "date": "2026-12-16T04:49:00.000Z",
+      "source": "Google News",
+      "badge": "commodity"
     },
     {
       "title": "Thai mercenary killed, lured abroad to die for Russia",
@@ -202,52 +258,20 @@
       "badge": "thai"
     },
     {
+      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Globe and Mail",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSVg4RU5rOExMcHpseUhUZ1FPajREcUpraDQ3ZXV0NFdWQ0xqSG5yTThwVkJUR3dJOUJleDF6SVNKc3QzSzgtaW5OWFdYbEdGUnl4YzRyaFVWQnhkUHFQQS1ZcE1QcWdlLUtYV3NDcXdBYlFzMzVUV3NIRkRtcE...",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSVg4RU5rOExMcHpseUhUZ1FPajREcUpraDQ3ZXV0NFdWQ0xqSG5yTThwVkJUR3dJOUJleDF6SVNKc3QzSzgtaW5OWFdYbEdGUnl4YzRyaFVWQnhkUHFQQS1ZcE1QcWdlLUtYV3NDcXdBYlFzMzVUV3NIRkRtcEFyVVZmanJoTnVQakVRTHdMNGVhQ3cyZjNOQkpyS1pTZUJyZzBWNDAyQWFrZmVubW02VHdNa1ZSOTZZOEwtckU1UXNqcV9QWjR6dzYyTW1Eb0dXMVY4cnB5eC1OVFFlOEE5U1A1V2hiVDR3WTh4WURJY3EyZ0FZX2c?oc=5",
+      "date": "2026-12-16T01:50:37.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
       "title": "Stock Market Update 16-12: VN-Index could fall to 1,650 points, revealing sectors that will benefit from the trade agreement. - Vietnam.vn",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGgwRXdPYTdvVjNCcG5ldVgtVElrTXFqQkdzZ2NFaXUwNW9McUF5RE1JY21OQl9ZVGdqN3dJWFVZQkhkZHRBTTg1czFuOXJnOG5qdHVDdzdwc0Z3eFNpQm1QSjljdDJqUnpWeGRtZEg2N1JQNnp1engzc055NH...",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGgwRXdPYTdvVjNCcG5ldVgtVElrTXFqQkdzZ2NFaXUwNW9McUF5RE1JY21OQl9ZVGdqN3dJWFVZQkhkZHRBTTg1czFuOXJnOG5qdHVDdzdwc0Z3eFNpQm1QSjljdDJqUnpWeGRtZEg2N1JQNnp1engzc055NHVaZk1BU0N4cVI2b0VNa0ZZWWpPUnVfc050cmRhdmhxcWpaaFpXSWtNM3FWSm91ZUdMMExtYnNNcVJmSHh0bjRNZ3lsUQ?oc=5",
       "date": "2026-12-16T01:35:24.000Z",
       "source": "Google News",
       "badge": "vietnam"
-    },
-    {
-      "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTk...",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
-      "date": "2026-12-15T23:30:11.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
-      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-      "body": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-      "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "date": "2026-12-15T23:16:17.000Z",
-      "source": "CNBC US",
-      "badge": "us"
-    },
-    {
-      "title": "The Dow just wiped out its 2026 gains - CNN",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5\" target=\"_blank\">The Dow just...",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
-      "date": "2026-12-15T21:19:50.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Yahoo Finance",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOYmRSYUwxSjdnTlNNUVRDUl9FSnRkUUx1dldJMk84MlpWQzNsNzZsZm5TWEJud2x4aDI5d24tdjVGSk1DcUp6d3BBUWxsUzlGUGVIejIxdU1rcmx2Q3BJendyaHJEZTkzbVpfSk1QYmIzclk3RjdFMVhGUzlfWF...",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmRSYUwxSjdnTlNNUVRDUl9FSnRkUUx1dldJMk84MlpWQzNsNzZsZm5TWEJud2x4aDI5d24tdjVGSk1DcUp6d3BBUWxsUzlGUGVIejIxdU1rcmx2Q3BJendyaHJEZTkzbVpfSk1QYmIzclk3RjdFMVhGUzlfWFR4LXpLT2hYTFNMTGhrUU9STUxrVXpXMmE1c081emd2UQ?oc=5",
-      "date": "2026-12-15T21:07:22.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI&apos;s impact",
-      "body": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "date": "2026-12-15T20:34:26.000Z",
-      "source": "CNBC Markets",
-      "badge": "global"
     },
     {
       "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -274,14 +298,6 @@
       "badge": "em"
     },
     {
-      "title": "Investing in Treasury securities: Types of Treasuries and their yield changes in 2026 - Chase Bank",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVU5THNSSUxUTlFjWkZJNURtYzZOR0JuQkVHbVhDY2pOMzlnN3hvdXNBQXpVNW5RbDgxSU5vRFhya0ZTclYwcHp6U1BrRlFSaXJiTVBFQkFlU0w5M1l5VlpPZ0VJTElzS2g1UjI5WEFTUFI4dEVMUVhmSUFXRD...",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVU5THNSSUxUTlFjWkZJNURtYzZOR0JuQkVHbVhDY2pOMzlnN3hvdXNBQXpVNW5RbDgxSU5vRFhya0ZTclYwcHp6U1BrRlFSaXJiTVBFQkFlU0w5M1l5VlpPZ0VJTElzS2g1UjI5WEFTUFI4dEVMUVhmSUFXRDFBN2FmcTNkVndtTFNXSzRBbk1RTm14VUU4MjdsOTRzYlFlelkzaTRvUUJMZHZJeXQ1bmFZeXBDZlY3bHJBVg?oc=5",
-      "date": "2026-12-15T10:31:59.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
       "title": "The Commodities Feed: Oil and copper slide while aluminium squeeze persists - ING Think",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVU4YUxxaDVNYzNPWGlvd0pOMnVYM1FuUFdIQ1RLdDZ5S0RFQi1kLVJ6bG1PVjVJbEo2amRIZmlUMWM2cVBoVU1zVkZxdVRQR0hZTjFBY1hDMEpPX3RfcnF6dm1NVHNhMDV1eWJBc3lnVElobkRta3dzUTdTM1...",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVU4YUxxaDVNYzNPWGlvd0pOMnVYM1FuUFdIQ1RLdDZ5S0RFQi1kLVJ6bG1PVjVJbEo2amRIZmlUMWM2cVBoVU1zVkZxdVRQR0hZTjFBY1hDMEpPX3RfcnF6dm1NVHNhMDV1eWJBc3lnVElobkRta3dzUTdTM1pOZTNCVGF3QjhaOGMzSjdWQUctdkZTWUFuTF9nMFUybXpRMnQ3Q1RkOWxFQQ?oc=5",
@@ -290,12 +306,12 @@
       "badge": "commodity"
     },
     {
-      "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
-      "body": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "date": "2026-12-15T03:30:00.000Z",
-      "source": "CNBC Markets",
-      "badge": "global"
+      "title": "Lam Dong province is urgently working to resolve obstacles in bauxite mining planning. - Vietnam.vn",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNenBodzhzTE1EMkFQdTB6ZkhaT0sxMElGNVBjOFRkSTdWSGJPb2FjT2NYVXZqczFMWmgwUnM2aHotUmhVY3N4T25UTjdCcFBBZVBlOWV1ZzRGWmo3dFhRSHV4c1ExSmhzYUo3ZW0yb2w3RHRSdFlNaExvQUtPLU...",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNenBodzhzTE1EMkFQdTB6ZkhaT0sxMElGNVBjOFRkSTdWSGJPb2FjT2NYVXZqczFMWmgwUnM2aHotUmhVY3N4T25UTjdCcFBBZVBlOWV1ZzRGWmo3dFhRSHV4c1ExSmhzYUo3ZW0yb2w3RHRSdFlNaExvQUtPLUhyd3BUVm1aeEtw?oc=5",
+      "date": "2026-12-15T07:47:45.000Z",
+      "source": "Google News",
+      "badge": "vietnam"
     },
     {
       "title": "Thai Stock Market Outlook on 15 December 2026 - kaohoon international",
@@ -314,12 +330,12 @@
       "badge": "thai"
     },
     {
-      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-      "body": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
-      "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-      "date": "2026-12-15T00:06:26.000Z",
-      "source": "CNBC Markets",
-      "badge": "global"
+      "title": "Gold, copper, nickel: Why commodity prices dipped in 2026, and outlook 2027 - Business Standard",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR2hKbDVNUThyV2U2dDduZ0F4Y1BkR2Q5aGZJeVdpX2thSERlQzVtUVhDUjJfZWtDdHZyeDRtb1Y4WkFXR0dMRG4tWF9OOXlPbEJaVUFGY2hhTG4wWXV6d3JiUEhfWUZmelhLSy11VFM0RkFDbXlVQndVa2JpeW...",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR2hKbDVNUThyV2U2dDduZ0F4Y1BkR2Q5aGZJeVdpX2thSERlQzVtUVhDUjJfZWtDdHZyeDRtb1Y4WkFXR0dMRG4tWF9OOXlPbEJaVUFGY2hhTG4wWXV6d3JiUEhfWUZmelhLSy11VFM0RkFDbXlVQndVa2JpeWZxY3BYOHBmdTgwRzAtTHZZbkVwQzNuVl8zekxab3dzTW1udmwwd3l6TXdMQ1BfOHdsckhaUF9hT3IyQ0JDS3lobVVwSGhVNW1LSWhsSEVid29PekQ1btIB2gFBVV95cUxNdWhJZWx5Y2h5bkEzSjdjNVEtWWowUGM2RjNjVFFUX0ZQUWc1cXliX0IyM2M3Nm5mY0hfTlQ1ZWZNcW43aXNjandEOXAwTnhRelp1R1BrcjNaWjNKenJWdElZNWJkWjI5Q0I5TW5LMWw5QjhjOVpVNFRnV2k4dmZ5YmprME5VT2FJdkZsWVFrWXBCelBkcW43bF9rU0hYY3JDeGFtaTBENDliNnBJWXl4MmJFX2RrMThITG1McW1kRDJ2R3RMUVNmQjdJc2VyWVY1dFlUS1V1TElkdw?oc=5",
+      "date": "2026-12-15T01:49:21.000Z",
+      "source": "Google News",
+      "badge": "commodity"
     },
     {
       "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
@@ -330,28 +346,12 @@
       "badge": "us"
     },
     {
-      "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QV...",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
-      "date": "2026-12-14T13:59:04.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "Behind U.S. Federal Debt Sits a Bond Market Demanding Higher Yields - www.stonex.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUJXX1ZIQnFLUnBtYTN0NlBUYVl3dXVIUlY0ZVl2ZXA1N1UxNDEyNHBfTFY5Tm5veTkzeDdjLUk5MkRwVXZUaWJleWRlMXA1QTFoRHdXQUV6U2wwbVNzUXN1cG0wdjRjRWI3NTE0ZDdBNmVSbXdCSnZCYjVVa0...",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUJXX1ZIQnFLUnBtYTN0NlBUYVl3dXVIUlY0ZVl2ZXA1N1UxNDEyNHBfTFY5Tm5veTkzeDdjLUk5MkRwVXZUaWJleWRlMXA1QTFoRHdXQUV6U2wwbVNzUXN1cG0wdjRjRWI3NTE0ZDdBNmVSbXdCSnZCYjVVa0tjZm4tNXFsSWwwSTEzQ3ZfTEZsNXFTdDRmMG9TQ3h4b3VhZnpRRTYyanY?oc=5",
-      "date": "2026-12-14T11:30:31.000Z",
+      "title": "Behind U.S. Federal Debt Sits a Bond Market Demanding Higher Yields - StoneX",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQX09DV3phVkxDaUViSHpaeV94YUdlQjFtV3dMMzhBVTFpcDBzZHZ1X0hpZjZ3d1JMd215R1ZwY21ia3dUM1NVSjJfcy05eXBOWnY4MTBzbFJRa2lfNkVJaVNkV2szM1dUbEQybkRkTXptQ2JBZjdBV0dpX3pxYz...",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX09DV3phVkxDaUViSHpaeV94YUdlQjFtV3dMMzhBVTFpcDBzZHZ1X0hpZjZ3d1JMd215R1ZwY21ia3dUM1NVSjJfcy05eXBOWnY4MTBzbFJRa2lfNkVJaVNkV2szM1dUbEQybkRkTXptQ2JBZjdBV0dpX3pxYzdnbFVfa0lzWWY4S015VzJ1cW83ejdheXlndnlrbjdVUzlvcHBKWA?oc=5",
+      "date": "2026-12-14T11:59:00.000Z",
       "source": "Google News",
       "badge": "bond"
-    },
-    {
-      "title": "Short selling eligible list - SET",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQNUd0VXh2bl9fTml1YVI1TmFLbThfYjhBREo1SXItM3pnd25BMXJUR1lLTWREY1BwdFR5Z19GTGQyWWo2aDhkeUJ1amJfR0VpQ1Y5a25Ja3ExV0ppdHVCVXJ3azJXT2xyYzV1MlhKWnpxSF9DSmRzTGdyMlgzdG...",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNUd0VXh2bl9fTml1YVI1TmFLbThfYjhBREo1SXItM3pnd25BMXJUR1lLTWREY1BwdFR5Z19GTGQyWWo2aDhkeUJ1amJfR0VpQ1Y5a25Ja3ExV0ppdHVCVXJ3azJXT2xyYzV1MlhKWnpxSF9DSmRzTGdyMlgzdGlhZVlXa2FSakZwUXlQRUxjWkE?oc=5",
-      "date": "2026-12-12T08:00:00.000Z",
-      "source": "Google News",
-      "badge": "thai"
     },
     {
       "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
@@ -362,26 +362,26 @@
       "badge": "us"
     },
     {
-      "title": "China stocks rise as chipmakers rally on fresh US tech curbs; CSI300 gains over 1% - The Economic Times",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOEkxMHA3VkVranZSQVc0RmI2RzZEcnhZdXEteVZpeTJZMXNGWkdoVlFyM0FSR3NLMVBtdjdfZHdRZUk5LUVHNE1fN2hTNEl5VE53YVdzNGNaR1lVdlh2XzIzVFRvdERpc1dOcmpSeEdMWW9PY1FMbHRCSDgtLU...",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOEkxMHA3VkVranZSQVc0RmI2RzZEcnhZdXEteVZpeTJZMXNGWkdoVlFyM0FSR3NLMVBtdjdfZHdRZUk5LUVHNE1fN2hTNEl5VE53YVdzNGNaR1lVdlh2XzIzVFRvdERpc1dOcmpSeEdMWW9PY1FMbHRCSDgtLUFTZWo3UzdSd3RMX0RYNHJxZ2JGUnIxdGJmSUdyU3BHS0V1OGFiVnR6UC0tZTQ2SGxoQ0VPX2FfYzhSOG1SVFdLeGZOOU91LUc4aW14N0w0VGpCcm5qbHQ1TnlvZ1VVT00yenBqSEhYZ3JINDJBMFB30gHzAUFVX3lxTE9TbUxkUUwxRHlKaEFjSTdiV3hmSGNCTnB5M0dBclo1am9XR2xIb1dRT0NCLV9nekF4QXFqeHQ0c092S2N3RWlFNERfblpsLWNSTlNGdkFpa216UENUZmlFRkkwa05ubGFQT2NYREdqNlNZMldyRF9pTTNmalkzWm5SZnFxRmJXZWU5U3FWVkxLZFJMWGdjQ0tjYUhzZGtvU0E0TVhnaHIxYXI4eEQ1RDdtWGo3cHFaYm55QnVTa05tZF9MaDkxWVJXc0thZDNyajNsVUFiYjNWN2w2cmV5eEZYODFyamp2azZuNE50aG9zTTJSYw?oc=5",
-      "date": "2026-12-10T07:23:16.000Z",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5\" target=\"_blank\">Federal Reserve hikes US...",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+      "date": "2026-12-09T21:02:37.000Z",
       "source": "Google News",
-      "badge": "china"
+      "badge": "us"
     },
     {
-      "title": "TSMC’s November sales jump as AI chip demand stays strong",
-      "body": "TSMC's November sales jump as global demand for AI chips remains strong.",
-      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-      "date": "2026-12-10T05:56:26.000Z",
-      "source": "CNBC US",
+      "title": "Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNk...",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
+      "date": "2026-12-09T08:00:00.000Z",
+      "source": "Google News",
       "badge": "us"
     },
     {
       "title": "Copper Market Forecast: Top Trends for Copper in 2027 - Nasdaq",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF80RXVNek40Y1FnNjdWZlJVY1dHWEVwdTluMU9JNlNMYWxvM2VMRnJpdTdKUGh4dHNwd1JfS3hDTFBWUTRKV2c4aEpZdWFEbXhCUnl4SHA0N0ItT2U0d0UwdkREVGdTNk4xX0dHdFdJbjFUWVZ0eV8tSFNyQV...",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF80RXVNek40Y1FnNjdWZlJVY1dHWEVwdTluMU9JNlNMYWxvM2VMRnJpdTdKUGh4dHNwd1JfS3hDTFBWUTRKV2c4aEpZdWFEbXhCUnl4SHA0N0ItT2U0d0UwdkREVGdTNk4xX0dHdFdJbjFUWVZ0eV8tSFNyQVJBc1pvdw?oc=5",
-      "date": "2026-12-08T20:55:00.000Z",
+      "date": "2026-12-08T08:00:00.000Z",
       "source": "Google News",
       "badge": "commodity"
     },
@@ -394,10 +394,10 @@
       "badge": "bond"
     },
     {
-      "title": "ETFs to Watch as Emerging Markets Are Set to Beat Developed Nations by 2034 - TradingView",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQcDJZanBxa05qWjFHMDRJdHlkSklwWHIyLXNLamRFWHlyYU5feW05TzBOU0k3cm1ueXlUOC1JZFJOV0o4bzZYZ2l5OVpXUDFSeWEtbTd5VC13bElla0t2TE9VNGJueno3OHh2TXhGWWxaMW9RaUtoaDNLZHlyVj...",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcDJZanBxa05qWjFHMDRJdHlkSklwWHIyLXNLamRFWHlyYU5feW05TzBOU0k3cm1ueXlUOC1JZFJOV0o4bzZYZ2l5OVpXUDFSeWEtbTd5VC13bElla0t2TE9VNGJueno3OHh2TXhGWWxaMW9RaUtoaDNLZHlyVjVrVEpuZGZvWWY3VXg2V1JueTB5c2djT1dwaXAzMk1MTGU1VFg3V3BwT1N6NXRJSmw5Q0QwRGI2eXVxTEMzcDBMMEhkYlVqc0JMd2RDUQ?oc=5",
-      "date": "2026-12-01T12:45:00.000Z",
+      "title": "How Does the iShares MSCI Emerging Markets Asia ETF Cover the Asian Growth Story? - Kalkine",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxONHpZSEZXLWpBYmdGaUJmS01CUE1mY2syTk1JdEJJeC14WHFqUUJ0QjRfWDBjMmg2eE4tM3FoMlJRNVRvYWhtOEpkUXFSQ1IzeUN5d2dZZldRSF9rbkJFVjJ5UkRvcUJnS3pVcXItalRfR01uR1BvMG1RREk1WH...",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONHpZSEZXLWpBYmdGaUJmS01CUE1mY2syTk1JdEJJeC14WHFqUUJ0QjRfWDBjMmg2eE4tM3FoMlJRNVRvYWhtOEpkUXFSQ1IzeUN5d2dZZldRSF9rbkJFVjJ5UkRvcUJnS3pVcXItalRfR01uR1BvMG1RREk1WHB6UWZCTTJZOFh1NGhuMk1Tc2VmZjZnNERyZ2xPNll4eTBiYlJ4MHQ1dE1fU0pkUDMzbTRHamdkM3hzWUtZTlNObGVkdlJv?oc=5",
+      "date": "2026-12-07T11:14:00.000Z",
       "source": "Google News",
       "badge": "em"
     }
