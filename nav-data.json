@@ -1,292 +1,292 @@
 {
-  "updated_at": "2026-12-17T18:49:53.931Z",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18T18:38:52.451Z",
+  "date": "2026-12-18",
   "count": 71,
-  "latest_nav_date": "2026-12-15",
+  "latest_nav_date": "2026-12-17",
   "funds": {
     "ABGDD-SSF": {
-      "nav": 11.2539,
-      "nav_date": "2026-12-14"
+      "nav": 11.1419,
+      "nav_date": "2026-12-15"
     },
     "ASP-THAIESG": {
-      "nav": 10.851,
-      "nav_date": "2026-12-15"
+      "nav": 10.8071,
+      "nav_date": "2026-12-17"
     },
     "B-FUTURESSF": {
-      "nav": 9.964,
-      "nav_date": "2026-12-11"
+      "nav": 10.058,
+      "nav_date": "2026-12-14"
     },
     "B-INNOTECHSSF": {
-      "nav": 17.9952,
-      "nav_date": "2026-12-11"
+      "nav": 17.9224,
+      "nav_date": "2026-12-14"
     },
     "ES-GINNO-SSF": {
-      "nav": 12.8946,
-      "nav_date": "2026-12-14"
+      "nav": 12.9494,
+      "nav_date": "2026-12-15"
     },
     "K-CHANGE-SSF": {
-      "nav": 19.5313,
-      "nav_date": "2026-12-14"
+      "nav": 19.3781,
+      "nav_date": "2026-12-15"
     },
     "KFCMEGASSF": {
-      "nav": 6.1804,
-      "nav_date": "2026-12-14"
+      "nav": 6.1112,
+      "nav_date": "2026-12-15"
     },
     "KFGGSSF": {
-      "nav": 6.646,
-      "nav_date": "2026-12-14"
+      "nav": 6.595,
+      "nav_date": "2026-12-15"
     },
     "KF-LATAM": {
-      "nav": 8.4987,
-      "nav_date": "2026-12-14"
+      "nav": 8.441,
+      "nav_date": "2026-12-15"
     },
     "K-GOLD-A(A)": {
-      "nav": 18.7825,
-      "nav_date": "2026-12-15"
+      "nav": 18.6598,
+      "nav_date": "2026-12-17"
     },
     "KKP EQ THAI ESG": {
-      "nav": 10.4396,
-      "nav_date": "2026-12-15"
+      "nav": 10.3733,
+      "nav_date": "2026-12-17"
     },
     "KKP GB THAI ESG": {
-      "nav": 11.3764,
-      "nav_date": "2026-12-15"
+      "nav": 11.3835,
+      "nav_date": "2026-12-17"
     },
     "KT-BOND": {
-      "nav": 10.6514,
-      "nav_date": "2026-12-14"
+      "nav": 10.6586,
+      "nav_date": "2026-12-15"
     },
     "K-VIETNAM-SSF": {
-      "nav": 11.4703,
-      "nav_date": "2026-12-15"
+      "nav": 11.2986,
+      "nav_date": "2026-12-17"
     },
     "MEGA10CHINA-SSF": {
-      "nav": 10.7792,
-      "nav_date": "2026-12-15"
+      "nav": 10.6883,
+      "nav_date": "2026-12-17"
     },
     "ONE-UGG-ASSF": {
-      "nav": 25.7306,
-      "nav_date": "2026-12-14"
+      "nav": 25.5171,
+      "nav_date": "2026-12-15"
     },
     "PRINCIPAL IPROPEN-SSF": {
-      "nav": 8.8629,
-      "nav_date": "2026-12-15"
+      "nav": 8.7728,
+      "nav_date": "2026-12-17"
     },
     "SCBAXJ(SSF)": {
-      "nav": 11.456,
-      "nav_date": "2026-12-15"
+      "nav": 11.6795,
+      "nav_date": "2026-12-17"
     },
     "SCBCOMP": {
-      "nav": 7.4385,
-      "nav_date": "2026-12-11"
+      "nav": 7.3753,
+      "nav_date": "2026-12-14"
     },
     "SCBCTECH(SSFE)": {
-      "nav": 3.6729,
-      "nav_date": "2026-12-14"
+      "nav": 3.6614,
+      "nav_date": "2026-12-15"
     },
     "SCBEUROPE(SSF)": {
-      "nav": 8.0762,
-      "nav_date": "2026-12-14"
+      "nav": 7.9443,
+      "nav_date": "2026-12-15"
     },
     "SCBEUROPE(SSFE)": {
-      "nav": 8.4734,
-      "nav_date": "2026-12-14"
+      "nav": 8.3354,
+      "nav_date": "2026-12-15"
     },
     "SCBNDQ(SSF)": {
-      "nav": 13.1497,
-      "nav_date": "2026-12-14"
+      "nav": 13.0329,
+      "nav_date": "2026-12-15"
     },
     "SCBNEXT(SSFE)": {
-      "nav": 7.7009,
-      "nav_date": "2026-12-14"
+      "nav": 7.7233,
+      "nav_date": "2026-12-15"
     },
     "SCBVIET(SSFA)": {
-      "nav": 7.2303,
-      "nav_date": "2026-12-15"
+      "nav": 7.143,
+      "nav_date": "2026-12-17"
     },
     "SCBVIET(SSFE)": {
-      "nav": 7.7713,
-      "nav_date": "2026-12-15"
+      "nav": 7.6781,
+      "nav_date": "2026-12-17"
     },
     "SCBWORLD(SSFE)": {
-      "nav": 12.3456,
-      "nav_date": "2026-12-14"
+      "nav": 12.2051,
+      "nav_date": "2026-12-15"
     },
     "TDSTHAIESG-A": {
-      "nav": 14.3773,
-      "nav_date": "2026-12-15"
+      "nav": 14.2726,
+      "nav_date": "2026-12-17"
     },
     "TISCOCHA-SSF": {
-      "nav": 9.2595,
-      "nav_date": "2026-12-15"
+      "nav": 9.2187,
+      "nav_date": "2026-12-17"
     },
     "TLA-GEQ": {
-      "nav": 11.5356,
-      "nav_date": "2026-12-14"
+      "nav": 11.2994,
+      "nav_date": "2026-12-15"
     },
     "TLFVMR-ASIAX": {
-      "nav": 12.5062,
-      "nav_date": "2026-12-14"
+      "nav": 12.1544,
+      "nav_date": "2026-12-15"
     },
     "UCHINA-SSF": {
-      "nav": 5.9111,
-      "nav_date": "2026-12-14"
+      "nav": 5.8538,
+      "nav_date": "2026-12-15"
     },
     "UGIS-SSF": {
-      "nav": 11.3634,
-      "nav_date": "2026-12-14"
+      "nav": 11.3711,
+      "nav_date": "2026-12-15"
     },
     "KKP EMXCN-H-SSF": {
-      "nav": 13.5153,
-      "nav_date": "2026-12-14"
+      "nav": 13.2633,
+      "nav_date": "2026-12-15"
     },
     "KKP US500-UH-SSF": {
-      "nav": 12.6799,
-      "nav_date": "2026-12-14"
+      "nav": 12.4713,
+      "nav_date": "2026-12-15"
     },
     "SCBGOLDH-SSF": {
-      "nav": 13.7338,
-      "nav_date": "2026-12-15"
+      "nav": 13.6506,
+      "nav_date": "2026-12-17"
     },
     "SCBCHA-SSF": {
-      "nav": 8.1598,
-      "nav_date": "2026-12-15"
+      "nav": 8.15,
+      "nav_date": "2026-12-17"
     },
     "SCBCHA(SSFE)": {
-      "nav": 8.5468,
-      "nav_date": "2026-12-15"
+      "nav": 8.5369,
+      "nav_date": "2026-12-17"
     },
     "SCBS&P500(SSFA)": {
-      "nav": 34.2511,
-      "nav_date": "2026-12-14"
+      "nav": 33.8088,
+      "nav_date": "2026-12-15"
     },
     "UOBSA-SSF": {
-      "nav": 13.4424,
-      "nav_date": "2026-12-14"
+      "nav": 13.1699,
+      "nav_date": "2026-12-15"
     },
     "B-GLOBALRMF": {
-      "nav": 19.557,
-      "nav_date": "2026-12-11"
+      "nav": 19.4874,
+      "nav_date": "2026-12-14"
     },
     "B-INNOTECHRMF": {
-      "nav": 32.901,
-      "nav_date": "2026-12-11"
+      "nav": 32.7698,
+      "nav_date": "2026-12-14"
     },
     "KKP CHINA-H-SSF": {
-      "nav": 9.1958,
-      "nav_date": "2026-12-14"
+      "nav": 9.1354,
+      "nav_date": "2026-12-15"
     },
     "KKP GNP RMF-UH": {
-      "nav": 22.19,
-      "nav_date": "2026-12-14"
+      "nav": 21.9534,
+      "nav_date": "2026-12-15"
     },
     "TLAWSRMF": {
-      "nav": 11.4917,
-      "nav_date": "2026-12-14"
+      "nav": 11.3788,
+      "nav_date": "2026-12-15"
     },
     "UOBSD-SSF": {
-      "nav": 13.7353,
-      "nav_date": "2026-12-15"
+      "nav": 13.7358,
+      "nav_date": "2026-12-17"
     },
     "K-US500X-A(A)": {
-      "nav": 14.4976,
-      "nav_date": "2026-12-14"
+      "nav": 14.2919,
+      "nav_date": "2026-12-15"
     },
     "TLA-GFIX": {
-      "nav": 10.3589,
-      "nav_date": "2026-12-14"
+      "nav": 10.3249,
+      "nav_date": "2026-12-15"
     },
     "PRINCIPAL GOPP-SSF": {
-      "nav": 19.6119,
-      "nav_date": "2026-12-14"
+      "nav": 19.2702,
+      "nav_date": "2026-12-15"
     },
     "SCBGOLDH(SSFE)": {
-      "nav": 14.02,
-      "nav_date": "2026-12-15"
+      "nav": 13.9354,
+      "nav_date": "2026-12-17"
     },
     "SCBNDQ(SSFE)": {
-      "nav": 13.4209,
-      "nav_date": "2026-12-14"
+      "nav": 13.3019,
+      "nav_date": "2026-12-15"
     },
     "SCBS&P500(SSFE)": {
-      "nav": 31.4034,
-      "nav_date": "2026-12-14"
+      "nav": 30.9987,
+      "nav_date": "2026-12-15"
     },
     "SCBJAPAN(SSF)": {
-      "nav": 14.977,
-      "nav_date": "2026-12-14"
+      "nav": 14.7761,
+      "nav_date": "2026-12-15"
     },
     "SCBJAPAN(SSFE)": {
-      "nav": 15.6598,
-      "nav_date": "2026-12-14"
+      "nav": 15.4502,
+      "nav_date": "2026-12-15"
     },
     "KT-JAPANALL-A": {
-      "nav": 13.8307,
-      "nav_date": "2026-12-14"
+      "nav": 13.6575,
+      "nav_date": "2026-12-15"
     },
     "B-SI-THAIESG": {
-      "nav": 11.0205,
-      "nav_date": "2026-12-15"
+      "nav": 11.0169,
+      "nav_date": "2026-12-17"
     },
     "SCBTB(THAIESGA)": {
-      "nav": 10.7226,
-      "nav_date": "2026-12-15"
+      "nav": 10.7266,
+      "nav_date": "2026-12-17"
     },
     "K-ESGSI-THAIESG": {
-      "nav": 10.9831,
-      "nav_date": "2026-12-15"
+      "nav": 10.9832,
+      "nav_date": "2026-12-17"
     },
     "ASP-SME-SSF": {
-      "nav": 13.0886,
-      "nav_date": "2026-12-15"
+      "nav": 12.9917,
+      "nav_date": "2026-12-17"
     },
     "SCBLT2-SSF": {
-      "nav": 21.3972,
-      "nav_date": "2026-12-15"
+      "nav": 21.3677,
+      "nav_date": "2026-12-17"
     },
     "SCBLT1-SSF": {
-      "nav": 15.1103,
-      "nav_date": "2026-12-15"
+      "nav": 15.1038,
+      "nav_date": "2026-12-17"
     },
     "SCBFP-SSF": {
-      "nav": 14.0657,
-      "nav_date": "2026-12-15"
+      "nav": 14.0679,
+      "nav_date": "2026-12-17"
     },
     "SCBGSIF-SSF": {
-      "nav": 11.8645,
-      "nav_date": "2026-12-11"
+      "nav": 11.8798,
+      "nav_date": "2026-12-14"
     },
     "SCBLEQ-SSF": {
-      "nav": 15.3053,
-      "nav_date": "2026-12-14"
+      "nav": 15.0972,
+      "nav_date": "2026-12-15"
     },
     "SCBLT2(SSFE)": {
-      "nav": 24.6119,
-      "nav_date": "2026-12-15"
+      "nav": 24.5808,
+      "nav_date": "2026-12-17"
     },
     "SCBLT4(SSFE)": {
-      "nav": 11.4359,
-      "nav_date": "2026-12-15"
+      "nav": 11.418,
+      "nav_date": "2026-12-17"
     },
     "SCBLTT(SSFE)": {
-      "nav": 13.6131,
-      "nav_date": "2026-12-15"
+      "nav": 13.6078,
+      "nav_date": "2026-12-17"
     },
     "SCBS&P500-SSF": {
-      "nav": 31.4548,
-      "nav_date": "2026-12-14"
+      "nav": 31.0486,
+      "nav_date": "2026-12-15"
     },
     "SCBSFFPLUS-SSF": {
-      "nav": 11.9083,
-      "nav_date": "2026-12-15"
+      "nav": 11.9087,
+      "nav_date": "2026-12-17"
     },
     "SCBSMART2(SSFE)": {
-      "nav": 10.8395,
-      "nav_date": "2026-12-15"
+      "nav": 10.8301,
+      "nav_date": "2026-12-17"
     },
     "BM70SSF": {
-      "nav": 10.2389,
-      "nav_date": "2026-12-15"
+      "nav": 10.2187,
+      "nav_date": "2026-12-17"
     }
   }
 }
