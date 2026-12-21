@@ -1,13 +1,141 @@
 {
-  "updated": "2026-12-21T06:53:04.386Z",
+  "updated": "2026-12-21T16:38:30.773Z",
   "items": [
     {
-      "title": "Stock futures tick higher after Wall Street posts winning week: Live updates - CNBC",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YnF4aldFRUQ3RzB6V25WQllKckpLclc1RWpxaVFPVEZHVjhueWpWbE45YWpsVjMxTWNpUG5NQjNsZVJtOEV3VVRXVkxPUWxTQWhLWGhoLXAxaVVPaVM5dTBtVWZVb0tWVzVEQ29BYlZUNWF5c3Q00gF8QVVfeX...",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YnF4aldFRUQ3RzB6V25WQllKckpLclc1RWpxaVFPVEZHVjhueWpWbE45YWpsVjMxTWNpUG5NQjNsZVJtOEV3VVRXVkxPUWxTQWhLWGhoLXAxaVVPaVM5dTBtVWZVb0tWVzVEQ29BYlZUNWF5c3Q00gF8QVVfeXFMT3I0X1dLcUNnN1pRWWkyc3dvakRmMmlCWUd2MjhBY3hyb1hqcVk1d2lveTc0RThybVFkZXFXc1N2US1xczFINWhhQWZZX2ZyazR5SUxlVVV0a1BybzRjVHZjX2p2Z29ialhRTXlPdUNUeXdfMk5JaHdpejVzRg?oc=5",
-      "date": "2026-12-21T06:08:00.000Z",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "body": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "date": "2026-12-21T16:36:03.000Z",
+      "source": "CNBC Markets",
+      "badge": "global"
+    },
+    {
+      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+      "body": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+      "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+      "date": "2026-12-21T16:34:24.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Stock Market Today: Dow Rises as Stocks Extend Winning Streak — Live Updates - WSJ",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLX...",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5",
+      "date": "2026-12-21T16:09:00.000Z",
       "source": "Google News",
       "badge": "us"
+    },
+    {
+      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "body": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+      "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "date": "2026-12-21T16:06:32.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "body": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "date": "2026-12-21T15:54:44.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "body": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-21T15:54:41.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "body": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+      "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "date": "2026-12-21T15:09:13.000Z",
+      "source": "NY Times",
+      "badge": "global"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "body": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "2026-12-21T14:53:39.000Z",
+      "source": "BBC Business",
+      "badge": "global"
+    },
+    {
+      "title": "ASEAN2026 | Southeast Asia and the Art of Not Choosing Sides - Atalayar",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGIyeFpjQk9TbzkwejlJY2JkRXJLMmhjZzJMMEpsYmtuRjgyRVpfQWtKd09JZnA4b2ZmUWRIeFAxR2ZWYktXNm9meERNOUx1bDhXSDdmcnd5S1o5S0RoM2xvUy1pa2pTMzBOSGc0OF9xdVVMMzl2TXVuRVJCZn...",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGIyeFpjQk9TbzkwejlJY2JkRXJLMmhjZzJMMEpsYmtuRjgyRVpfQWtKd09JZnA4b2ZmUWRIeFAxR2ZWYktXNm9meERNOUx1bDhXSDdmcnd5S1o5S0RoM2xvUy1pa2pTMzBOSGc0OF9xdVVMMzl2TXVuRVJCZnpsQy1LQTZHbDFrOFVZeE9YLWJnQWt3RDFNNkFRMF9NYVNCOHotRUZlRjY5Y1ZlUjlUU25qUmVPRDA5bFJyWXdR?oc=5",
+      "date": "2026-12-21T14:30:00.000Z",
+      "source": "Google News",
+      "badge": "em"
+    },
+    {
+      "title": "Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0...",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
+      "date": "2026-12-21T12:06:21.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "VN-Index loses nearly 25 points, selling pressure spreads across the market. - Vietnam.vn",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzBOdHl1VXhPMnI2ZGFZaEFlcGVlNG1jWEV0TFMyWURkWmJUZXlhVk9UZk5nUG5iVUZYdW41MVhucHZnbkxIS0U1VWczX0Jkc3poQllveERDeXp1aXZia3M4bW1RVEF3RUJJdThhcXd6dmNldTlIQ0hFQUV3N2...",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzBOdHl1VXhPMnI2ZGFZaEFlcGVlNG1jWEV0TFMyWURkWmJUZXlhVk9UZk5nUG5iVUZYdW41MVhucHZnbkxIS0U1VWczX0Jkc3poQllveERDeXp1aXZia3M4bW1RVEF3RUJJdThhcXd6dmNldTlIQ0hFQUV3N2lRa1Q0blQtNmdMNnQ5YlJ6RQ?oc=5",
+      "date": "2026-12-21T10:26:33.000Z",
+      "source": "Google News",
+      "badge": "vietnam"
+    },
+    {
+      "title": "Treasury options see record surge as traders position for yield drop (US10Y) - Seeking Alpha",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUNBem1NZVdxZl96RWI3MXFLRlFTUVJxVWhyMUt5ZVV6VkFRaUVuekFLemlWRXFZTk84TFlfYTNwaF9kWFZfOXhaWHVkRU9QVF9PVFFUcmlpdmxRUWVLRkwyT003djc2T1huZEEtRVQ3Z29fWG5LV2hlVUZtMj...",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUNBem1NZVdxZl96RWI3MXFLRlFTUVJxVWhyMUt5ZVV6VkFRaUVuekFLemlWRXFZTk84TFlfYTNwaF9kWFZfOXhaWHVkRU9QVF9PVFFUcmlpdmxRUWVLRkwyT003djc2T1huZEEtRVQ3Z29fWG5LV2hlVUZtMjU4LWM5cVFGUjBWTE9jNDVRR0syS3RPOUVnUnh0aklFVGJjUEFKM2NmMlRNZw?oc=5",
+      "date": "2026-12-21T09:58:35.000Z",
+      "source": "Google News",
+      "badge": "bond"
+    },
+    {
+      "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead - www.stonex.com",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0...",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0J5aXQ2bGI3ZDFJWjV1Y05fSUlyRWF6RzFqTmZOcC1LTWtsWUZTSGY0UHRzUHZMN3N0UTBTNm9QTTl4Q2kzR2lQWEx1Z1lKSUwtRjVRWUxYanc?oc=5",
+      "date": "2026-12-21T08:49:28.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
+      "title": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
+      "body": "China is expanding or replacing at least 20 airports, according to data compiled by the South China Morning Post, in a move analysts say will unlock city land for commercial use and push civil aviation towards a series o...",
+      "link": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
+      "date": "2026-12-21T08:47:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Australian journalist believes rights violated during Thai detention",
+      "body": "A Hat Yai-based Australian journalist has requested an investigation by the National Human Right Commission (NHRC) into a police officer&rsquo;s conduct, asking if the officer violated his rights during his detention.",
+      "link": "https://www.bangkokpost.com/thailand/general/3376274/australian-journalist-believes-rights-violated-during-thai-detention",
+      "date": "2026-12-21T08:41:00.000Z",
+      "source": "Bangkok Post",
+      "badge": "thai"
+    },
+    {
+      "title": "Treasury yields rise as holiday-shortened week begins - CNBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUV...",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
+      "date": "2026-12-21T07:40:59.000Z",
+      "source": "Google News",
+      "badge": "bond"
+    },
+    {
+      "title": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:decaf6208094b:0 - TradingView",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTWEzVzQtZ1JkZHhfWHBhWGFkTjQxTGNJYUFWTTd1NEJOTTUwUGZlNWk0S0JLQ3lTYXBIdFdqRXlwc1E2QlkyTEdhbXA3c2FKMlFnNy1jYmZVRjNXYTdJd1NtRmdDeEE?oc=5\" target=\"_blank\">News by ...",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTWEzVzQtZ1JkZHhfWHBhWGFkTjQxTGNJYUFWTTd1NEJOTTUwUGZlNWk0S0JLQ3lTYXBIdFdqRXlwc1E2QlkyTEdhbXA3c2FKMlFnNy1jYmZVRjNXYTdJd1NtRmdDeEE?oc=5",
+      "date": "2026-12-21T06:41:00.000Z",
+      "source": "Google News",
+      "badge": "commodity"
     },
     {
       "title": "SET Index Tracks Regional Recovery as US Tech Stocks Drive Sentiment - kaohoon international",
@@ -34,20 +162,20 @@
       "badge": "commodity"
     },
     {
-      "title": "MCX Gold prices at Rs 1.25 lakh; silver gains Rs 2,300/kg as traders eye US inflation data this week. Key - The Economic Times",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxQY3BuWV9FXzNuUVFUWFdZREFwX2FPWWZtczJCSE81U1BnR19rdXhrT0hubnB6R1RGRXFwZnl3Zmh4bWFuRVV1OXBYbzdtRjFUMXJ2dHA0djVRTXFfaEwzRHhQUDVKWmk3NnVHWDdFR3hWMXhOSGpTUGRlZHE5Nk...",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY3BuWV9FXzNuUVFUWFdZREFwX2FPWWZtczJCSE81U1BnR19rdXhrT0hubnB6R1RGRXFwZnl3Zmh4bWFuRVV1OXBYbzdtRjFUMXJ2dHA0djVRTXFfaEwzRHhQUDVKWmk3NnVHWDdFR3hWMXhOSGpTUGRlZHE5NktNejhhcUs2X3l0RHpja0lHalJVd090ZngxMjZ4QjBIc0NraV9ZeHRuSEgtWHZ2NkRHWC1VWlZ2amJzWlZ0X1VqZ3JEUDlSQkIwc25tZnQ4b2pIT3dNMWduQVhjSUg1YkhsRDhLM3RObjd5VTdmd1JWTHI4OUFjV0lNdlYteUd6ZDItM3dhMW9wWlNGazVoUC05UVNGZ0NpQUNwWHFDOUJCdVNLbXfSAagCQVVfeXFMUDVWcTF0NWctcDRyZ2hHSHlOUGlSbC1ENVgtSW5uQy1FX1ZoQWlzRXRPUUptVnRVNUlfY2hUdnh4RjJGYThsSlh0VC1hYVNycDhuRnVoNXV5SWtZN2NqaE1wUWlaTWJRVi13ekhJeTNyNzJlQ2lUZDZUc3JRS0JNYzdsbG5hVUZacHQ1VWJCUkV5SzhoOGV6UC1EbkthdjdfRjNIbTVReXdHTHZneGtJeUo2Z2RPcGVJekhjSkpYSy0yeElheDNMYWt5a3p0RWhEZmE3dTJ3MlZvMTU3TVlLYS1wMzA1a29PT1VLdmR3VDJISlVQYUV6U0E1WFgtWmNkaGNtNWQ4RTFiNElpOU5vTG0xdU9lY0ZXeWhhWU81YXplTXY4NEFqeTQ?oc=5",
-      "date": "2026-12-21T05:09:45.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
       "title": "Visitors flock to view royal crematorium",
       "body": "More than 44,000 people visited the royal crematorium at Sanam Luang on the first of the four days it is open to the public before the area is closed off for another royal funeral.",
       "link": "https://www.bangkokpost.com/thailand/general/3376195/visitors-flock-to-view-royal-crematorium",
       "date": "2026-12-21T04:19:00.000Z",
       "source": "Bangkok Post",
       "badge": "thai"
+    },
+    {
+      "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
+      "body": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeD...",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5",
+      "date": "2026-12-21T04:01:00.000Z",
+      "source": "Google News",
+      "badge": "us"
     },
     {
       "title": "World Bank Raises China’s 2026 Growth Forecast To 4.5% - BusinessToday Malaysia",
@@ -66,20 +194,20 @@
       "badge": "thai"
     },
     {
+      "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data - CNBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1Jcl...",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1JclFyS1JR0gGHAUFVX3lxTE1Ga1NJNFVHYVNvcXlEMkxrVFNHTWpUanNMS21KQTBVM3ltX1ZuNDEwOHhNVUVxeDVkalhHaDNFTERZcGdScXpBSHVxYkRCYThWTEpfRW9QdTc0QnlJMGtlaS1DeG1CaWQ5dVFiUVpUREZlRUV0RS1oTEFBUW1rX1N5MUZXU3JwQQ?oc=5",
+      "date": "2026-12-21T03:06:00.000Z",
+      "source": "Google News",
+      "badge": "us"
+    },
+    {
       "title": "Gold Rate Today, December 21, 2026: Check 22K, 24K gold prices in India; silver rates and MCX update - Mathrubhumi English",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS0hlOVZsa3hiZW1NMmVwZXNuYkx6SGI4cGZRVTh4N3UwNWpoQUdMNVR3YjlaUDBZUktBWk5hZmw2NVJBS0JjOWtXOTZaejdqTXRidGlnTG1iQURYdG9OTWNNNnJsc29kOWhvUi1HTm5aLTdHMVNDWU8zdnF6MW...",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS0hlOVZsa3hiZW1NMmVwZXNuYkx6SGI4cGZRVTh4N3UwNWpoQUdMNVR3YjlaUDBZUktBWk5hZmw2NVJBS0JjOWtXOTZaejdqTXRidGlnTG1iQURYdG9OTWNNNnJsc29kOWhvUi1HTm5aLTdHMVNDWU8zdnF6MWtSaFpwRnBZQlJJeWNCRmoycmVhVlc4VFVBR3BtUG9WRXdCcE5CVzYtZDZNbGpsQjVlZ2ZXOHpQR3pZN3J0amFTczlnQXRlQW9VSkUxaGZBUHhKLXQ3djMzdU1rN0FFSi1VddIB5gFBVV95cUxPckdCamhCZjJ4MTBJYWZhbG1aVkcxVG9oVjYtaEVsZThDMHpuM2xmamhEdlg0cDdrX2JHTDRNZTZIQklOSnBNVmRVR3JiU3pBdTJTRFI4YlBqSDNVell1c0R3dFlCYUNHWFgwWnVoekJwZ0t6TENBeUJmOXdER0JUZUxDWTdJTVpoR1g3My1EWlQ2d1UzcFVQb25ocGh5aHVUdzNTVHZqRlE2UjNPWmV5SUFqMUNRLXJDeTVEU3BJYUVWSEFiU0hsMk4wUG1aTF91ZTBxaG4xNERJMDhIRWdBNUM5MFBOdw?oc=5",
       "date": "2026-12-21T02:57:54.000Z",
       "source": "Google News",
       "badge": "commodity"
-    },
-    {
-      "title": "Thai Stock Market Outlook on 21 December 2026 - kaohoon international",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OT2tuc2hjLTJ0SUYyMUlubER1ZERYQUZzWVE3SFRRSDJJT3BFVjJ1OVRzdm1wSWdvd0pQOEVmRjNYY0huQzE1SF9pb1p2Q2tsbWEtOHhuZXVFYllmWjN4eQ?oc=5\" target=\"_blank\">Thai Stock Market...",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OT2tuc2hjLTJ0SUYyMUlubER1ZERYQUZzWVE3SFRRSDJJT3BFVjJ1OVRzdm1wSWdvd0pQOEVmRjNYY0huQzE1SF9pb1p2Q2tsbWEtOHhuZXVFYllmWjN4eQ?oc=5",
-      "date": "2026-12-21T02:43:49.000Z",
-      "source": "Google News",
-      "badge": "thai"
     },
     {
       "title": "Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign",
@@ -106,44 +234,12 @@
       "badge": "thai"
     },
     {
-      "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook By Investing.com - Investing.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQcThfWFJGZGp0cXNobXN5OGFIZTNyVXh3RHFtTkdSOGJ0RElkQnZYU3I2RmxUemxFbjVjbEIwTHdRaHBCRWllMFRueHFqRG1ZcGhicHVHWG13Vk92Vy1jbVZJbkNfMF91YmlYV1VGNFJjNTQ4dTlobGpITnQ1MX...",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcThfWFJGZGp0cXNobXN5OGFIZTNyVXh3RHFtTkdSOGJ0RElkQnZYU3I2RmxUemxFbjVjbEIwTHdRaHBCRWllMFRueHFqRG1ZcGhicHVHWG13Vk92Vy1jbVZJbkNfMF91YmlYV1VGNFJjNTQ4dTlobGpITnQ1MXBFWE0zVE1GR3VuTjV5d3hSdlc5VEVKNWUxSGFRUlhDTy02VlV3REpsUDZqd1VoMEd2TWZOT0ZEN0NCcGdJUlhtUQ?oc=5",
-      "date": "2026-12-21T00:31:38.000Z",
-      "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "We're optimistic about the new Spanish government",
-      "body": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-21T00:27:51.000Z",
-      "source": "BBC Business",
-      "badge": "global"
-    },
-    {
       "title": "Hazardous waste imports face scrutiny",
       "body": "The Customs Department is stepping up inspections of imported hazardous waste, electronic waste, plastic scrap and municipal waste, with stricter checks beginning in the countries of origin.",
       "link": "https://www.bangkokpost.com/business/general/3376095/hazardous-waste-imports-face-scrutiny",
       "date": "2026-12-20T23:34:00.000Z",
       "source": "Bangkok Post",
       "badge": "thai"
-    },
-    {
-      "title": "Growing with Thailand, and with the region",
-      "body": "Amid accelerating capital flows across Asean, driven by expanding cross-border trade and foreign direct investment (FDI), UOB Thailand is well-positioned to capitalise on emerging opportunities by supporting business exp...",
-      "link": "https://www.bangkokpost.com/business/general/3376110/growing-with-thailand-and-with-the-region",
-      "date": "2026-12-20T23:16:00.000Z",
-      "source": "Bangkok Post",
-      "badge": "thai"
-    },
-    {
-      "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-      "body": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
-      "link": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-      "date": "2026-12-20T20:34:38.000Z",
-      "source": "NY Times",
-      "badge": "global"
     },
     {
       "title": "'Dunesday' helps smash US box office record with $465m weekend",
@@ -162,22 +258,6 @@
       "badge": "us"
     },
     {
-      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-      "body": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-      "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-      "date": "2026-12-20T14:15:01.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
-      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-      "body": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
-      "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-      "date": "2026-12-20T12:13:04.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
       "title": "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WCVB",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2Iza2RMek9nd3JsdHZDeUNRZFQ4LWdRVDJ2RXNLNUJ0WXZEbjdHQlg3VVA0R1JwNzdYM3lhOS1tc0xMN3NPLUxHUGdKRkN3bE5yay1IaFVjLTBXMWtzajlxTWt6OGQ2c0hLcWFoNHRJZ3plZDBCNXBGbjBXRm...",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2Iza2RMek9nd3JsdHZDeUNRZFQ4LWdRVDJ2RXNLNUJ0WXZEbjdHQlg3VVA0R1JwNzdYM3lhOS1tc0xMN3NPLUxHUGdKRkN3bE5yay1IaFVjLTBXMWtzajlxTWt6OGQ2c0hLcWFoNHRJZ3plZDBCNXBGbjBXRmJ3T2Fn?oc=5",
@@ -186,36 +266,12 @@
       "badge": "us"
     },
     {
-      "title": "Do My Colleagues Want to Ruin My Health?",
-      "body": "Plus: Surprise days off and a co-worker who throws herself a party.",
-      "link": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-      "date": "2026-12-20T10:01:44.000Z",
-      "source": "NY Times",
-      "badge": "global"
-    },
-    {
       "title": "VN-Index faces downward pressure next week. - Vietnam.vn",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0k3Q3lveVlpZHEzMjcteUIzelEyTmI5bWg1MUxwdmZiYldYQU5sVi0yM211SGJoOVBVZ29xTWFXRV9xWk5VVlA0bUpueUUzcmFyMml1eEVWem1sbHBfeFE1OXc0aDdheGNYTEstbjlQdjJBTWcyRnpfVGdnS2...",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0k3Q3lveVlpZHEzMjcteUIzelEyTmI5bWg1MUxwdmZiYldYQU5sVi0yM211SGJoOVBVZ29xTWFXRV9xWk5VVlA0bUpueUUzcmFyMml1eEVWem1sbHBfeFE1OXc0aDdheGNYTEstbjlQdjJBTWcyRnpfVGdnS241cQ?oc=5",
       "date": "2026-12-20T06:44:20.000Z",
       "source": "Google News",
       "badge": "vietnam"
-    },
-    {
-      "title": "Copper and Oil Surge – Are We in a Commodity Super-Cycle? - Forextraders.com",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjFuNjlxWWdFeGFGeVF5aGZkVksydlN6NUVRVFBocnFGSGhaOUFHTHk5S05SR2tiY3VwWkg3Q0dYbTFZMUZHeld0bjNVZkpPeW1TUHhwN2NXQWN0LVpjellSN25hVmpOSExnQTlsaklWQl85RUpNRUNSdkdBX3...",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjFuNjlxWWdFeGFGeVF5aGZkVksydlN6NUVRVFBocnFGSGhaOUFHTHk5S05SR2tiY3VwWkg3Q0dYbTFZMUZHeld0bjNVZkpPeW1TUHhwN2NXQWN0LVpjellSN25hVmpOSExnQTlsaklWQl85RUpNRUNSdkdBX3EtWXpTQjZkaDFLWkxOZzQyN0IybW13T3VJY05FY1RicXF6N3BDWUQweko4Sk5rYVF6UA?oc=5",
-      "date": "2026-12-20T01:03:14.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "body": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "2026-12-20T00:40:33.000Z",
-      "source": "BBC Business",
-      "badge": "global"
     },
     {
       "title": "From market rout to rally: How we navigated Wall Street&apos;s wild week in stocks",
@@ -258,28 +314,12 @@
       "badge": "global"
     },
     {
-      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidU...",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
-      "date": "2026-12-18T21:49:00.000Z",
+      "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg.com",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaT...",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
+      "date": "2026-12-18T20:47:14.000Z",
       "source": "Google News",
-      "badge": "us"
-    },
-    {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "body": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "date": "2026-12-18T19:54:20.000Z",
-      "source": "CNBC Markets",
-      "badge": "global"
-    },
-    {
-      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dD...",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
-      "date": "2026-12-18T19:19:24.000Z",
-      "source": "Google News",
-      "badge": "us"
+      "badge": "bond"
     },
     {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -295,14 +335,6 @@
       "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
       "date": "2026-12-18T15:57:44.000Z",
       "source": "CNBC US",
-      "badge": "us"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings - Yahoo Finance",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMU...",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
-      "date": "2026-12-18T14:13:21.000Z",
-      "source": "Google News",
       "badge": "us"
     },
     {
@@ -338,12 +370,12 @@
       "badge": "thai"
     },
     {
-      "title": "Stock Market Update 18-12: Blue-chip stocks still under pressure, VN-Index at risk of falling to 1,600 points. - Vietnam.vn",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTRoNmVJdWZJM3lrcFBfRjcxUWY5QkR0d1ZQcXBCR1RpX3d6YVViQ3hVYU1sa2FWaE9zc1BDeFZmZ0s2LUk5c2R6ZDNPdUdRdTJEcl9xa0VqUWJsdmdLanJFZUoxeGgxVEFOYUQ4WXh5SEdqQ29lS2c4RXZha2...",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTRoNmVJdWZJM3lrcFBfRjcxUWY5QkR0d1ZQcXBCR1RpX3d6YVViQ3hVYU1sa2FWaE9zc1BDeFZmZ0s2LUk5c2R6ZDNPdUdRdTJEcl9xa0VqUWJsdmdLanJFZUoxeGgxVEFOYUQ4WXh5SEdqQ29lS2c4RXZha2VUUDM3ekdnZWZUUGVVTk5xY2Y4OGV5dUQ0czBYTlBYSUhONG9qenlhNllaQkU?oc=5",
-      "date": "2026-12-18T03:04:13.000Z",
+      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMH...",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+      "date": "2026-12-18T00:25:00.000Z",
       "source": "Google News",
-      "badge": "vietnam"
+      "badge": "us"
     },
     {
       "title": "Thailand Eyes Innovation-Led Growth as ASEAN Investment Turns Intangible - Nation Thailand",
@@ -354,14 +386,6 @@
       "badge": "em"
     },
     {
-      "title": "The Commodities Feed: Oil and copper slide while aluminium squeeze persists - ING Think",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVU4YUxxaDVNYzNPWGlvd0pOMnVYM1FuUFdIQ1RLdDZ5S0RFQi1kLVJ6bG1PVjVJbEo2amRIZmlUMWM2cVBoVU1zVkZxdVRQR0hZTjFBY1hDMEpPX3RfcnF6dm1NVHNhMDV1eWJBc3lnVElobkRta3dzUTdTM1...",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVU4YUxxaDVNYzNPWGlvd0pOMnVYM1FuUFdIQ1RLdDZ5S0RFQi1kLVJ6bG1PVjVJbEo2amRIZmlUMWM2cVBoVU1zVkZxdVRQR0hZTjFBY1hDMEpPX3RfcnF6dm1NVHNhMDV1eWJBc3lnVElobkRta3dzUTdTM1pOZTNCVGF3QjhaOGMzSjdWQUctdkZTWUFuTF9nMFUybXpRMnQ3Q1RkOWxFQQ?oc=5",
-      "date": "2026-12-15T08:14:25.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
       "title": "Southeast Asia quarterly economic review: A stronger growth pulse, an uneven recovery - McKinsey & Company",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2VLay02a3U1UnFDWmZpbUw3TGlYSU5ydGtDWW5kT0NrbVVDVzU0MXVENG9fYlNXaVFMT1lfYjdFbnpZRkhqcS0tTkNkbUFGazktNnpIa0pZa0hxaUZnOTZpWHE5VEJhVnRic0xZU2Rvd2FrS1RoQXd0ckl0U0...",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2VLay02a3U1UnFDWmZpbUw3TGlYSU5ydGtDWW5kT0NrbVVDVzU0MXVENG9fYlNXaVFMT1lfYjdFbnpZRkhqcS0tTkNkbUFGazktNnpIa0pZa0hxaUZnOTZpWHE5VEJhVnRic0xZU2Rvd2FrS1RoQXd0ckl0U0xieUZyeHlmRWZCcjNsTTNsazZ2QzlRUnNLcmYteC1oMUE?oc=5",
@@ -370,36 +394,12 @@
       "badge": "economic"
     },
     {
-      "title": "Copper Market Forecast: Top Trends for Copper in 2027 - Nasdaq",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF80RXVNek40Y1FnNjdWZlJVY1dHWEVwdTluMU9JNlNMYWxvM2VMRnJpdTdKUGh4dHNwd1JfS3hDTFBWUTRKV2c4aEpZdWFEbXhCUnl4SHA0N0ItT2U0d0UwdkREVGdTNk4xX0dHdFdJbjFUWVZ0eV8tSFNyQV...",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF80RXVNek40Y1FnNjdWZlJVY1dHWEVwdTluMU9JNlNMYWxvM2VMRnJpdTdKUGh4dHNwd1JfS3hDTFBWUTRKV2c4aEpZdWFEbXhCUnl4SHA0N0ItT2U0d0UwdkREVGdTNk4xX0dHdFdJbjFUWVZ0eV8tSFNyQVJBc1pvdw?oc=5",
-      "date": "2026-12-08T08:00:00.000Z",
-      "source": "Google News",
-      "badge": "commodity"
-    },
-    {
-      "title": "Emerging Asia (Ex China) Government Bonds Monthly - December 2026 - Seeking Alpha",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hyXzFCb2k2YTZVbWE0Z2ozWVhmdVZNelJpMEh4OGdUTHlUbDZRSzVFeHAtYWR2blBuX0psZ0NjTlFTSFBpblhsOGU0eXZGTUJMa24tb0dtaG93OFJoUm13WFNQLUVLZFZJLXRwblJaRERFU09VM0l6VkFhZE...",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hyXzFCb2k2YTZVbWE0Z2ozWVhmdVZNelJpMEh4OGdUTHlUbDZRSzVFeHAtYWR2blBuX0psZ0NjTlFTSFBpblhsOGU0eXZGTUJMa24tb0dtaG93OFJoUm13WFNQLUVLZFZJLXRwblJaRERFU09VM0l6VkFhZENubjA1OTB0TmtOM2RYME14dUFST1ZmaDlJa0tYcTFKVmtoandNOQ?oc=5",
-      "date": "2026-12-03T08:00:00.000Z",
-      "source": "Google News",
-      "badge": "bond"
-    },
-    {
       "title": "Thailand stock exchange temporarily applies uptick rule - Securities Finance Times",
       "body": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhXSWh5bFhQLUg4VWdUWUtHU2RKWUNISWxZQ1VNaXl5UTE3NUszOWR6U1B0ZTdiX0dVWmJBX0s5Q2JiR0c4eUZZOVlXd2o3b0FTZHdCV0Z4bTZZUG5vUmIyNTViR2RqSG81c3NLcFZSNDl5MHJEVEh0d2pVNn...",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhXSWh5bFhQLUg4VWdUWUtHU2RKWUNISWxZQ1VNaXl5UTE3NUszOWR6U1B0ZTdiX0dVWmJBX0s5Q2JiR0c4eUZZOVlXd2o3b0FTZHdCV0Z4bTZZUG5vUmIyNTViR2RqSG81c3NLcFZSNDl5MHJEVEh0d2pVNnpXTmRHdnY1ekZsVjI5LXcwdm9VRW9rbGJBOXhZbTQxLUx0Nmc?oc=5",
       "date": "2026-12-01T15:35:25.000Z",
       "source": "Google News",
       "badge": "thai"
-    },
-    {
-      "title": "Growth opportunities following the IMF-World Bank Meetings - PwC",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeU1lQnp3RG12ZElvYmFBbWdfdlBjZjJPMlJCMmtLTnBpM24zb1hIaDlyQllZMldBeDg5N2xDSy1jU0FUYzZqQjNRbVp6ck42QWhsOGVtZDVpTldla216UDdORkhENTJ0RS1mLUtMZVg?oc=5\" target=\"_bla...",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeU1lQnp3RG12ZElvYmFBbWdfdlBjZjJPMlJCMmtLTnBpM24zb1hIaDlyQllZMldBeDg5N2xDSy1jU0FUYzZqQjNRbVp6ck42QWhsOGVtZDVpTldla216UDdORkhENTJ0RS1mLUtMZVg?oc=5",
-      "date": "2026-12-01T11:57:27.000Z",
-      "source": "Google News",
-      "badge": "economic"
     }
   ]
 }
