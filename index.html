@@ -1092,7 +1092,10 @@
     <div id="allTxModal" class="modal" style="z-index: 2000;">
         <div class="bg-white p-8 rounded-[2rem] shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto">
             <div class="flex justify-between items-center mb-4 border-b pb-4 sticky top-0 bg-white z-10">
-                <h2 class="text-2xl font-black text-slate-800">Complete Transaction Ledger</h2>
+                <div>
+                    <h2 class="text-2xl font-black text-slate-800">Complete Transaction Ledger</h2>
+                    <div id="allTxSubtotalBar" class="text-[11px] font-bold text-slate-500 mt-1"></div>
+                </div>
                 <button onclick="closeModal('allTxModal')" class="text-slate-400 font-black hover:text-rose-500 transition-colors text-xl">✕ CLOSE</button>
             </div>
             <div class="overflow-x-auto">
@@ -1144,6 +1147,7 @@
                             </th>
                             <th class="pb-3 px-2 text-center">Actions</th>
                         </tr>
+                        <tr id="allTxSubtotalRow"></tr>
                     </thead>
                     <tbody id="allTxBody" class="divide-y text-slate-600">
                     </tbody>
@@ -3658,11 +3662,12 @@
             rows = rows.filter(function(r){ return _txNumPassRow(r); });
             var tbody = document.getElementById('allTxBody');
             if (!tbody) return;
+            function fmtB(n) { return '\u0e3f' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+            renderTxSubtotal(rows, fmtB);
             if (rows.length === 0) {
                 tbody.innerHTML = '<tr><td colspan="9" class="py-8 text-center text-slate-300 font-bold text-lg">No transactions match the current filters.</td></tr>';
                 return;
             }
-            function fmtB(n) { return '\u0e3f' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
             tbody.innerHTML = rows.map(function(t) {
                 var tc = t.type === 'Buy' || t.type === 'Switch In' ? 'text-emerald-600' :
                          t.type === 'Sell'|| t.type === 'Switch Out'? 'text-rose-600' : 'text-amber-600';
@@ -3689,6 +3694,57 @@
                     '<button data-txid="' + safeId + '" onclick="revertGlobalTransaction(this.dataset.txid)" class="bg-rose-50 text-rose-500 hover:bg-rose-500 hover:text-white font-bold px-2 py-1 rounded-lg transition-all text-[9px]">Revert</button>' +
                     '</div></td></tr>';
             }).join('');
+        }
+
+        // SUBTOTAL for whatever rows the current filters leave visible.
+        // Amount: gross total, plus money in (Buy / Switch In) vs out (Sell /
+        // Switch Out) and the net, since adding buys and sells together alone
+        // isn't meaningful. Units: net (sells subtract), shown only when every
+        // row is the same fund (units of different funds can't be added).
+        // Realized P/L: summed.
+        function renderTxSubtotal(rows, fmtB) {
+            var bar = document.getElementById('allTxSubtotalBar');
+            var foot = document.getElementById('allTxSubtotalRow');
+            var anyFilter = ['date','fundName','portfolio','type'].some(function(c){ return _txFs[c] !== null; }) ||
+                            ['amount','units','pl'].some(function(c){ var f = _txNumFs[c]; return f && (f.exact !== '' || f.min !== '' || f.max !== ''); });
+            if (!rows.length) { if (bar) bar.textContent = '0 transactions'; if (foot) { foot.innerHTML = ''; foot.className = ''; } return; }
+            var gross = 0, inflow = 0, outflow = 0, units = 0, pl = 0, funds = {};
+            rows.forEach(function(t) {
+                var a = Number(t.amount) || 0;
+                gross += a;
+                var u = Number(t.units) || 0;
+                if (t.type === 'Buy' || t.type === 'Switch In') { inflow += a; units += u; }
+                else if (t.type === 'Sell' || t.type === 'Switch Out') { outflow += a; units -= u; }
+                else units += u;
+                pl += Number(t.realizedPL) || 0;
+                funds[t.fundName] = true;
+            });
+            var singleFund = Object.keys(funds).length === 1;
+            var net = inflow - outflow;
+            // Units are netted (sells subtract) so a single fund's subtotal is
+            // the units actually still held from these transactions.
+            var unitsTxt = singleFund ? units.toLocaleString(undefined,{minimumFractionDigits:4, maximumFractionDigits:4}) + ((inflow && outflow) ? ' net' : '') : '\u2014';
+            var plTxt = pl === 0 ? '\u0e3f0.00' : (pl > 0 ? '+' : '-') + fmtB(Math.abs(pl));
+            var plCls = pl > 0 ? 'text-emerald-600' : (pl < 0 ? 'text-rose-600' : 'text-slate-500');
+            var flowTxt = (inflow && outflow)
+                ? 'In ' + fmtB(inflow) + ' \u00b7 Out ' + fmtB(outflow) + ' \u00b7 Net ' + (net < 0 ? '-' : '') + fmtB(Math.abs(net))
+                : '';
+            if (bar) {
+                bar.innerHTML = (anyFilter ? '<span class="text-indigo-600">Filtered</span> \u00b7 ' : '') +
+                    rows.length + ' transaction' + (rows.length === 1 ? '' : 's');
+            }
+            if (foot) {
+                foot.className = 'bg-indigo-50 border-b-2 border-indigo-200';
+                foot.innerHTML =
+                    '<td colspan="5" class="py-3 px-2 font-black text-indigo-700 text-[11px] uppercase tracking-wider">' +
+                        'Subtotal \u00b7 ' + rows.length + ' transaction' + (rows.length === 1 ? '' : 's') +
+                        (flowTxt ? '<div class="normal-case tracking-normal font-bold text-[10px] text-indigo-500 mt-0.5">' + flowTxt + '</div>' : '') +
+                    '</td>' +
+                    '<td class="py-3 px-2 text-right font-black text-indigo-700 whitespace-nowrap">' + fmtB(gross) + '</td>' +
+                    '<td class="py-3 px-2 text-right font-black text-indigo-700 whitespace-nowrap"' + (singleFund ? '' : ' title="Units of different funds can\'t be added — filter to one fund to see total units"') + '>' + unitsTxt + '</td>' +
+                    '<td class="py-3 px-2 text-right font-black whitespace-nowrap ' + plCls + '">' + plTxt + '</td>' +
+                    '<td></td>';
+            }
         }
 
                 function openEditTx(txId, fundId) {
